@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Formalizing a Syntax-Directed Graph Rewriting Language in Rocq",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261201_080241_formalizing_a_syntax-directed",
+    "source_file": "main",
+    "timestamp": "2026-12-01T08:02:58.808471+00:00",
+    "dir_name": "20261201_080241_formalizing_a_syntax-directed"
+  },
+  {
     "topic": "Cache-Oblivious Matrix Transposition Algorithm",
     "language": "Rust",
     "folder": "rust",
