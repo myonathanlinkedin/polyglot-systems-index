@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Exact Matrix Completion via Convex Optimization",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261201_140255_exact_matrix_completion_via_co",
+    "source_file": "main",
+    "timestamp": "2026-12-01T14:03:13.437773+00:00",
+    "dir_name": "20261201_140255_exact_matrix_completion_via_co"
+  },
+  {
+    "topic": "Decoupling lock-free data structures from memory reclamation for static analysis",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261201_130127_decoupling_lock-free_data_stru",
+    "source_file": "main",
+    "timestamp": "2026-12-01T13:01:42.312977+00:00",
+    "dir_name": "20261201_130127_decoupling_lock-free_data_stru"
+  },
+  {
     "topic": "Spectral condition\u2010number estimation of large sparse matrices",
     "language": "Haskell",
     "folder": "haskell",
