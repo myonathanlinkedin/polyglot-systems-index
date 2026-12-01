@@ -1,16 +1,5 @@
 [
   {
-    "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261201_230248_stratumengine__evolution_of_de",
-    "source_file": "main",
-    "timestamp": "2026-12-01T23:03:23.353920+00:00",
-    "dir_name": "20261201_230248_stratumengine__evolution_of_de"
-  },
-  {
     "topic": "Efficient Cache Attacks on AES, and Countermeasures",
     "language": "Haskell",
     "folder": "haskell",
