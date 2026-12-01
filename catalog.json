@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Efficient Cache Attacks on AES, and Countermeasures",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_210135_efficient_cache_attacks_on_aes",
+    "source_file": "main",
+    "timestamp": "2026-12-01T21:01:50.833500+00:00",
+    "dir_name": "20261201_210135_efficient_cache_attacks_on_aes"
+  },
+  {
     "topic": "Algorithms with predictions",
     "language": "TypeScript",
     "folder": "typescript",
