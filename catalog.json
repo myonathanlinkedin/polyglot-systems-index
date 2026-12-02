@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Effect of Hadamard multiplication on bloom filter and double bloom filter transformations",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261202_090129_effect_of_hadamard_multiplicat",
+    "source_file": "main",
+    "timestamp": "2026-12-02T09:01:45.046661+00:00",
+    "dir_name": "20261202_090129_effect_of_hadamard_multiplicat"
+  },
+  {
     "topic": "Assembly of long, error-prone reads using repeat graphs",
     "language": "Zig",
     "folder": "zig",
