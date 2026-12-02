@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261202_200233_diffusion_probabilistic_model",
+    "source_file": "main",
+    "timestamp": "2026-12-02T20:02:57.824473+00:00",
+    "dir_name": "20261202_200233_diffusion_probabilistic_model"
+  },
+  {
+    "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261202_170215_lock-free_transactional_transf",
+    "source_file": "main",
+    "timestamp": "2026-12-02T17:02:31.315100+00:00",
+    "dir_name": "20261202_170215_lock-free_transactional_transf"
+  },
+  {
+    "topic": "Weighted Steiner Tree in Subexponential Time",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261202_170128_weighted_steiner_tree_in_subex",
+    "source_file": "main",
+    "timestamp": "2026-12-02T17:01:46.959408+00:00",
+    "dir_name": "20261202_170128_weighted_steiner_tree_in_subex"
+  },
+  {
     "topic": "Ubiquitous B-Tree",
     "language": "TypeScript",
     "folder": "typescript",
