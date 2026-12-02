@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261202_010122_finding_structure_with_randomn",
-    "source_file": "main",
-    "timestamp": "2026-12-02T01:01:36.053463+00:00",
-    "dir_name": "20261202_010122_finding_structure_with_randomn"
-  },
-  {
     "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
     "language": "Go",
     "folder": "go",
