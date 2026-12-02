@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Optimization of production planning using integer linear programming method (case study)",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261202_230310_optimization_of_production_pla",
+    "source_file": "main",
+    "timestamp": "2026-12-02T23:03:35.898738+00:00",
+    "dir_name": "20261202_230310_optimization_of_production_pla"
+  },
+  {
+    "topic": "Sampling-based algorithms for optimal motion planning",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261202_210141_sampling-based_algorithms_for",
+    "source_file": "main",
+    "timestamp": "2026-12-02T21:01:55.843688+00:00",
+    "dir_name": "20261202_210141_sampling-based_algorithms_for"
+  },
+  {
     "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
     "language": "Haskell",
     "folder": "haskell",
