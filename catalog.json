@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261202_170215_lock-free_transactional_transf",
+    "source_file": "main",
+    "timestamp": "2026-12-02T17:02:31.315100+00:00",
+    "dir_name": "20261202_170215_lock-free_transactional_transf"
+  },
+  {
     "topic": "Weighted Steiner Tree in Subexponential Time",
     "language": "Java",
     "folder": "java",
