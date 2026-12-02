@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Ubiquitous B-Tree",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261202_140250_ubiquitous_b-tree",
+    "source_file": "main",
+    "timestamp": "2026-12-02T14:03:05.000283+00:00",
+    "dir_name": "20261202_140250_ubiquitous_b-tree"
+  },
+  {
+    "topic": "Graph neural networks: A review of methods and applications",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261202_130134_graph_neural_networks__a_revie",
+    "source_file": "main",
+    "timestamp": "2026-12-02T13:01:51.885910+00:00",
+    "dir_name": "20261202_130134_graph_neural_networks__a_revie"
+  },
+  {
     "topic": "Effect of Hadamard multiplication on bloom filter and double bloom filter transformations",
     "language": "PHP",
     "folder": "php",
