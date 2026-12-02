@@ -1,27 +1,5 @@
 [
   {
-    "topic": "RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",
-    "language": "C",
-    "folder": "c",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261202_050218_rrr-smr__reduce__reuse__recycl",
-    "source_file": "main",
-    "timestamp": "2026-12-02T05:02:33.949986+00:00",
-    "dir_name": "20261202_050218_rrr-smr__reduce__reuse__recycl"
-  },
-  {
-    "topic": "Better reporting of interventions: template for intervention description and replication",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261202_050123_better_reporting_of_interventi",
-    "source_file": "main",
-    "timestamp": "2026-12-02T05:01:38.494230+00:00",
-    "dir_name": "20261202_050123_better_reporting_of_interventi"
-  },
-  {
     "topic": "A Novel Edge Cache-Based Private Set Intersection Protocol via Lightweight Oblivious PRF",
     "language": "Kotlin",
     "folder": "kotlin",
