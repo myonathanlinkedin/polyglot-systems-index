@@ -1,5 +1,16 @@
 [
   {
+    "topic": "RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261202_050218_rrr-smr__reduce__reuse__recycl",
+    "source_file": "main",
+    "timestamp": "2026-12-02T05:02:33.949986+00:00",
+    "dir_name": "20261202_050218_rrr-smr__reduce__reuse__recycl"
+  },
+  {
     "topic": "Better reporting of interventions: template for intervention description and replication",
     "language": "PHP",
     "folder": "php",
