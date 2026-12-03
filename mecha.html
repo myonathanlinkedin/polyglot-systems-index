@@ -327,7 +327,7 @@
       align-items: center;
       gap: 6px;
       padding: 6px 10px;
-      max-width: calc(100vw - 400px);
+      max-width: calc(100vw - 470px);
       flex-wrap: wrap;
       box-sizing: border-box;
     }
@@ -453,8 +453,8 @@
       z-index: 100;
       display: flex;
       align-items: center;
-      gap: 5px;
-      padding: 6px 8px;
+      gap: 4px;
+      padding: 5px 7px;
       border-radius: 10px;
       background: rgba(8, 13, 25, 0.86);
       backdrop-filter: blur(18px);
@@ -465,9 +465,9 @@
 
     .vis-pill {
       font-family: var(--font-mono);
-      font-size: 10px;
+      font-size: 9.4px;
       font-weight: 600;
-      padding: 5px 8px;
+      padding: 4.5px 7px;
       border-radius: 6px;
       border: 1px solid rgba(255, 255, 255, 0.12);
       background: rgba(255, 255, 255, 0.04);
@@ -475,7 +475,7 @@
       cursor: pointer;
       display: inline-flex;
       align-items: center;
-      gap: 4px;
+      gap: 3px;
       white-space: nowrap;
       transition: all 0.18s ease;
     }
@@ -531,7 +531,70 @@
       display: none;
     }
 
-    /* Left Drawer: Pure Tactical Mecha-Universe 4-Unit Roster + 8-Zone Full-Body Modular Parts Catalog */
+    /* Dedicated Mecha Unit Selector Menu (Slim Top-Center Glass Bar, Separated from Left Parts Drawer) */
+    #unit-drawer {
+      position: fixed;
+      top: 88px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: min(610px, calc(100vw - 700px));
+      min-width: 340px;
+      z-index: 41;
+      display: flex;
+      flex-direction: column;
+      padding: 6px 9px;
+      gap: 4px;
+      transition: opacity 0.22s ease, transform 0.22s ease;
+    }
+
+    #unit-drawer.hud-hidden-units {
+      opacity: 0;
+      pointer-events: none;
+      transform: translate(-50%, -18px);
+    }
+
+    #unit-drawer .drawer-title {
+      padding-bottom: 3px;
+      font-size: 9.2px;
+    }
+
+    #unit-drawer .unit-roster {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 4px;
+    }
+
+    #unit-drawer .unit-btn {
+      padding: 4px 6px;
+      font-size: 8.4px;
+    }
+
+    #unit-drawer .unit-btn .u-sub {
+      display: none;
+    }
+
+    #unit-drawer .lineup-btn {
+      padding: 3.5px 8px;
+      flex-direction: row;
+      justify-content: center;
+      gap: 6px;
+    }
+
+    #unit-drawer .lineup-btn .u-sub {
+      display: none;
+    }
+
+    @media (max-width: 1260px) {
+      #unit-drawer {
+        width: min(400px, calc(100vw - 380px));
+        min-width: 260px;
+      }
+      #unit-drawer .unit-roster {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    /* Left Drawer: Dedicated 8-Zone Full-Body Modular Parts Catalog */
     #left-drawer {
       position: fixed;
       top: 62px;
@@ -549,6 +612,12 @@
 
     #left-drawer.expanded {
       width: 520px;
+    }
+
+    @media (max-width: 1520px) and (min-width: 961px) {
+      #left-drawer {
+        top: 88px;
+      }
     }
 
     .drawer-title {
@@ -2487,6 +2556,44 @@ padding: 5px 4px;
 font-size: 9.2px;
 }
 
+#unit-drawer {
+top: 84px;
+left: 8px;
+right: 8px;
+bottom: auto;
+max-height: calc(100vh - 220px);
+width: auto;
+min-width: 0;
+transform: none;
+overflow-y: auto;
+}
+
+#unit-drawer.hud-hidden-units {
+transform: translateY(-16px);
+}
+
+#unit-drawer .unit-roster {
+grid-template-columns: repeat(2, 1fr);
+}
+
+#unit-drawer .unit-btn .u-sub,
+#unit-drawer .lineup-btn .u-sub {
+display: block;
+}
+
+#hud-vis-bar {
+max-width: calc(100vw - 10px);
+gap: 3px;
+padding: 4px 5px;
+}
+
+#hud-vis-bar .vis-pill,
+#hud-vis-bar .vis-master-btn {
+padding: 4px 5px;
+font-size: 8.3px;
+white-space: nowrap;
+}
+
 #left-drawer {
 top: 84px;
 left: 8px;
@@ -2575,6 +2682,115 @@ display: block;
 animation: battleMenuPop 0.22s ease-out;
 }
 
+.battle-mode-tabs {
+display: grid;
+grid-template-columns: repeat(3, 1fr);
+gap: 4px;
+margin-bottom: 5px;
+}
+
+.bmode-tab {
+font-family: var(--font-display);
+font-size: 8.6px;
+font-weight: 800;
+letter-spacing: 0.5px;
+padding: 5px 6px;
+border-radius: 7px;
+border: 1px solid rgba(255, 255, 255, 0.16);
+background: rgba(15, 23, 42, 0.72);
+color: #cbd5e1;
+cursor: pointer;
+transition: all 0.16s ease;
+white-space: nowrap;
+}
+
+.bmode-tab:hover {
+border-color: rgba(0, 229, 255, 0.55);
+color: #ffffff;
+}
+
+.bmode-tab.active {
+border-color: var(--accent-cyan);
+background: linear-gradient(135deg, rgba(0, 229, 255, 0.24), rgba(56, 189, 248, 0.14));
+color: #ffffff;
+box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
+}
+
+.battle-match-config {
+display: flex;
+align-items: center;
+gap: 5px;
+margin-bottom: 5px;
+}
+
+.bmatch-select {
+flex: 1 1 0;
+min-width: 0;
+font-family: var(--font-mono);
+font-size: 8.4px;
+font-weight: 700;
+padding: 4.5px 6px;
+border-radius: 6px;
+border: 1px solid rgba(255, 255, 255, 0.2);
+background: rgba(9, 15, 28, 0.92);
+color: #f1f5f9;
+outline: none;
+cursor: pointer;
+}
+
+.bmatch-select.team-a {
+border-color: rgba(56, 189, 248, 0.55);
+color: #bae6fd;
+}
+
+.bmatch-select.team-b {
+border-color: rgba(251, 113, 133, 0.55);
+color: #fecdd3;
+}
+
+.bmatch-select.full {
+border-color: rgba(0, 229, 255, 0.45);
+color: #e0f2fe;
+}
+
+.bmatch-vs {
+font-family: var(--font-display);
+font-size: 9px;
+font-weight: 900;
+color: #fbbf24;
+letter-spacing: 0.6px;
+flex: 0 0 auto;
+}
+
+.bu-team-badge {
+font-family: var(--font-display);
+font-size: 7.5px;
+font-weight: 800;
+letter-spacing: 0.6px;
+padding: 1.5px 5px;
+border-radius: 4px;
+margin-right: 4px;
+vertical-align: middle;
+}
+
+.bu-team-badge.team-a {
+background: rgba(14, 165, 233, 0.24);
+border: 1px solid rgba(56, 189, 248, 0.65);
+color: #7dd3fc;
+}
+
+.bu-team-badge.team-b {
+background: rgba(244, 63, 94, 0.24);
+border: 1px solid rgba(251, 113, 133, 0.65);
+color: #fda4af;
+}
+
+.battle-ctrl-btn.mode-pill {
+border-color: rgba(56, 189, 248, 0.55);
+background: rgba(14, 165, 233, 0.18);
+color: #bae6fd;
+}
+
 @keyframes battleMenuPop {
 from { opacity: 0; transform: translateY(-4px); }
 to { opacity: 1; transform: translateY(0); }
@@ -2622,6 +2838,7 @@ opacity: 0.92;
 /* Hide Hangar drawers & top nav bar cleanly during live Battle Royale for pure widescreen cinema framing! */
 body.battle-mode-active #nav-header,
 body.battle-mode-active #btn-restore-top,
+body.battle-mode-active #unit-drawer,
 body.battle-mode-active #left-drawer,
 body.battle-mode-active #right-stack,
 body.battle-mode-active #bottom-bar,
@@ -2965,6 +3182,16 @@ padding: 7px 10px;
 border-radius: 12px;
 pointer-events: auto;
 max-width: calc(100vw - 20px);
+}
+
+.battle-brand-tag {
+flex: 1 0 100%;
+justify-content: center;
+padding-top: 5px;
+margin-top: 2px;
+border-top: 1px solid rgba(0, 229, 255, 0.18);
+font-size: 9.4px;
+letter-spacing: 0.9px;
 }
 
 .battle-ctrl-btn {
@@ -3480,7 +3707,10 @@ overflow: hidden;
 text-overflow: ellipsis;
 }
 
+.battle-ctrl-btn#btn-battle-mode-cycle,
+.battle-ctrl-btn#btn-battle-special,
 .battle-ctrl-btn#btn-battle-track,
+.battle-ctrl-btn#btn-battle-fullscreen,
 .battle-ctrl-btn#btn-battle-rematch,
 .battle-ctrl-btn#btn-battle-rematch-unique {
 grid-column: span 2;
@@ -3488,6 +3718,15 @@ grid-column: span 2;
 
 .battle-ctrl-btn.exit {
 grid-column: 1 / -1;
+}
+
+.battle-brand-tag {
+grid-column: 1 / -1;
+justify-content: center;
+font-size: 8.0px;
+letter-spacing: 0.5px;
+padding-top: 4px;
+margin-top: 1px;
 }
 
 /* Position Audio Mixer & Battle Toasts cleanly ABOVE the mobile dock with ZERO overlap! */
@@ -3739,6 +3978,7 @@ grid-template-columns: 1fr;
 
   <!-- Persistent Application Menu Visibility Bar (Show/Hide & Show/Hide All) -->
   <nav id="hud-vis-bar" aria-label="Menu Visibility Controls">
+    <button id="vis-units" class="vis-pill active" title="Show/Hide Mecha Unit Selector">🤖 Units</button>
     <button id="vis-left" class="vis-pill active" title="Show/Hide Modular Parts Catalog">◧ Parts</button>
     <button id="vis-right" class="vis-pill active" title="Show/Hide Diagnostic Telemetry">◨ Specs</button>
     <button id="vis-scene" class="vis-pill active" title="Show/Hide Stances, Shaders &amp; Lighting">🎨 Scene</button>
@@ -3747,17 +3987,15 @@ grid-template-columns: 1fr;
     <button id="btn-toggle-all-hud" class="vis-master-btn" title="Toggle All Menus (Hotkey: H)">👁️ HIDE ALL</button>
   </nav>
 
-  <!-- Left Drawer: Unified 4-Unit Roster + 8-Zone Full-Body Snap-Fit Modular Parts Catalog -->
-  <aside id="left-drawer" class="glass-hud">
+  <!-- Dedicated Mecha Unit Selector Menu (Separated from Modular Parts Catalog) -->
+  <aside id="unit-drawer" class="glass-hud" aria-label="Mecha Unit Selector">
     <div class="drawer-title">
-      <span>MECHA-UNIVERSE ROSTER (4 UNITS)</span>
+      <span>MECHA UNITS (4 FRAMES)</span>
       <div class="title-actions">
-        <button id="btn-toggle-drawer-size" class="icon-toggle-btn" title="Expand / Compact Grid">⛶</button>
-        <button id="btn-hide-left" class="panel-close-x" title="Close Parts Panel">✕</button>
+        <button id="btn-hide-units" class="panel-close-x" title="Close Units Panel">✕</button>
       </div>
     </div>
 
-    <!-- Unified 4-Unit Mecha-Universe Roster (1 Smooth Hero VX-01 Vanguard + 3 Cyclops-Sensor Rivals) -->
     <div id="unit-roster" class="unit-roster">
       <button class="unit-btn active hero" data-unit="vanguard_rx">
         <span>⚔️ VX-01 VANGUARD</span>
@@ -3780,6 +4018,53 @@ grid-template-columns: 1fr;
       <span>ALL MECHA UNITS</span>
       <span class="u-sub">Compare all 4 Tactical Frames side-by-side • true scale</span>
     </button>
+
+    <!-- Dedicated Battle Mode Launch Menu (Appears ONLY AFTER All Mecha Units Is Active!) -->
+    <div id="lineup-battle-menu" class="lineup-battle-menu" aria-label="Battle Mode Launch Menu">
+      <div class="battle-mode-tabs" role="tablist" aria-label="Battle Match Format">
+        <button type="button" class="bmode-tab active" data-bmode="ffa" title="4-Way Free-For-All Battle Royale">⚔️ 4-WAY FFA</button>
+        <button type="button" class="bmode-tab" data-bmode="1v1" title="1 vs 1 Head-to-Head Duel">🥊 1 VS 1</button>
+        <button type="button" class="bmode-tab" data-bmode="2v2" title="2 vs 2 Team Battle (Team Alpha vs Team Omega)">🛡️ 2 VS 2</button>
+      </div>
+      <div id="battle-1v1-config" class="battle-match-config" style="display:none;">
+        <select id="sel-1v1-p1" class="bmatch-select team-a" aria-label="1v1 Fighter 1">
+          <option value="vanguard_rx" selected>⚔️ VX-01 VANGUARD</option>
+          <option value="enemy_zaku">👁️ KR-06 IRONCLAD</option>
+          <option value="enemy_gouf">⚡ TR-07 STORMBLADE</option>
+          <option value="enemy_sazabi">🔥 NX-04 SOVEREIGN</option>
+        </select>
+        <span class="bmatch-vs">VS</span>
+        <select id="sel-1v1-p2" class="bmatch-select team-b" aria-label="1v1 Fighter 2">
+          <option value="vanguard_rx">⚔️ VX-01 VANGUARD</option>
+          <option value="enemy_zaku">👁️ KR-06 IRONCLAD</option>
+          <option value="enemy_gouf">⚡ TR-07 STORMBLADE</option>
+          <option value="enemy_sazabi" selected>🔥 NX-04 SOVEREIGN</option>
+        </select>
+      </div>
+      <div id="battle-2v2-config" class="battle-match-config" style="display:none;">
+        <select id="sel-2v2-pairing" class="bmatch-select full" aria-label="2v2 Team Pairing">
+          <option value="vg_zk" selected>TEAM A: VX-01 + IRONCLAD  vs  TEAM B: STORMBLADE + SOVEREIGN</option>
+          <option value="vg_gf">TEAM A: VX-01 + STORMBLADE  vs  TEAM B: IRONCLAD + SOVEREIGN</option>
+          <option value="vg_sz">TEAM A: VX-01 + SOVEREIGN  vs  TEAM B: IRONCLAD + STORMBLADE</option>
+        </select>
+      </div>
+      <button id="btn-start-battle" class="battle-launch-btn"
+        title="Start Combat Arena using mounted parts (Hotkey: B)">
+        <span id="lbl-battle-launch-title" class="battle-launch-title">⚔️ START BATTLE ROYALE (4-WAY FFA)</span>
+        <span id="lbl-battle-launch-sub" class="battle-launch-sub">Fight with current mounted parts • Random Win / Lose • Last 1 Survivor</span>
+      </button>
+    </div>
+  </aside>
+
+  <!-- Left Drawer: Dedicated 8-Zone Full-Body Snap-Fit Modular Parts Catalog -->
+  <aside id="left-drawer" class="glass-hud">
+    <div class="drawer-title">
+      <span>8-ZONE MODULAR PARTS CATALOG</span>
+      <div class="title-actions">
+        <button id="btn-toggle-drawer-size" class="icon-toggle-btn" title="Expand / Compact Grid">⛶</button>
+        <button id="btn-hide-left" class="panel-close-x" title="Close Parts Panel">✕</button>
+      </div>
+    </div>
 
     <div class="section-divider-label">
       <span>8-ZONE AGENTIC AUTONOMOUS KITS</span>
@@ -3810,15 +4095,6 @@ grid-template-columns: 1fr;
       <button id="btn-random-all-unique" class="loadout-btn agent-unique"
         title="Equip 4 completely different randomized loadouts — 1 unique build per Mobile Suit">
         🔀 RANDOM (ALL UNIQUE)
-      </button>
-    </div>
-
-    <!-- Dedicated Battle Royale Launch Menu (Appears ONLY AFTER All Mecha Units Is Active!) -->
-    <div id="lineup-battle-menu" class="lineup-battle-menu" aria-label="Battle Royale Launch Menu">
-      <button id="btn-start-battle" class="battle-launch-btn"
-        title="Start 4-Way Free-For-All Battle Royale using every unit's currently mounted parts (Hotkey: B)">
-        <span class="battle-launch-title">⚔️ START BATTLE ROYALE (4-WAY FFA)</span>
-        <span class="battle-launch-sub">Fight with current mounted parts • Random Win / Lose • Last 1 Survivor</span>
       </button>
     </div>
 
@@ -4061,14 +4337,11 @@ grid-template-columns: 1fr;
       </div>
     </div>
 
-    <div id="battle-audio-popover" class="battle-audio-popover glass-hud" aria-label="Battle Audio Mixer">
+    <div id="battle-audio-popover" class="battle-audio-popover glass-hud" aria-label="Battle Volume Mixer">
       <div class="bam-head">
-        <span>AUDIO MIXER</span>
-        <span id="lbl-mixer-track" class="bam-track">Neon Laser</span>
-        <button id="btn-mixer-next-track" class="bam-mini-btn" title="Switch Next Mecha Battle Track">⏭ TRACK</button>
-        <button id="btn-mixer-close" class="panel-close-x" title="Close Audio Mixer" aria-label="Close Audio Mixer">✕</button>
+        <span>VOLUME MIXER</span>
+        <button id="btn-mixer-close" class="panel-close-x" title="Close Volume Mixer" aria-label="Close Volume Mixer">✕</button>
       </div>
-      <div id="bam-track-list" class="bam-track-list" role="group" aria-label="Battle Music Tracks"></div>
       <div class="bam-row">
         <button id="btn-mixer-bgm-toggle" class="bam-toggle active" title="Toggle Background Music">BGM ON</button>
         <input id="slider-battle-bgm" class="bam-slider" type="range" min="0" max="100" value="78" aria-label="BGM Volume" />
@@ -4083,13 +4356,14 @@ grid-template-columns: 1fr;
 
     <div id="battle-cinema-bar" class="battle-cinema-bar glass-hud">
       <button id="btn-battle-hide-bar" class="battle-hide-bar-tab" title="Hide Bottom Control Bar Only (Keep Top Unit HUD Visible, Hotkey: C)">▾ HIDE BAR</button>
+      <button id="btn-battle-mode-cycle" class="battle-ctrl-btn mode-pill" title="Switch Arena Format (4-Way FFA / 1 vs 1 / 2 vs 2)">⚔️ 4-WAY FFA</button>
       <button id="btn-battle-special" class="battle-ctrl-btn special" title="Overcharge all living units to unleash Special Ultimates">⚡ SPECIAL BARRAGE</button>
       <button id="btn-battle-nofly" class="battle-ctrl-btn" title="No-Fly Mode: Force all units to fight strictly on the ground during Battle Royale">🚫 NO FLY</button>
       <button id="btn-battle-slowmo" class="battle-ctrl-btn" title="Toggle 0.25x Bullet-Time Slow Motion (60fps Free Camera)">⏱️ SLOW-MO 0.25×</button>
       <button id="btn-battle-autocam" class="battle-ctrl-btn active" title="Toggle Dynamic Cinematic Action Camera Director">🎥 AUTO-CAM</button>
-      <button id="btn-battle-audio-mixer" class="battle-ctrl-btn" title="Open BGM Track Picker & Volume Mixer Toolbar">🎛️ AUDIO</button>
-      <button id="btn-battle-bgm" class="battle-ctrl-btn active" title="Toggle Battle Background Music ON/OFF">🔊 BGM ON</button>
-      <button id="btn-battle-track" class="battle-ctrl-btn" title="Switch Battle Soundtrack (Default: Neon Laser)">🎶 Neon Laser</button>
+      <button id="btn-battle-bgm" class="battle-ctrl-btn active" title="Toggle Mecha Battle Background Music">🔊 BGM</button>
+      <button id="btn-battle-track" class="battle-ctrl-btn" title="Switch Mecha Battle Track">🎵 Neon Laser</button>
+      <button id="btn-battle-audio-mixer" class="battle-ctrl-btn" title="Adjust BGM &amp; Combat SFX Volume">🎚️ VOL</button>
       <button id="btn-battle-rec" class="battle-ctrl-btn rec" title="Record Compressed MPEG-4 (.mp4) Full Presentation (3D + All HUD Panels + BGM & SFX Audio, Hotkey: R)">⏺ REC MP4</button>
       <button id="btn-battle-rec-screen" class="battle-ctrl-btn" title="Record Compressed MPEG-4 (.mp4) Pure 3D Canvas Only + Audio (No HUD Panels)">🎬 3D MP4</button>
       <button id="btn-battle-hide-hud" class="battle-ctrl-btn" title="Hide All Battle HUD Panels for Pure Cinema View (Hotkey: H)">👁️ HIDE HUD</button>
@@ -4097,6 +4371,11 @@ grid-template-columns: 1fr;
       <button id="btn-battle-rematch" class="battle-ctrl-btn primary" title="Restart Battle Royale keeping all current mounted parts">🔄 REMATCH</button>
       <button id="btn-battle-rematch-unique" class="battle-ctrl-btn unique" title="Randomize unique loadouts for all 4 units and restart Battle Royale">🔀 REMATCH UNIQUE</button>
       <button id="btn-battle-exit" class="battle-ctrl-btn exit" title="Return to All Mecha Units Lineup with all equipped parts intact (Hotkey: B / Esc)">↩ BACK TO ALL UNITS</button>
+      <a href="https://github.com/myonathanlinkedin" target="_blank" rel="noopener noreferrer" class="brand-title battle-brand-tag"
+        title="Mateus Yonathan — Agentic Autonomous Mecha Kits &amp; 3D Engineering Lab">
+        <span class="status-orb"></span>
+        <span>MATEUS YONATHAN <span class="sep-slash">//</span> <span class="accent">AGENTIC AUTONOMOUS KITS</span></span>
+      </a>
     </div>
 
     <button id="btn-battle-show-bar" class="battle-show-hud-pill battle-show-bar-pill" title="Restore Bottom Control Bar (Hotkey: C)">▴ SHOW BAR</button>
@@ -4346,7 +4625,7 @@ grid-template-columns: 1fr;
       isDrawerExpanded: false,
       battleMode: false,
       menus: {
-        top: true, left: true, right: true, scene: true, bottom: true,
+        top: true, units: true, left: true, right: true, scene: true, bottom: true,
         allHidden: false, savedBeforeHideAll: null
       }
     };
@@ -4358,12 +4637,14 @@ grid-template-columns: 1fr;
     const navHeader = document.getElementById('nav-header');
     const btnRestoreTop = document.getElementById('btn-restore-top');
     const hudVisBar = document.getElementById('hud-vis-bar');
+    const unitDrawer = document.getElementById('unit-drawer');
     const leftDrawer = document.getElementById('left-drawer');
     const rightStack = document.getElementById('right-stack');
     const rightDrawer = document.getElementById('right-drawer');
     const scenePanel = document.getElementById('scene-panel');
     const bottomBar = document.getElementById('bottom-bar');
 
+    const visUnitsBtn = document.getElementById('vis-units');
     const visLeftBtn = document.getElementById('vis-left');
     const visRightBtn = document.getElementById('vis-right');
     const visSceneBtn = document.getElementById('vis-scene');
@@ -4401,6 +4682,7 @@ grid-template-columns: 1fr;
     function syncMenuVisibility() {
       const m = state.menus;
       const showHeader = !m.allHidden && m.top;
+      const showUnits = !m.allHidden && m.units;
       const showLeft = !m.allHidden && m.left;
       const showRight = !m.allHidden && m.right;
       const showScene = !m.allHidden && m.scene;
@@ -4408,12 +4690,14 @@ grid-template-columns: 1fr;
 
       navHeader.classList.toggle('hud-hidden-top-left', !showHeader);
       btnRestoreTop.classList.toggle('visible', !m.allHidden && !m.top);
+      unitDrawer?.classList.toggle('hud-hidden-units', !showUnits);
       leftDrawer.classList.toggle('hud-hidden-left', !showLeft);
       rightDrawer.classList.toggle('hud-hidden-right', !showRight);
       scenePanel.classList.toggle('hud-hidden-right', !showScene);
       rightStack.classList.toggle('stack-hidden', !showRight && !showScene);
       bottomBar.classList.toggle('hud-hidden-bottom', !showBottom);
 
+      visUnitsBtn?.classList.toggle('active', showUnits);
       visLeftBtn.classList.toggle('active', showLeft);
       visRightBtn.classList.toggle('active', showRight);
       visSceneBtn.classList.toggle('active', showScene);
@@ -4423,16 +4707,46 @@ grid-template-columns: 1fr;
       hudVisBar.classList.toggle('dock-hidden-mobile', !showBottom);
       btnToggleAllHud.classList.toggle('all-hidden', m.allHidden);
       btnToggleAllHud.innerText = m.allHidden ? '👁️ SHOW ALL (H)' : '👁️ HIDE ALL';
+      syncTopBarClearance();
+    }
+
+    function syncTopBarClearance() {
+      if (!navHeader || !hudVisBar) return;
+      if (window.innerWidth <= 960) {
+        navHeader.style.maxWidth = '';
+        if (leftDrawer) leftDrawer.style.top = '';
+        if (unitDrawer) unitDrawer.style.top = '';
+        return;
+      }
+      const visRect = hudVisBar.getBoundingClientRect();
+      if (visRect.width > 0) {
+        const navLeft = navHeader.getBoundingClientRect().left || 14;
+        const maxNavW = Math.max(320, Math.floor(visRect.left - navLeft - 12));
+        navHeader.style.maxWidth = `${maxNavW}px`;
+      }
+      const showHeader = !state.menus.allHidden && state.menus.top;
+      const navBottom = showHeader ? Math.ceil(navHeader.getBoundingClientRect().bottom) : 12;
+      const safeTop = `${Math.max(62, navBottom + 10)}px`;
+      if (leftDrawer) leftDrawer.style.top = safeTop;
+      if (unitDrawer) unitDrawer.style.top = safeTop;
+    }
+
+    window.addEventListener('resize', () => requestAnimationFrame(syncTopBarClearance));
+    if (typeof ResizeObserver !== 'undefined') {
+      const _topBarRo = new ResizeObserver(() => requestAnimationFrame(syncTopBarClearance));
+      if (navHeader) _topBarRo.observe(navHeader);
+      if (hudVisBar) _topBarRo.observe(hudVisBar);
     }
 
     function toggleSingleMenu(key) {
       if (state.menus.allHidden) state.menus.allHidden = false;
       const nextVal = !state.menus[key];
       state.menus[key] = nextVal;
-      // On mobile viewports, opening Left drawer auto-closes Right drawers so they never collide
+      // On mobile viewports, opening any drawer auto-closes competing drawers so they never collide
       if (window.innerWidth <= 960 && nextVal) {
-        if (key === 'left') { state.menus.right = false; state.menus.scene = false; }
-        else if (key === 'right' || key === 'scene') { state.menus.left = false; }
+        if (key === 'units') { state.menus.left = false; state.menus.right = false; state.menus.scene = false; }
+        else if (key === 'left') { state.menus.units = false; state.menus.right = false; state.menus.scene = false; }
+        else if (key === 'right' || key === 'scene') { state.menus.units = false; state.menus.left = false; }
       }
       syncMenuVisibility();
     }
@@ -4440,20 +4754,21 @@ grid-template-columns: 1fr;
     function toggleAllMenus() {
       if (!state.menus.allHidden) {
         state.menus.savedBeforeHideAll = {
-          top: state.menus.top, left: state.menus.left, right: state.menus.right,
+          top: state.menus.top, units: state.menus.units, left: state.menus.left, right: state.menus.right,
           scene: state.menus.scene, bottom: state.menus.bottom
         };
         state.menus.allHidden = true;
       } else {
         state.menus.allHidden = false;
         if (state.menus.savedBeforeHideAll) Object.assign(state.menus, state.menus.savedBeforeHideAll);
-        if (!state.menus.left && !state.menus.right && !state.menus.scene && !state.menus.bottom) {
-          state.menus.top = state.menus.left = state.menus.right = state.menus.scene = state.menus.bottom = true;
+        if (!state.menus.units && !state.menus.left && !state.menus.right && !state.menus.scene && !state.menus.bottom) {
+          state.menus.top = state.menus.units = state.menus.left = state.menus.right = state.menus.scene = state.menus.bottom = true;
         }
       }
       syncMenuVisibility();
     }
 
+    visUnitsBtn?.addEventListener('click', () => toggleSingleMenu('units'));
     visLeftBtn.addEventListener('click', () => toggleSingleMenu('left'));
     visRightBtn.addEventListener('click', () => toggleSingleMenu('right'));
     visSceneBtn.addEventListener('click', () => toggleSingleMenu('scene'));
@@ -4463,6 +4778,7 @@ grid-template-columns: 1fr;
     // Universal '✕' Close Buttons on Every Panel
     document.getElementById('btn-hide-top')?.addEventListener('click', () => { state.menus.top = false; syncMenuVisibility(); });
     btnRestoreTop?.addEventListener('click', () => { state.menus.top = true; syncMenuVisibility(); });
+    document.getElementById('btn-hide-units')?.addEventListener('click', () => { state.menus.units = false; syncMenuVisibility(); });
     document.getElementById('btn-hide-left')?.addEventListener('click', () => { state.menus.left = false; syncMenuVisibility(); });
     document.getElementById('btn-hide-right')?.addEventListener('click', () => { state.menus.right = false; syncMenuVisibility(); });
     document.getElementById('btn-hide-scene')?.addEventListener('click', () => { state.menus.scene = false; syncMenuVisibility(); });
@@ -4474,7 +4790,7 @@ grid-template-columns: 1fr;
     });
 
     if (window.innerWidth <= 960) {
-      state.menus.left = false; state.menus.right = false; state.menus.scene = false;
+      state.menus.units = false; state.menus.left = false; state.menus.right = false; state.menus.scene = false;
     }
     syncMenuVisibility();
 
@@ -7076,9 +7392,9 @@ function buildSocketRigForUnit(model, spec, rig) {
   const chestFrontY = isSazabi ? 161.5 : (isGouf || isZaku ? 149.5 : 149.0);
   const chestPitchX = 0.0;
   const chestScale = isSazabi ? 1.38 : (isGouf ? 1.22 : (isZaku ? 1.24 : 1.09));
-  const dorsalBackZ = isSazabi ? -11.8 : (isGouf ? -11.8 : (isZaku ? -11.6 : -10.8));
-  const dorsalHeightY = isSazabi ? 163.0 : (isGouf ? 150.5 : (isZaku ? 149.5 : 148.0));
-  const dorsalScale = isSazabi ? 1.64 : (isGouf ? 1.44 : (isZaku ? 1.40 : 1.34));
+  const dorsalBackZ = isSazabi ? -14.4 : (isGouf ? -14.4 : (isZaku ? -14.0 : -11.6));
+  const dorsalHeightY = isSazabi ? 165.0 : (isGouf ? 151.5 : (isZaku ? 151.0 : 149.0));
+  const dorsalScale = isSazabi ? 1.48 : (isGouf ? 1.40 : (isZaku ? 1.36 : 1.30));
   const shoulderScale = isSazabi ? 1.52 : (isGouf ? 1.38 : (isZaku ? 1.34 : 1.26));
   const weaponScale = isSazabi ? 1.34 : (isGouf ? 1.19 : (isZaku ? 1.14 : 1.07));
   const shieldScale = isSazabi ? 1.64 : (isGouf ? 1.48 : (isZaku ? 1.44 : 1.36));
@@ -9353,7 +9669,7 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
         };
       };
 
-      const applyMekarTransform = (grp, anc, m, sgn, rollDeg, lpX, lpY, lpZ, tpX, tpY, tpZ, domeCenter, domeR, hornMinYGate, gateAbsX = 42.5) => {
+      const applyMekarTransform = (grp, anc, m, sgn, rollDeg, lpX, lpY, lpZ, tpX, tpY, tpZ, domeCenter, domeR, hornMinYGate, gateAbsX = 42.5, minInnerAbsX = 0) => {
         const sx = Math.abs(grp.scale.x || 1);
         const sy = Math.abs(grp.scale.y || 1);
         const sz = Math.abs(grp.scale.z || 1);
@@ -9361,11 +9677,12 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
         const cosR = Math.cos(rollRad);
         const sinR = Math.sin(rollRad);
 
-        // Compute exact rotated world AABB corners to enforce >= +1.2mm dome clearance & horn/shield clearance!
+        // Compute exact rotated world AABB corners to enforce >= +1.2mm dome clearance, horn/shield clearance, & dorsal cannon X-corridor clearance!
         let finalTpX = tpX, finalTpY = tpY;
         const evalCorners = (cx, cy) => {
           let minDomeClr = Infinity;
           let minHornY = Infinity;
+          let minAbsX = Infinity;
           for (const bb of m.bbs) {
             for (const bx of [bb.min.x, bb.max.x]) {
               for (const by of [bb.min.y, bb.max.y]) {
@@ -9373,6 +9690,7 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
                 const ly = (by - lpY) * sy;
                 const wx = cx + (lx * cosR - ly * sinR);
                 const wy = cy + (lx * sinR + ly * cosR);
+                if (Math.abs(wx) < minAbsX) minAbsX = Math.abs(wx);
                 for (const bz of [bb.min.z, bb.max.z]) {
                   const wz = tpZ + (bz - lpZ) * sz;
                   if (domeCenter) {
@@ -9386,10 +9704,14 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
               }
             }
           }
-          return { minDomeClr, minHornY };
+          return { minDomeClr, minHornY, minAbsX };
         };
 
         let chk = evalCorners(finalTpX, finalTpY);
+        if (minInnerAbsX && chk.minAbsX < minInnerAbsX) {
+          finalTpX += sgn * (minInnerAbsX - chk.minAbsX);
+          chk = evalCorners(finalTpX, finalTpY);
+        }
         if (hornMinYGate && chk.minHornY < hornMinYGate) {
           finalTpY += (hornMinYGate - chk.minHornY);
           chk = evalCorners(finalTpX, finalTpY);
@@ -9427,54 +9749,57 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
         ]) {
           if (!Number.isFinite(m.pMinY)) continue;
           const isWM = m.isWingOrMantle;
-          const rollDeg = isWM ? (sgn * (m.isHanging ? 46.0 : 42.0)) : (sgn * 14.0);
+          const rollDeg = isWM ? (sgn * (m.isHanging ? 46.0 : 42.0)) : (sgn * 18.0);
           const lpX = isWM ? (sgn * m.hubInnerAbsX) : (sgn * (m.hubInnerAbsX + 2.5));
           const lpY = isWM ? (m.pMinY + (m.isHanging ? 14.5 : 9.0)) : (m.pMinY + 2.0);
-          const tpX = isWM ? (sgn * 41.0) : (sgn * 36.0);
-          const tpY = isWM ? (m.isHanging ? 186.0 : 183.5) : 175.0;
-          const tpZ = isWM ? -11.5 : 8.5;
+          const tpX = isWM ? (sgn * 44.0) : (sgn * 44.0);
+          const tpY = isWM ? (m.isHanging ? 186.5 : 184.5) : 173.5;
+          const tpZ = isWM ? -15.5 : 14.0;
           const domeC = [sgn * 32.4, 151.0, 0.0];
           const [fx, fy, fz] = applyMekarTransform(
             grp, anc, m, sgn, rollDeg, lpX, lpY, -0.6,
             tpX, tpY, tpZ, domeC, 21.6,
-            isWM ? 174.5 : 174.0,
-            isWM ? 28.0 : 36.5
+            isWM ? 175.0 : 173.5,
+            isWM ? 28.0 : 40.5,
+            42.0
           );
-          addWorldAngledHinge(bGrp, anc, sgn * (isWM ? 36.5 : 34.0), isWM ? 168.0 : 165.0, isWM ? tpZ : 6.0, fx, fy - 0.8, fz, sfx);
+          addWorldAngledHinge(bGrp, anc, sgn * (isWM ? 39.5 : 40.0), isWM ? 168.0 : 165.0, isWM ? -13.5 : 10.5, fx, fy - 0.8, fz, sfx);
         }
       } else if (state.activeUnitId === 'enemy_zaku') {
-        // Left (+X) spiky dome: horn-free upper-front crest (clear of head & dorsal over-shoulder artillery/salvo pods!)
+        // Left (+X) spiky dome: horn-free upper-outer crest (strictly outside over-shoulder dorsal cannons!)
         if (Number.isFinite(mL.pMinY)) {
           const isWM = mL.isWingOrMantle;
-          const rollDeg = isWM ? (lSign * (mL.isHanging ? 46.0 : 42.0)) : (lSign * 14.0);
+          const rollDeg = isWM ? (lSign * (mL.isHanging ? 46.0 : 42.0)) : (lSign * 18.0);
           const lpX = isWM ? (lSign * mL.hubInnerAbsX) : (lSign * (mL.hubInnerAbsX + 2.5));
           const lpY = isWM ? (mL.pMinY + (mL.isHanging ? 14.5 : 9.0)) : (mL.pMinY + 2.0);
-          const tpX = lSign * (isWM ? 42.0 : 36.0);
-          const tpY = isWM ? (mL.isHanging ? 182.0 : 179.0) : 174.0;
+          const tpX = lSign * (isWM ? 43.0 : 43.0);
+          const tpY = isWM ? (mL.isHanging ? 182.0 : 179.0) : 173.0;
           const tpZ = isWM ? -10.5 : 8.5;
           const [fx, fy, fz] = applyMekarTransform(
             leftGrp, ancL, mL, lSign, rollDeg, lpX, lpY, -0.6,
             tpX, tpY, tpZ, [lSign * 32.6, 152.5, 0.0], 21.0,
-            isWM ? 174.0 : 173.2,
-            isWM ? 28.0 : 35.5
+            isWM ? 174.0 : 173.0,
+            isWM ? 28.0 : 40.0,
+            isWM ? 39.0 : 41.0
           );
-          addWorldAngledHinge(bridgeL, ancL, lSign * (isWM ? 35.5 : 34.0), isWM ? 168.0 : 168.0, isWM ? -10.0 : 6.0, fx, fy - 0.8, fz, 'l');
+          addWorldAngledHinge(bridgeL, ancL, lSign * (isWM ? 37.5 : 39.5), isWM ? 168.0 : 166.5, isWM ? -10.0 : 6.0, fx, fy - 0.8, fz, 'l');
         }
-        // Right (-X) L-bent shield top roof (Y_max=171.2): sits cleanly forward-proud above shield deck clear of dorsal pods!
+        // Right (-X) L-bent shield top roof (Y_max=171.2): sits cleanly outward above shield deck clear of dorsal cannons!
         if (Number.isFinite(mR.pMinY)) {
           const isWM = mR.isWingOrMantle;
-          const rollDeg = isWM ? (rSign * (mR.isHanging ? 46.0 : 42.0)) : (rSign * 12.0);
+          const rollDeg = isWM ? (rSign * (mR.isHanging ? 46.0 : 42.0)) : (rSign * 14.0);
           const lpX = isWM ? (rSign * mR.hubInnerAbsX) : (rSign * (mR.hubInnerAbsX + 2.5));
           const lpY = isWM ? (mR.pMinY + (mR.isHanging ? 14.5 : 9.0)) : (mR.pMinY + 2.0);
-          const tpX = rSign * (isWM ? 40.0 : 37.0);
-          const tpY = isWM ? (mR.isHanging ? 182.0 : 179.0) : 174.5;
+          const tpX = rSign * (isWM ? 42.0 : 43.0);
+          const tpY = isWM ? (mR.isHanging ? 182.0 : 179.0) : 173.5;
           const tpZ = isWM ? -0.5 : 8.5;
           const [fx, fy, fz] = applyMekarTransform(
             rightGrp, ancR, mR, rSign, rollDeg, lpX, lpY, -0.6,
             tpX, tpY, tpZ, null, 0,
-            isWM ? 173.5 : 173.0, 22.0
+            isWM ? 173.5 : 173.0, 22.0,
+            isWM ? 39.0 : 41.0
           );
-          addWorldAngledHinge(bridgeR, ancR, rSign * 35.5, 168.5, isWM ? tpZ : 6.0, fx, fy - 0.8, fz, 'r');
+          addWorldAngledHinge(bridgeR, ancR, rSign * 39.5, 168.5, isWM ? tpZ : 6.0, fx, fy - 0.8, fz, 'r');
         }
       } else if (state.activeUnitId === 'enemy_sazabi') {
         // Sovereign tall regal binder: mount shoulder_pods proud above Y=207.2mm roof peak!
@@ -9691,28 +10016,119 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
       if (Number.isFinite(targetFrontZ) && targetFrontZ < 0.35 && targetFrontZ > -20.0) {
         packModel.position.z += (0.65 - targetFrontZ);
       }
-      // Keep dorsal backpack rigidly intact at canonical spine socket (never detach sub-meshes from pylons!):
-      // gently tuck ONLY overhanging bottom thruster bells slightly up (+Y <= 1.8mm) & back (-Z <= 0.8mm) inside their sockets.
-      const dScaleY = Math.abs((socket.wrapper?.scale?.y || 1.34) * (packModel.scale?.y || 1.0));
-      const dScaleZ = Math.abs((socket.wrapper?.scale?.z || 1.34) * (packModel.scale?.z || 1.0));
-      const anchorY = socket.worldPos ? socket.worldPos[1] : 148.0;
-      const uid = state.activeUnitId;
-      const minClearWorldY = uid === 'enemy_sazabi' ? 146.5 : (uid === 'enemy_gouf' ? 136.0 : (uid === 'enemy_zaku' ? 136.8 : 125.0));
+      // Trim overly long protruding gold funnel tips on llm_dorsal_funnel_containers by 50% along their exact tube axis:
       packMeshes.forEach(m => {
         const nm = (m.name || '').toLowerCase();
-        if (nm.includes('dovetail') || !m.geometry?.boundingBox) return;
+        if (!nm.includes('psycommu_funnels_gold') || !m.geometry?.attributes?.position) return;
+        if (m.geometry.userData?._funnelTipTrimmed50) return;
+        m.geometry = m.geometry.clone();
+        const posAttr = m.geometry.attributes.position;
+        if (!m.geometry.boundingBox) m.geometry.computeBoundingBox();
+        const bb = m.geometry.boundingBox;
+        const sgn = ((bb.min.x + bb.max.x) * 0.5) >= 0 ? 1.0 : -1.0;
+        // Exact unit cylinder axis of the 3 gold funnel tubes in llm_dorsal_funnel_containers.glb
+        const aLen = Math.hypot(0.382, 0.909, 0.167);
+        const ax = (sgn * 0.382) / aLen;
+        const ay = 0.909 / aLen;
+        const az = 0.167 / aLen;
+        const cx = sgn * 34.03, cy = 24.74, cz = -14.73;
+        const bayCutProj = -2.27; // exact dark funnel bay lip along tube axis
+        for (let i = 0; i < posAttr.count; i++) {
+          const vx = posAttr.getX(i), vy = posAttr.getY(i), vz = posAttr.getZ(i);
+          const p = (vx - cx) * ax + (vy - cy) * ay + (vz - cz) * az;
+          if (p > bayCutProj) {
+            const delta = (p - bayCutProj) * 0.5;
+            posAttr.setXYZ(i, vx - delta * ax, vy - delta * ay, vz - delta * az);
+          }
+        }
+        posAttr.needsUpdate = true;
+        m.geometry.computeVertexNormals();
+        m.geometry.computeBoundingBox();
+        m.geometry.computeBoundingSphere();
+        m.geometry.userData = { ...(m.geometry.userData || {}), _funnelTipTrimmed50: true };
+      });
+
+      // Exact Gimbal-Pivot Rearward Pitch for Lower Dorsal Thruster Bells (ALL backpacks, ALL 4 units):
+      // Instead of shoving bells upward into the backpack box (which causes nyungsep/clipping!),
+      // pivot any waist-belt-colliding thruster bell cleanly backward (+rotation.x) around its exact top-neck gimbal joint
+      // so the full-length bell stays 100% seated in its gimbal collar and clears the waist belt & gold buckle cleanly!
+      const dScaleY = Math.abs((socket.wrapper?.scale?.y || 1.30) * (packModel.scale?.y || 1.0));
+      const dScaleZ = Math.abs((socket.wrapper?.scale?.z || 1.30) * (packModel.scale?.z || 1.0));
+      const torsoOrg = state.kinematicRig?.torso?.userData?.worldOrigin;
+      const anchorY = (torsoOrg?.y || 0) + (socket.wrapper?.position?.y || 149.0);
+      const anchorZ = (torsoOrg?.z || 0) + (socket.wrapper?.position?.z || -11.6) + (packModel.position?.z || 0) * dScaleZ;
+      const uid = state.activeUnitId;
+      // Exact world waist_ordnance belt top Y and gold-buckle rear Z envelope per Mobile Suit
+      const beltTopY = uid === 'enemy_sazabi' ? 147.6 : (uid === 'enemy_gouf' ? 138.2 : (uid === 'enemy_zaku' ? 139.0 : (uid === 'rival_frame' ? 122.0 : 127.0)));
+      const buckleBackZ = uid === 'enemy_sazabi' ? -24.8 : (uid === 'enemy_gouf' ? -26.4 : (uid === 'enemy_zaku' ? -25.4 : -21.8));
+      packMeshes.forEach(m => {
+        const nm = (m.name || '').toLowerCase();
+        if (nm.includes('dovetail') || !m.geometry?.boundingBox || !m.geometry?.attributes?.position) return;
         const isNozzleBell = (nm.includes('bell') || nm.includes('nozzle') || nm.includes('vernier') || nm.includes('thruster')) &&
           !nm.includes('tank') && !nm.includes('fuel') && !nm.includes('propellant') && !nm.includes('binder') &&
           !nm.includes('wing') && !nm.includes('fin') && !nm.includes('core') && !nm.includes('hub') &&
-          !nm.includes('housing') && !nm.includes('chassis') && !nm.includes('pod') && !nm.includes('pack');
+          !nm.includes('housing') && !nm.includes('chassis') && !nm.includes('pod') && !nm.includes('pack') &&
+          !nm.includes('gimbal') && !nm.includes('ring') && !nm.includes('collar') && !nm.includes('socket') &&
+          !nm.includes('shroud') && !nm.includes('manifold') && !nm.includes('vent');
         if (!isNozzleBell) return;
-        const curWorldBotY = anchorY + (m.geometry.boundingBox.min.y + (m.position?.y || 0)) * dScaleY;
-        if (curWorldBotY < minClearWorldY) {
-          const liftY = Math.min(1.8, (minClearWorldY - curWorldBotY) / Math.max(0.5, dScaleY));
-          m.position.y += liftY;
-          m.position.z -= Math.min(0.8, liftY * 0.4) / Math.max(0.5, dScaleZ * 0.72);
-          m.userData.initialPosition = m.position.clone();
+        const bb = m.geometry.boundingBox;
+        const cx = (bb.min.x + bb.max.x) * 0.5 + (m.position?.x || 0);
+        // Only angle bells sitting inside the rear waist-belt corridor (keep outboard wing/binder bells untouched)
+        if (Math.abs(cx) > 20.0) return;
+        const h = bb.max.y - bb.min.y;
+        if (h < 2.0) return;
+        const curBotY = anchorY + (bb.min.y + (m.position?.y || 0)) * dScaleY;
+        const curFrontZ = anchorZ + (bb.max.z + (m.position?.z || 0)) * dScaleZ;
+        // Skip bells already cleanly above the belt OR already cleanly behind the gold buckle
+        if (curBotY >= beltTopY || curFrontZ <= buckleBackZ) return;
+
+        // Compute exact top-neck gimbal pivot P from top 18% vertices of the bell cone
+        const posAttr = m.geometry.attributes.position;
+        const topCutY = bb.max.y - h * 0.18;
+        let px = 0, py = 0, pz = 0, pCnt = 0;
+        const sampleVerts = [];
+        const step = Math.max(1, Math.floor(posAttr.count / 96));
+        for (let i = 0; i < posAttr.count; i++) {
+          const vx = posAttr.getX(i), vy = posAttr.getY(i), vz = posAttr.getZ(i);
+          if (vy >= topCutY) { px += vx; py += vy; pz += vz; pCnt++; }
+          if (i % step === 0) sampleVerts.push(vx, vy, vz);
         }
+        if (pCnt === 0) return;
+        px /= pCnt; py /= pCnt; pz /= pCnt;
+
+        // Find smallest clean rearward gimbal pitch (+rotation.x) in [0.22..0.72 rad] (13..41 deg)
+        // where EVERY bell vertex clears either above beltTopY OR behind buckleBackZ!
+        let chosenTilt = 0.72;
+        const ox = m.position?.x || 0, oy = m.position?.y || 0, oz = m.position?.z || 0;
+        for (let deg = 14; deg <= 42; deg += 2) {
+          const rad = deg * Math.PI / 180;
+          const cs = Math.cos(rad), sn = Math.sin(rad);
+          let clear = true;
+          for (let j = 0; j < sampleVerts.length; j += 3) {
+            const dy = sampleVerts[j + 1] - py;
+            const dz = sampleVerts[j + 2] - pz;
+            const ry = py + dy * cs - dz * sn + oy;
+            const rz = pz + dy * sn + dz * cs + oz;
+            const wy = anchorY + ry * dScaleY;
+            const wz = anchorZ + rz * dScaleZ;
+            if (wy < beltTopY && wz > buckleBackZ) {
+              clear = false;
+              break;
+            }
+          }
+          if (clear) {
+            chosenTilt = rad;
+            break;
+          }
+        }
+        // Apply exact gimbal rotation around top-neck pivot P (keeps neck 100% locked inside gimbal ring, child glow rotates coaxially!)
+        const cs = Math.cos(chosenTilt), sn = Math.sin(chosenTilt);
+        const rxY = py * cs - pz * sn;
+        const rxZ = py * sn + pz * cs;
+        m.rotation.x += chosenTilt;
+        m.position.y += (py - rxY);
+        m.position.z += (pz - rxZ);
+        m.userData.initialPosition = m.position.clone();
       });
     }
     // Exact Right-Fist Grip Auto-Centering & Kinetic Lance Tonfa-Grip Hardware (aux_weapon):
@@ -13220,7 +13636,7 @@ function applyExplodedDisplacement(factor) {
         _syncMixerUi();
       };
 
-      // Sync Battle Cinema Bar BGM/Track buttons & Mixer Popover with battleAudio UI state
+      // Sync Battle Cinema Bar BGM/Track buttons & Volume Mixer with battleAudio UI state (consistent with Hangar/Office/Constellation)
       const origUpdateUi = battleAudio._updateUi.bind(battleAudio);
       battleAudio._updateUi = function () {
         origUpdateUi();
@@ -13228,13 +13644,13 @@ function applyExplodedDisplacement(factor) {
         const btn = document.getElementById('btn-battle-bgm');
         if (btn) {
           btn.classList.toggle('active', this.isPlaying);
-          btn.textContent = this.isPlaying ? '🔊 BGM ON' : '🔇 BGM OFF';
+          btn.textContent = this.isPlaying ? '🔊 BGM' : '🔇 BGM';
         }
         const trBtn = document.getElementById('btn-battle-track');
         if (trBtn && tr) {
           trBtn.classList.toggle('active', this.isPlaying);
-          trBtn.textContent = `🎶 ${tr.shortName}`;
-          trBtn.title = `Switch Music (${this.trackIndex + 1}/${this.tracks.length}: ${tr.name})`;
+          trBtn.textContent = `🎵 ${tr.shortName}`;
+          trBtn.title = `Switch Mecha Battle Track (Current: ${tr.name})`;
         }
         _syncMixerUi();
       };
@@ -13525,7 +13941,7 @@ function applyExplodedDisplacement(factor) {
       // 4. DORSAL BACKPACK / STRIKER PACK (HP-00) — 5 Distinct Active Archetypes
       // =======================================================================
       if (sg === 'dorsal_pack') {
-        const hasSalvoName = /(missile|rocket|salvo|barrage|bombard|launcher|tube|pod)/.test(nmTxt);
+        const hasSalvoName = /(missile|rocket|salvo|barrage|bombard|launcher|tube|pod|container)/.test(txt);
         const hasFunnelName = /(funnel|bit|dragoon|halo|psycho|fin)/.test(nmTxt);
         const hasArtilleryName = /(artillery|cannon|rail|hyper|twin_beam|mega|bazooka|buster)/.test(txt);
         if (hasFunnelName) {
@@ -13536,10 +13952,10 @@ function applyExplodedDisplacement(factor) {
             slotGroup: sg,
             roleBadge: hasSalvoName ? 'FUNNEL & SALVO ROCKET PACK' : 'PSYCHO-BIT FUNNEL PACK',
             hudTag: hasSalvoName ? 'BITS + ROCKETS' : 'ORBIT BITS',
-            pros: hasSalvoName ? ['4-6 Autonomous Bits', '8-Missile Salvo Bay'] : ['+10% Firepower', '4-6 Autonomous Flanking Bits'],
+            pros: hasSalvoName ? ['4-6 Autonomous Bits', '6-Tube Rocket Salvo'] : ['+10% Firepower', '4-6 Autonomous Flanking Bits'],
             cons: ['-5% Evade', '-3% Speed'],
             effect: hasSalvoName
-              ? 'Deploys autonomous flanking funnels AND fires 8-missile curving dorsal rocket barrages.'
+              ? 'Launches 6 homing rockets directly from the twin gold funnel tubes AND deploys autonomous flanking bits.'
               : 'Launches autonomous remote funnels that orbit targets & bypass frontal shields from 360 deg.',
             flags: { hasDorsalFunnels: true, hasDorsalMissiles: hasSalvoName },
             stats
@@ -14158,6 +14574,10 @@ const BATTLE_SPAWN_SLOTS = [
 
 const battleEngine = {
   initialized: false,
+  matchMode: 'ffa',          // 'ffa' (4-Way FFA) | '1v1' (Duel) | '2v2' (Team Alpha vs Team Omega)
+  duelP1: 'vanguard_rx',
+  duelP2: 'enemy_sazabi',
+  teamPairing: 'vg_zk',      // 'vg_zk' | 'vg_gf' | 'vg_sz'
   root: null,
   arenaGroup: null,
   vfxGroup: null,
@@ -14194,6 +14614,14 @@ const battleEngine = {
   hudSyncAcc: 0,
   vfx: null
 };
+
+function _isHostileCombatant(a, b) {
+  if (!a || !b || a === b || a.idx === b.idx) return false;
+  if (battleEngine.matchMode === '2v2' && a.team && b.team) {
+    return a.team !== b.team;
+  }
+  return true;
+}
 
 // Exact Analytical Critically-Damped Spring (Unity Mathf.SmoothDamp formulation: zeta = 1.0, ZERO oscillation/jitter!)
 // Produces buttery-smooth, heavy 60-ton hydraulic mecha articulation with natural acceleration & zero wobble!
@@ -16332,17 +16760,50 @@ function _getZoneMountPos(c, zoneKey, sideSign, outVec, tubeIdx = 0, totalTubes 
           _tipInvMat.copy(cont.matrixWorld).invert();
           _tipLocalFwd.copy(forward).transformDirection(_tipInvMat).normalize();
           const tubeRx = /(tube|warhead|missile|rocket|cell|nozzle|cone|cap|bore|barrel|pod_cap|launcher_tube)/i;
+          const funnelTubeRx = /psycommu_funnels_gold/i;
           const explicitTubes = [], frontPts = [];
+          const funnelTipsPos = [], funnelTipsNeg = [];
           let maxP = -Infinity, minP = Infinity;
           cont.traverse(node => {
             if (!node.isMesh || !node.visible || !node.geometry?.attributes?.position) return;
             _tipRelMat.multiplyMatrices(_tipInvMat, node.matrixWorld);
             if (!node.geometry.boundingBox) node.geometry.computeBoundingBox();
             const bb = node.geometry.boundingBox;
-            if (bb && !bb.isEmpty() && tubeRx.test(node.name || '')) {
+            const posAttr = node.geometry.attributes.position;
+            if (funnelTubeRx.test(node.name || '') && bb && !bb.isEmpty()) {
+              // Extract the 3 exact top tips of the 3 gold launch tubes on this container pod!
+              const pts = [];
+              let maxY = -Infinity, minZ = Infinity, maxZ = -Infinity, sumX = 0;
+              for (let i = 0; i < posAttr.count; i++) {
+                _tipV.fromBufferAttribute(posAttr, i).applyMatrix4(_tipRelMat);
+                if (_tipV.y > maxY) maxY = _tipV.y;
+                sumX += _tipV.x;
+                pts.push(_tipV.x, _tipV.y, _tipV.z);
+              }
+              const topPts = [];
+              for (let j = 0; j < pts.length; j += 3) {
+                if (pts[j + 1] >= maxY - 2.0) {
+                  topPts.push(pts[j], pts[j + 1], pts[j + 2]);
+                  if (pts[j + 2] < minZ) minZ = pts[j + 2];
+                  if (pts[j + 2] > maxZ) maxZ = pts[j + 2];
+                }
+              }
+              const targetArr = (sumX / Math.max(1, posAttr.count)) >= 0 ? funnelTipsPos : funnelTipsNeg;
+              const zSpan = Math.max(0.5, maxZ - minZ);
+              for (let b = 0; b < 3; b++) {
+                const zLo = minZ + (b / 3) * zSpan - 0.05;
+                const zHi = minZ + ((b + 1) / 3) * zSpan + 0.05;
+                let bx = 0, by = 0, bz = 0, bc = 0;
+                for (let j = 0; j < topPts.length; j += 3) {
+                  if (topPts[j + 2] >= zLo && topPts[j + 2] <= zHi) {
+                    bx += topPts[j]; by += topPts[j + 1]; bz += topPts[j + 2]; bc++;
+                  }
+                }
+                if (bc > 0) targetArr.push(new THREE.Vector3(bx / bc, by / bc + 0.9, bz / bc));
+              }
+            } else if (bb && !bb.isEmpty() && tubeRx.test(node.name || '')) {
               explicitTubes.push(bb.getCenter(new THREE.Vector3()).applyMatrix4(_tipRelMat));
             }
-            const posAttr = node.geometry.attributes.position;
             const step = Math.max(1, Math.floor(posAttr.count / 320));
             for (let i = 0; i < posAttr.count; i += step) {
               _tipV.fromBufferAttribute(posAttr, i).applyMatrix4(_tipRelMat);
@@ -16352,8 +16813,12 @@ function _getZoneMountPos(c, zoneKey, sideSign, outVec, tubeIdx = 0, totalTubes 
               frontPts.push(_tipV.x, _tipV.y, _tipV.z, proj);
             }
           });
+          cont.userData._funnelTipsPos = funnelTipsPos;
+          cont.userData._funnelTipsNeg = funnelTipsNeg;
           let locals = [];
-          if (explicitTubes.length >= 2) {
+          if (funnelTipsPos.length > 0 || funnelTipsNeg.length > 0) {
+            locals = [...funnelTipsPos, ...funnelTipsNeg];
+          } else if (explicitTubes.length >= 2) {
             locals = explicitTubes.map(v => v.addScaledVector(_tipLocalFwd, 1.5));
           } else if (Number.isFinite(maxP) && frontPts.length > 0) {
             const tol = Math.max(2.0, Math.max(1.0, maxP - minP) * 0.11);
@@ -16386,6 +16851,11 @@ function _getZoneMountPos(c, zoneKey, sideSign, outVec, tubeIdx = 0, totalTubes 
           cont.userData._tubeLocals = locals;
           cont.userData._tubeGridKey = key;
           cont.userData._tubeGridValid = true;
+        }
+        const fTips = sideSign > 0 ? cont.userData._funnelTipsPos : (sideSign < 0 ? cont.userData._funnelTipsNeg : null);
+        if (fTips && fTips.length > 0) {
+          outVec.copy(fTips[Math.floor(Math.abs(tubeIdx) / 2) % fTips.length]).applyMatrix4(cont.matrixWorld);
+          if (_isAnchorNearCombatant(c, outVec)) return outVec;
         }
         const tList = cont.userData._tubeLocals;
         if (tList && tList.length > 0) {
@@ -17499,14 +17969,22 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
       battleEngine.combatants.forEach((c) => {
         const card = document.createElement('div');
         card.className = 'battle-unit-card';
-        card.style.setProperty('--bu-accent', c.base.accent);
+        const teamAccent = (battleEngine.matchMode === '2v2' || battleEngine.matchMode === '1v1')
+          ? (c.team === 'A' ? '#38bdf8' : (c.team === 'B' ? '#fb7185' : c.base.accent))
+          : c.base.accent;
+        card.style.setProperty('--bu-accent', teamAccent);
+        const teamBadge = battleEngine.matchMode === '2v2'
+          ? `<span class="bu-team-badge ${c.team === 'A' ? 'team-a' : 'team-b'}">${c.team === 'A' ? 'TEAM A' : 'TEAM B'}</span>`
+          : (battleEngine.matchMode === '1v1'
+            ? `<span class="bu-team-badge ${c.team === 'A' ? 'team-a' : 'team-b'}">${c.team === 'A' ? 'P1' : 'P2'}</span>`
+            : '');
         const modBadge = c.mods.mountedCount > 0 ? `${c.mods.mountedCount} MODS` : 'STOCK';
         const tagsHtml = (c.mods.hudTags && c.mods.hudTags.length > 0)
           ? `<div class="bu-tags">${c.mods.hudTags.slice(0, 2).map(t => `<span class="bu-tag">${t}</span>`).join('')}</div>`
           : '';
         card.innerHTML = `
           <div class="bu-head">
-            <span class="bu-name">${c.base.name}</span>
+            <span class="bu-name">${teamBadge}${c.base.name}</span>
             <span class="bu-mods">${modBadge}</span>
           </div>
           <div class="bu-bar-row">
@@ -17588,6 +18066,7 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
     // =========================================================================
     function _applyCombatHit(attacker, target, rawBaseDmg, weaponImpact, hitPos, opts = {}) {
       if (!target || !target.alive || battleEngine.roundOver) return;
+      if (attacker && !_isHostileCombatant(attacker, target)) return;
       const headWorld = _bV4.set(target.x, target.y + (target.unitCtx.scaledHeight || 180) * 0.72, target.z);
 
       // Record live threat timestamp so Utility AI intelligently reacts with SHIELD_GUARD / evasion!
@@ -17875,65 +18354,102 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
       _spawnCombatCallout(_bV2.set(victim.x, victim.y + 150 * victim.unitCtx.heightScale, victim.z), `KO! (${victim.rankLabel})`, 'ko');
 
       // Dramatic Kill-Cam Slow-Mo on KO!
-      battleEngine.killCamTimer = aliveRemaining.length === 1 ? 1.55 : 0.85;
+      const isTeamMode = battleEngine.matchMode === '2v2';
+      const aliveTeams = isTeamMode ? new Set(aliveRemaining.map(c => c.team)) : null;
+      const matchEnded = isTeamMode ? (aliveTeams.size <= 1) : (aliveRemaining.length <= 1);
+      battleEngine.killCamTimer = matchEnded ? 1.55 : 0.85;
       battleEngine.killCamVictim = victim;
       battleEngine.killCamKiller = killer || null;
 
-      if (aliveRemaining.length === 1) {
+      if (isTeamMode && aliveTeams.size === 1) {
+        const winTeam = [...aliveTeams][0];
+        const winners = battleEngine.combatants.filter(c => c.team === winTeam);
+        winners.forEach(w => { w.rank = 1; w.rankLabel = 'WIN'; });
+        const mvp = [...winners].sort((a, b) => b.damageDealt - a.damageDealt)[0] || aliveRemaining[0];
+        battleEngine.roundOver = true;
+        battleEngine.winnerId = mvp.id;
+        _showBattleVictoryBanner(mvp, winTeam);
+      } else if (aliveRemaining.length === 1) {
         const champ = aliveRemaining[0];
         champ.rank = 1;
         champ.rankLabel = '1ST';
         battleEngine.eliminationOrder.push(champ);
         battleEngine.roundOver = true;
         battleEngine.winnerId = champ.id;
-        _showBattleVictoryBanner(champ);
+        _showBattleVictoryBanner(champ, null);
       } else if (aliveRemaining.length === 0 && !battleEngine.roundOver) {
         // Simultaneous-frame KO tie-breaker: highest damageDealt is strictly single champion
         const sorted = [...battleEngine.combatants].sort((a, b) => b.damageDealt - a.damageDealt);
         const champ = sorted[0];
         champ.rank = 1;
-        champ.rankLabel = '1ST';
+        champ.rankLabel = isTeamMode ? 'WIN' : '1ST';
         battleEngine.roundOver = true;
         battleEngine.winnerId = champ.id;
-        _showBattleVictoryBanner(champ);
+        _showBattleVictoryBanner(champ, isTeamMode ? champ.team : null);
       }
       _syncBattleHudVisuals();
     }
 
-    function _showBattleVictoryBanner(champ) {
+    function _showBattleVictoryBanner(champ, winTeam = null) {
       const banner = document.getElementById('battle-victory-banner');
+      const crownEl = banner?.querySelector('.bv-crown');
       const nameEl = document.getElementById('bv-winner-name');
       const subEl = document.getElementById('bv-winner-sub');
       const rankEl = document.getElementById('bv-rankings');
       if (!banner) return;
 
+      const is2v2 = battleEngine.matchMode === '2v2' && winTeam;
+      const is1v1 = battleEngine.matchMode === '1v1';
+      if (crownEl) {
+        crownEl.textContent = is2v2
+          ? '🏆 COMBAT DEBRIEF // 2 VS 2 TEAM VICTORY'
+          : (is1v1 ? '🏆 COMBAT DEBRIEF // 1 VS 1 DUEL CHAMPION' : '🏆 COMBAT DEBRIEF // LAST FRAME OPERATIONAL');
+      }
       const modNote = champ.mods.mountedCount > 0 ? `${champ.mods.mountedCount} Mounted Modular Parts` : 'Stock Factory Loadout';
       if (nameEl) {
-        nameEl.textContent = champ.base.name;
-        nameEl.style.color = champ.base.accent;
-      }
-      if (subEl) {
-        subEl.textContent = `${modNote} • ${champ.kills} KOs • ${champ.damageDealt.toLocaleString()} DMG • ${Math.round(battleEngine.roundTime)}s`;
+        if (is2v2) {
+          const teamMembers = battleEngine.combatants.filter(c => c.team === winTeam);
+          nameEl.textContent = winTeam === 'A' ? 'TEAM ALPHA WINS!' : 'TEAM OMEGA WINS!';
+          nameEl.style.color = winTeam === 'A' ? '#38bdf8' : '#fb7185';
+          if (subEl) {
+            const names = teamMembers.map(m => m.base.shortName).join(' + ');
+            const totDmg = teamMembers.reduce((s, m) => s + m.damageDealt, 0);
+            const totKo = teamMembers.reduce((s, m) => s + m.kills, 0);
+            subEl.textContent = `${names} • ${totKo} KOs • ${totDmg.toLocaleString()} Team DMG • ${Math.round(battleEngine.roundTime)}s`;
+          }
+        } else {
+          nameEl.textContent = champ.base.name;
+          nameEl.style.color = champ.base.accent;
+          if (subEl) {
+            subEl.textContent = `${modNote} • ${champ.kills} KOs • ${champ.damageDealt.toLocaleString()} DMG • ${Math.round(battleEngine.roundTime)}s`;
+          }
+        }
       }
       if (rankEl) {
-        const ranked = [...battleEngine.combatants].sort((a, b) => (a.rank || 4) - (b.rank || 4));
-        rankEl.innerHTML = ranked.map(c => `
+        const ranked = [...battleEngine.combatants].sort((a, b) => (a.rank || 4) - (b.rank || 4) || b.damageDealt - a.damageDealt);
+        rankEl.innerHTML = ranked.map(c => {
+          const tTag = battleEngine.matchMode === '2v2' ? `[${c.team === 'A' ? 'TEAM A' : 'TEAM B'}] ` : '';
+          return `
           <div class="bv-rank-row ${c.rank === 1 ? 'rk-1st' : ''}" style="--rk-accent:${c.base.accent};">
-            <strong>${c.rankLabel || '4TH'} • ${c.base.name}</strong><br>
+            <strong>${c.rankLabel || '4TH'} • ${tTag}${c.base.name}</strong><br>
             <span style="color:#94a3b8;">${c.kills} KOs • ${c.damageDealt.toLocaleString()} DMG • ${c.blockedCount} BLK • ${c.mods.mountedCount > 0 ? `${c.mods.mountedCount} Mods` : 'Stock'}</span>
           </div>
-        `).join('');
+        `;
+        }).join('');
       }
       banner.classList.add('visible');
       battleAudio?.playVictoryFanfare();
-      showToast(`🏆 LAST SUIT STANDING: ${champ.base.name} WINS!`, true);
+      const winToast = is2v2
+        ? `🏆 ${winTeam === 'A' ? 'TEAM ALPHA' : 'TEAM OMEGA'} WINS 2 VS 2!`
+        : (is1v1 ? `🏆 1 VS 1 DUEL WINNER: ${champ.base.name}!` : `🏆 LAST SUIT STANDING: ${champ.base.name} WINS!`);
+      showToast(winToast, true);
     }
 
     // =========================================================================
-    // G. UTILITY-BASED 4-WAY TARGETING & 8-STATE COMBAT AI FSM
+    // G. UTILITY-BASED TARGETING & 8-STATE COMBAT AI FSM (FFA / 1v1 / 2v2)
     // =========================================================================
     function _pickUtilityTarget(c) {
-      const aliveEnemies = battleEngine.combatants.filter(o => o.alive && o !== c);
+      const aliveEnemies = battleEngine.combatants.filter(o => o.alive && _isHostileCombatant(c, o));
       if (aliveEnemies.length === 0) return -1;
       let maxHpAlive = 1;
       for (const o of aliveEnemies) if (o.hp > maxHpAlive) maxHpAlive = o.hp;
@@ -17983,7 +18499,7 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
 
       // 1. Hand Weapon Special (strictly obeys equipped hand weapon: melee NEVER shoots phantom beams/bullets!)
       if (isHandMelee) {
-        if (c.mods?.hasThrowableHandRocket && !c.handRocketThrown && typeof _throwHandheldRocket === 'function') {
+        if (typeof _canThrowHandheldRocketNow === 'function' && _canThrowHandheldRocketNow(c) && typeof _throwHandheldRocket === 'function') {
           _throwHandheldRocket(c, target);
         }
         _startOverchargedMelee('HYPER SABER OVERDRIVE');
@@ -18042,13 +18558,13 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
       } else {
         if (c.mods.hasShoulderMissiles) _queueItanoSalvo(c.idx, target.idx, 'shoulder_pods', 5, false);
         if (c.mods.hasDorsalFunnels) _launchOrbitFunnels(c, target.idx, 3, 'cyan');
-        else if (c.mods.hasDorsalMissiles) _queueItanoSalvo(c.idx, target.idx, 'dorsal_pack', 6, false);
+        if (c.mods.hasDorsalMissiles) _queueItanoSalvo(c.idx, target.idx, 'dorsal_pack', 6, false);
       }
       _addTrauma(0.24);
     }
 
     function _firePrimaryWeapon(c, target) {
-      if (c.mods?.hasThrowableHandRocket && !c.handRocketThrown && battleEngine.roundTime > 0.9 && typeof _throwHandheldRocket === 'function') {
+      if (typeof _canThrowHandheldRocketNow === 'function' && _canThrowHandheldRocketNow(c) && typeof _throwHandheldRocket === 'function') {
         if (_throwHandheldRocket(c, target)) { c.fireCooldown = 1.25; return; }
       }
       const muz = _getMuzzleWorldPos(c, _bV1).clone();
@@ -22593,9 +23109,10 @@ window.__mixamoCatalog = {
         if (b.age >= b.maxAge || b.pos.lengthSq() > 3400 * 3400) {
           b.active = false; b.mesh.visible = false; continue;
         }
-        // Check hit against any living enemy combatant
+        // Check hit against any living hostile combatant
+        const bAtt = battleEngine.combatants[b.attackerIdx];
         for (const t of battleEngine.combatants) {
-          if (!t.alive || t.idx === b.attackerIdx) continue;
+          if (!t.alive || !_isHostileCombatant(bAtt, t)) continue;
           const dx = b.pos.x - t.x;
           const dy = b.pos.y - (t.y + 92 * t.unitCtx.heightScale);
           const dz = b.pos.z - t.z;
@@ -22627,8 +23144,9 @@ window.__mixamoCatalog = {
         tr.age += dt;
         tr.pos.addScaledVector(tr.vel, dt);
         let hit = false;
+        const trAtt = battleEngine.combatants[tr.attackerIdx];
         for (const t of battleEngine.combatants) {
-          if (!t.alive || t.idx === tr.attackerIdx) continue;
+          if (!t.alive || !_isHostileCombatant(trAtt, t)) continue;
           const dx = tr.pos.x - t.x, dz = tr.pos.z - t.z;
           const dy = tr.pos.y - (t.y + 92 * t.unitCtx.heightScale);
           if (dx * dx + dz * dz < (t.hitboxRadius + 5) ** 2 && Math.abs(dy) < 75 * t.unitCtx.heightScale) {
@@ -22659,9 +23177,10 @@ window.__mixamoCatalog = {
         if (!m.active) continue;
         missileDirty = true;
         m.age += dt;
+        const mAtt = battleEngine.combatants[m.attackerIdx];
         let tgt = battleEngine.combatants[m.targetIdx];
-        if (!tgt || !tgt.alive) {
-          tgt = battleEngine.combatants.find(c => c.alive && c.idx !== m.attackerIdx) || null;
+        if (!tgt || !tgt.alive || !_isHostileCombatant(mAtt, tgt)) {
+          tgt = battleEngine.combatants.find(c => c.alive && _isHostileCombatant(mAtt, c)) || null;
           if (tgt) m.targetIdx = tgt.idx;
         }
         const tgtPos = tgt
@@ -22921,7 +23440,7 @@ window.__mixamoCatalog = {
           let beamLen = MAX_BEAM_LEN, hitUnit = null;
           const hitRadBase = Math.max(3.5, 11.5 * widSc);
           for (const e of battleEngine.combatants) {
-            if (!e.alive || e.idx === att.idx) continue;
+            if (!e.alive || !_isHostileCombatant(att, e)) continue;
             const ex = e.x - beamOrigin.x, ey = (e.y + 92 * e.unitCtx.heightScale) - beamOrigin.y, ez = e.z - beamOrigin.z;
             const proj = ex * dir.x + ey * dir.y + ez * dir.z;
             if (proj <= 20 || proj >= beamLen) continue;
@@ -22985,7 +23504,7 @@ window.__mixamoCatalog = {
         f.age += dt;
         const att = battleEngine.combatants[f.attackerIdx];
         let tgt = battleEngine.combatants[f.targetIdx];
-        if (!tgt || !tgt.alive) tgt = battleEngine.combatants.find(c => c.alive && c.idx !== f.attackerIdx);
+        if (!tgt || !tgt.alive || !_isHostileCombatant(att, tgt)) tgt = battleEngine.combatants.find(c => c.alive && _isHostileCombatant(att, c));
 
         if (!att || !att.alive || f.age >= f.maxAge) {
           f.active = false;
@@ -23596,6 +24115,15 @@ window.__mixamoCatalog = {
       }
     }
 
+    function _canThrowHandheldRocketNow(c) {
+      if (!c || !c.alive || !c.mods?.hasThrowableHandRocket || c.handRocketThrown) return false;
+      const hpFrac = (c.hp || 0) / Math.max(1, c.maxHp || 1);
+      const rt = (typeof battleEngine !== 'undefined' && battleEngine?.roundTime) ? battleEngine.roundTime : 0;
+      // Use the rocket melee weapon to slash & fight first; only hurl it as a desperation rocket
+      // after own HP has dropped significantly (<= 45% after fighting >= 6s, or <= 30% critical after 3s).
+      return (hpFrac <= 0.45 && rt >= 6.0) || (hpFrac <= 0.30 && rt >= 3.0);
+    }
+
     function _throwHandheldRocket(c, target) {
       const vfxGroup = battleEngine.vfx?.group;
       if (!c || !c.alive || !c.mods?.hasThrowableHandRocket || c.handRocketThrown || !vfxGroup) return false;
@@ -23717,9 +24245,10 @@ window.__mixamoCatalog = {
         const hitFloor = (r.pos.y <= 8);
         if (hitTarget || hitFloor || r.age >= r.maxAge) {
           if (!hitTarget) {
+            const rAtt = battleEngine.combatants?.[r.attackerIdx];
             let bestD = 240;
             for (const o of (battleEngine.combatants || [])) {
-              if (!o.alive || o.idx === r.attackerIdx) continue;
+              if (!o.alive || !_isHostileCombatant(rAtt, o)) continue;
               const d = Math.hypot(o.x - r.pos.x, o.z - r.pos.z);
               if (d < bestD) { bestD = d; hitTarget = o; }
             }
@@ -23814,6 +24343,8 @@ window.__mixamoCatalog = {
         u.holder.position.y = 0;
         if (!Number.isFinite(u.holder.scale.x) || u.holder.scale.x <= 0) u.holder.scale.set(1, 1, 1);
       }
+      if (u.holder) u.holder.visible = true;
+      if (u.badgeEl) u.badgeEl.style.display = '';
       if (u.model) u.model.visible = true;
       _resetRigToRestPose(u.kinematicRig);
       if (Array.isArray(u._battleBrokenMeshes)) {
@@ -23877,12 +24408,59 @@ window.__mixamoCatalog = {
       // Dispose any prior AnimationMixer instances cleanly before starting a fresh round
       battleEngine.combatants?.forEach(c => { c.animCtrl?.dispose(); });
 
-      // Snapshot EVERY unit's exact mounted parts without touching/resetting them!
-      battleEngine.combatants = state.lineupUnits.map((u, idx) => {
+      const mode = battleEngine.matchMode || 'ffa';
+      const PAIR_MAP = {
+        vg_zk: ['vanguard_rx', 'enemy_zaku'],
+        vg_gf: ['vanguard_rx', 'enemy_gouf'],
+        vg_sz: ['vanguard_rx', 'enemy_sazabi']
+      };
+      const teamASet = new Set(PAIR_MAP[battleEngine.teamPairing] || PAIR_MAP.vg_zk);
+
+      let participating = state.lineupUnits;
+      if (mode === '1v1') {
+        const u1 = state.lineupUnits.find(u => u.id === battleEngine.duelP1) || state.lineupUnits[0];
+        const u2 = state.lineupUnits.find(u => u.id === battleEngine.duelP2 && u !== u1) || state.lineupUnits.find(u => u !== u1) || state.lineupUnits[1];
+        participating = [u1, u2].filter(Boolean);
+        state.lineupUnits.forEach(u => {
+          const inDuel = participating.includes(u);
+          if (u.holder) u.holder.visible = inDuel;
+          if (u.badgeEl) u.badgeEl.style.display = inDuel ? '' : 'none';
+        });
+      } else {
+        state.lineupUnits.forEach(u => {
+          if (u.holder) u.holder.visible = true;
+          if (u.badgeEl) u.badgeEl.style.display = '';
+        });
+      }
+
+      const DUEL_SLOTS = [
+        { x: -720, z: 0, yaw: Math.PI * 0.5 },
+        { x: 720, z: 0, yaw: -Math.PI * 0.5 }
+      ];
+      const TEAM_A_SLOTS = [
+        { x: -820, z: -380, yaw: Math.PI * 0.5 },
+        { x: -820, z: 380, yaw: Math.PI * 0.5 }
+      ];
+      const TEAM_B_SLOTS = [
+        { x: 820, z: -380, yaw: -Math.PI * 0.5 },
+        { x: 820, z: 380, yaw: -Math.PI * 0.5 }
+      ];
+      let aSlotIdx = 0, bSlotIdx = 0;
+
+      // Snapshot EVERY participating unit's exact mounted parts without touching/resetting them!
+      battleEngine.combatants = participating.map((u, idx) => {
         _restoreUnitOpticsAndPose(u);
         const base = BATTLE_BASE_STATS[u.id] || BATTLE_BASE_STATS.vanguard_rx;
         const mods = _inspectMountedLoadoutForCombat(u, base);
-        const slot = shuffledSlots[idx % shuffledSlots.length];
+        let team = null;
+        let slot = shuffledSlots[idx % shuffledSlots.length];
+        if (mode === '1v1') {
+          team = idx === 0 ? 'A' : 'B';
+          slot = DUEL_SLOTS[idx % 2];
+        } else if (mode === '2v2') {
+          team = teamASet.has(u.id) ? 'A' : 'B';
+          slot = team === 'A' ? TEAM_A_SLOTS[(aSlotIdx++) % 2] : TEAM_B_SLOTS[(bSlotIdx++) % 2];
+        }
 
         // Per-round stochastic initiative / aggression / reflex seed (guarantees fair random win/lose!)
         const randInit = 0.88 + Math.random() * 0.24;   // +-12%
@@ -23891,7 +24469,7 @@ window.__mixamoCatalog = {
 
         const maxHp = Math.round((base.hp + mods.hpBonus) * (0.96 + Math.random() * 0.08));
         const maxShieldHp = mods.hasShield ? Math.round((22000 + (mods.hpBonus || 0) * 0.85) * (1.0 + (mods.blockBonus || 0) * 1.5)) : 0;
-        // Ground-first proportional tactical opening: 3 units on deck (Walk / Skate), 0 forced flyers at bell!
+        // Ground-first proportional tactical opening: units start on deck (Walk / Skate), 0 forced flyers at bell!
         const startY = 0;
         const initOrbitAngle = Math.atan2(slot.z, slot.x);
         u.holder.position.set(slot.x, startY, slot.z);
@@ -23900,6 +24478,7 @@ window.__mixamoCatalog = {
         const cObj = {
           idx,
           id: u.id,
+          team,
           unitCtx: u,
           base,
           mods,
@@ -23951,7 +24530,7 @@ window.__mixamoCatalog = {
           aiState: idx === 1 ? 'BOOST_SKATE' : 'GROUND_STRIDE',
           stateTimer: 1.8 + Math.random() * 1.5,
           retargetTimer: 0.4 + idx * 0.25,
-          targetIdx: (idx + 1) % state.lineupUnits.length,
+          targetIdx: (idx + 1) % participating.length,
           lastAttackerIdx: -1,
           fireCooldown: 0.55 + idx * 0.22,
           ballisticCooldown: 0.42 + idx * 0.16,
@@ -23971,9 +24550,24 @@ window.__mixamoCatalog = {
         return cObj;
       });
 
+      // Guarantee every combatant's initial target is strictly hostile (crucial in 2v2!)
+      battleEngine.combatants.forEach(c => {
+        const foe = battleEngine.combatants.find(o => _isHostileCombatant(c, o));
+        if (foe) c.targetIdx = foe.idx;
+      });
+
       _rebuildBattleTopHud();
       _syncBattleHudVisuals();
-      showToast('⚔️ BATTLE ROYALE STARTED — 4-Way Free-For-All (Last Suit Standing)!', true);
+      const modeBtn = document.getElementById('btn-battle-mode-cycle');
+      if (modeBtn) {
+        modeBtn.textContent = mode === '1v1' ? '🥊 1 VS 1' : (mode === '2v2' ? '🛡️ 2 VS 2' : '⚔️ 4-WAY FFA');
+      }
+      const modeToast = mode === '1v1'
+        ? `🥊 1 VS 1 DUEL — ${battleEngine.combatants.map(c => c.base.shortName).join(' vs ')}!`
+        : (mode === '2v2'
+          ? '🛡️ 2 VS 2 TEAM BATTLE — TEAM ALPHA vs TEAM OMEGA!'
+          : '⚔️ BATTLE ROYALE STARTED — 4-Way Free-For-All (Last Suit Standing)!');
+      showToast(modeToast, true);
     }
 
     async function enterBattleRoyale() {
@@ -24297,8 +24891,78 @@ window.__mixamoCatalog = {
     }
 
     // =========================================================================
-    // L. DOM BUTTON BINDINGS & MANUAL CAMERA HANDOFF
+    // L. DOM BUTTON BINDINGS & MANUAL CAMERA HANDOFF (FFA / 1v1 / 2v2)
     // =========================================================================
+    const _syncBattleModeMenuUi = () => {
+      const m = battleEngine.matchMode || 'ffa';
+      document.querySelectorAll('#lineup-battle-menu .bmode-tab').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.bmode === m);
+      });
+      const cfg1 = document.getElementById('battle-1v1-config');
+      const cfg2 = document.getElementById('battle-2v2-config');
+      if (cfg1) cfg1.style.display = m === '1v1' ? 'flex' : 'none';
+      if (cfg2) cfg2.style.display = m === '2v2' ? 'flex' : 'none';
+      const titleEl = document.getElementById('lbl-battle-launch-title');
+      const subEl = document.getElementById('lbl-battle-launch-sub');
+      const p1Name = BATTLE_BASE_STATS[battleEngine.duelP1]?.shortName || 'VX-01';
+      const p2Name = BATTLE_BASE_STATS[battleEngine.duelP2]?.shortName || 'SOVEREIGN';
+      if (titleEl) {
+        titleEl.textContent = m === '1v1'
+          ? `🥊 START 1 VS 1 DUEL (${p1Name} vs ${p2Name})`
+          : (m === '2v2' ? '🛡️ START 2 VS 2 TEAM BATTLE' : '⚔️ START BATTLE ROYALE (4-WAY FFA)');
+      }
+      if (subEl) {
+        subEl.textContent = m === '1v1'
+          ? 'Head-to-head duel with mounted parts • Last fighter standing wins'
+          : (m === '2v2'
+            ? 'Team Alpha (Cyan) vs Team Omega (Crimson) • Zero friendly fire'
+            : 'Fight with current mounted parts • Random Win / Lose • Last 1 Survivor');
+      }
+      const modeBtn = document.getElementById('btn-battle-mode-cycle');
+      if (modeBtn) {
+        modeBtn.textContent = m === '1v1' ? '🥊 1 VS 1' : (m === '2v2' ? '🛡️ 2 VS 2' : '⚔️ 4-WAY FFA');
+      }
+    };
+
+    document.querySelectorAll('#lineup-battle-menu .bmode-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        battleEngine.matchMode = btn.dataset.bmode || 'ffa';
+        _syncBattleModeMenuUi();
+      });
+    });
+    const _sel1v1P1 = document.getElementById('sel-1v1-p1');
+    const _sel1v1P2 = document.getElementById('sel-1v1-p2');
+    _sel1v1P1?.addEventListener('change', () => {
+      const prev = battleEngine.duelP1;
+      battleEngine.duelP1 = _sel1v1P1.value;
+      if (battleEngine.duelP1 === battleEngine.duelP2) {
+        battleEngine.duelP2 = prev;
+        if (_sel1v1P2) _sel1v1P2.value = prev;
+      }
+      _syncBattleModeMenuUi();
+    });
+    _sel1v1P2?.addEventListener('change', () => {
+      const prev = battleEngine.duelP2;
+      battleEngine.duelP2 = _sel1v1P2.value;
+      if (battleEngine.duelP2 === battleEngine.duelP1) {
+        battleEngine.duelP1 = prev;
+        if (_sel1v1P1) _sel1v1P1.value = prev;
+      }
+      _syncBattleModeMenuUi();
+    });
+    document.getElementById('sel-2v2-pairing')?.addEventListener('change', (e) => {
+      battleEngine.teamPairing = e.target.value || 'vg_zk';
+      _syncBattleModeMenuUi();
+    });
+    document.getElementById('btn-battle-mode-cycle')?.addEventListener('click', () => {
+      const order = ['ffa', '1v1', '2v2'];
+      const curIdx = order.indexOf(battleEngine.matchMode || 'ffa');
+      battleEngine.matchMode = order[(curIdx + 1) % order.length];
+      _syncBattleModeMenuUi();
+      if (state.battleMode) _startNewBattleRound();
+    });
+    _syncBattleModeMenuUi();
+
     document.getElementById('btn-start-battle')?.addEventListener('click', () => enterBattleRoyale());
     document.getElementById('btn-nav-battle')?.addEventListener('click', () => {
       if (state.battleMode) exitBattleRoyale(true);
