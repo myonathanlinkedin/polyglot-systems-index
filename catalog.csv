@@ -1,23 +1,23 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,"A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-04T20:02:47.071476+00:00
-002,Deterministic Combinatorial k-Dyck Edit Distance in O(n)+widetilde O (k³⁾ Time),Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-04T17:02:26.534208+00:00
-003,The emerging field of signal processing on graphs,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-04T17:01:38.193217+00:00
-004,GLI: Graph Learned Index for Dynamic Graph Search,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-04T14:03:10.220795+00:00
-005,"GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-04T13:01:46.620241+00:00
-006,One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-04T11:02:24.971802+00:00
-007,Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR Nano-Kernels,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-04T09:02:16.604690+00:00
-008,Diffusion probabilistic model for Tibetan painted sketch extraction,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-04T08:03:26.569516+00:00
-009,Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-04T05:01:37.268934+00:00
-010,Algorithms with predictions,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-04T01:02:23.470519+00:00
-011,Approximating the Geometric Graph Distance,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-03T23:03:04.344686+00:00
-012,Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-03T21:01:50.608923+00:00
-013,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T20:03:15.218715+00:00
-014,"The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:02:33.780797+00:00
-015,Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:01:51.387829+00:00
-016,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-03T13:01:54.018510+00:00
-017,Linearizability: a correctness condition for concurrent objects,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-03T11:02:54.455378+00:00
-018,Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware,Python,⚡ Low-Latency & Memory Systems,python-advanced-lab,main,2026-12-03T09:01:37.958400+00:00
-019,Advances and Open Problems in Federated Learning,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-03T08:02:51.392371+00:00
+001,Advances and Open Problems in Federated Learning,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-04T21:02:27.121264+00:00
+002,"A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-04T20:02:47.071476+00:00
+003,Deterministic Combinatorial k-Dyck Edit Distance in O(n)+widetilde O (k³⁾ Time),Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-04T17:02:26.534208+00:00
+004,The emerging field of signal processing on graphs,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-04T17:01:38.193217+00:00
+005,GLI: Graph Learned Index for Dynamic Graph Search,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-04T14:03:10.220795+00:00
+006,"GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-04T13:01:46.620241+00:00
+007,One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-04T11:02:24.971802+00:00
+008,Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR Nano-Kernels,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-04T09:02:16.604690+00:00
+009,Diffusion probabilistic model for Tibetan painted sketch extraction,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-04T08:03:26.569516+00:00
+010,Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-04T05:01:37.268934+00:00
+011,Algorithms with predictions,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-04T01:02:23.470519+00:00
+012,Approximating the Geometric Graph Distance,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-03T23:03:04.344686+00:00
+013,Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-03T21:01:50.608923+00:00
+014,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T20:03:15.218715+00:00
+015,"The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:02:33.780797+00:00
+016,Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:01:51.387829+00:00
+017,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-03T13:01:54.018510+00:00
+018,Linearizability: a correctness condition for concurrent objects,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-03T11:02:54.455378+00:00
+019,Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware,Python,⚡ Low-Latency & Memory Systems,python-advanced-lab,main,2026-12-03T09:01:37.958400+00:00
 020,Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-03T05:02:34.519298+00:00
 021,Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-03T05:01:38.609107+00:00
 022,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T02:02:52.553755+00:00
