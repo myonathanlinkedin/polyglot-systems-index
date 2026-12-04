@@ -2314,6 +2314,7 @@ body.wallpaper-capture-clean .corner-marker,
 body.wallpaper-capture-clean #hud-vis-bar,
 body.wallpaper-capture-clean #callout-layer,
 body.wallpaper-capture-clean #lineup-labels-layer,
+body.wallpaper-capture-clean #battle-hud-layer,
 body.wallpaper-capture-clean #btn-restore-top {
 opacity: 0 !important;
 pointer-events: none !important;
@@ -2651,6 +2652,81 @@ gap: 3px;
 #nav-header #btn-bgm-track {
 max-width: none;
 }
+}
+
+/* Unit Drawer: Live Search, 4-Type Tabs & Dedicated Custom Scrollbar */
+.unit-filter-bar { display: flex; flex-direction: column; gap: 5px; margin-bottom: 6px; }
+.unit-search-row { position: relative; display: flex; align-items: center; }
+.unit-search-input {
+  width: 100%; padding: 5px 24px 5px 9px; border-radius: 6px;
+  border: 1px solid rgba(0, 229, 255, 0.28); background: rgba(6, 13, 24, 0.78);
+  color: #e2e8f0; font-family: var(--font-mono); font-size: 9.2px; outline: none;
+  transition: border-color 0.18s ease, box-shadow 0.18s ease;
+}
+.unit-search-input:focus { border-color: rgba(0, 229, 255, 0.78); box-shadow: 0 0 0 2px rgba(0, 229, 255, 0.16); }
+.unit-search-clear {
+  position: absolute; right: 5px; background: transparent; border: none;
+  color: #94a3b8; font-size: 10px; cursor: pointer; padding: 2px 4px; line-height: 1;
+}
+.unit-search-clear:hover { color: #f8fafc; }
+.unit-type-tabs { display: flex; flex-wrap: wrap; gap: 4px; }
+.unit-type-tab {
+  flex: 1 1 auto; padding: 3px 6px; border-radius: 5px;
+  border: 1px solid rgba(148, 163, 184, 0.25); background: rgba(15, 23, 42, 0.65);
+  color: #cbd5e1; font-family: var(--font-mono); font-size: 8.2px; font-weight: 700;
+  letter-spacing: 0.03em; cursor: pointer; white-space: nowrap; transition: all 0.15s ease;
+}
+.unit-type-tab:hover { border-color: rgba(0, 229, 255, 0.55); color: #f8fafc; }
+.unit-type-tab.active {
+  background: rgba(0, 229, 255, 0.18); border-color: var(--accent-cyan);
+  color: var(--accent-cyan); box-shadow: 0 0 8px rgba(0, 229, 255, 0.22);
+}
+.unit-type-tab.fam-zaku.active { background: rgba(16, 185, 129, 0.20); border-color: #34d399; color: #6ee7b7; }
+.unit-type-tab.fam-gouf.active { background: rgba(59, 130, 246, 0.22); border-color: #60a5fa; color: #93c5fd; }
+.unit-type-tab.fam-sazabi.active { background: rgba(239, 68, 68, 0.20); border-color: #f87171; color: #fca5a5; }
+#unit-drawer .unit-roster {
+  max-height: 192px; overflow-y: auto; overflow-x: hidden; padding-right: 4px;
+  scrollbar-width: thin; scrollbar-color: rgba(0, 229, 255, 0.58) rgba(15, 23, 42, 0.55);
+}
+#unit-drawer .unit-roster::-webkit-scrollbar { width: 6px; }
+#unit-drawer .unit-roster::-webkit-scrollbar-track { background: rgba(15, 23, 42, 0.55); border-radius: 6px; }
+#unit-drawer .unit-roster::-webkit-scrollbar-thumb { background: rgba(0, 229, 255, 0.52); border-radius: 6px; }
+#unit-drawer .unit-roster::-webkit-scrollbar-thumb:hover { background: rgba(0, 229, 255, 0.85); }
+.unit-roster-empty {
+  padding: 12px 8px; text-align: center; font-family: var(--font-mono); font-size: 9px;
+  color: #94a3b8; border: 1px dashed rgba(148, 163, 184, 0.28); border-radius: 6px; margin-bottom: 6px;
+}
+@media (max-width: 768px) {
+  #unit-drawer {
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+  }
+  #unit-drawer .unit-filter-bar {
+    flex-shrink: 0;
+  }
+  #unit-drawer .unit-roster {
+    flex: 1 1 auto;
+    max-height: calc(100vh - 340px);
+    min-height: 140px;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+  .unit-type-tabs {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 4px;
+  }
+  .unit-type-tab {
+    font-size: 8.1px;
+    padding: 5px 4px;
+    min-height: 26px;
+    text-align: center;
+  }
+  .unit-search-input {
+    font-size: 11px;
+    padding: 6px 26px 6px 9px;
+  }
 }
 
 /* =====================================================================
@@ -3516,6 +3592,17 @@ background: rgba(16, 185, 129, 0.18);
 color: #a7f3d0;
 }
 
+.battle-ctrl-btn.wallpaper {
+border-color: rgba(0, 229, 255, 0.58);
+background: rgba(0, 229, 255, 0.16);
+color: #a5f3fc;
+}
+
+.battle-ctrl-btn.wallpaper:hover {
+background: rgba(0, 229, 255, 0.34);
+color: #ffffff;
+}
+
 .battle-ctrl-btn.unique {
 border-color: rgba(168, 85, 247, 0.65);
 background: rgba(168, 85, 247, 0.2);
@@ -4050,6 +4137,7 @@ text-overflow: ellipsis;
 .battle-ctrl-btn#btn-battle-mode-cycle,
 .battle-ctrl-btn#btn-battle-special,
 .battle-ctrl-btn#btn-battle-track,
+.battle-ctrl-btn#btn-battle-hide-hud,
 .battle-ctrl-btn#btn-battle-fullscreen,
 .battle-ctrl-btn#btn-battle-rematch,
 .battle-ctrl-btn#btn-battle-rematch-unique {
@@ -4335,24 +4423,39 @@ grid-template-columns: 1fr;
       </div>
     </div>
 
+    <div class="unit-filter-bar" aria-label="Filter and Search Mecha Units">
+      <div class="unit-search-row">
+        <input id="unit-search-input" class="unit-search-input" type="search" placeholder="Search unit code or name (e.g. NX-08, TR-12, Wolf, Sazabi)..." autocomplete="off" spellcheck="false" />
+        <button id="btn-clear-unit-search" class="unit-search-clear" type="button" title="Clear Unit Search" style="display:none;">✕</button>
+      </div>
+      <div id="unit-type-tabs" class="unit-type-tabs" role="tablist" aria-label="Unit Type Filter">
+        <button class="unit-type-tab active" type="button" role="tab" aria-selected="true" data-family="all">ALL</button>
+        <button class="unit-type-tab fam-vanguard" type="button" role="tab" aria-selected="false" data-family="vanguard_rx">🛡️ VANGUARD</button>
+        <button class="unit-type-tab fam-zaku" type="button" role="tab" aria-selected="false" data-family="enemy_zaku">👁️ ZAKU</button>
+        <button class="unit-type-tab fam-gouf" type="button" role="tab" aria-selected="false" data-family="enemy_gouf">⚡ GOUF</button>
+        <button class="unit-type-tab fam-sazabi" type="button" role="tab" aria-selected="false" data-family="enemy_sazabi">🔥 SAZABI</button>
+      </div>
+    </div>
+
     <div id="unit-roster" class="unit-roster">
-      <button class="unit-btn active hero" data-unit="vanguard_rx">
+      <button class="unit-btn active hero" data-unit="vanguard_rx" data-family="vanguard_rx">
         <span>⚔️ VX-01 VANGUARD</span>
         <span class="u-sub">Hero Frame • Mk.II Spec</span>
       </button>
-      <button class="unit-btn orbital" data-unit="enemy_zaku">
+      <button class="unit-btn orbital" data-unit="enemy_zaku" data-family="enemy_zaku">
         <span>👁️ KR-06 IRONCLAD</span>
         <span class="u-sub">Helios Infantry • Cyclops Eye</span>
       </button>
-      <button class="unit-btn titans" data-unit="enemy_gouf">
+      <button class="unit-btn titans" data-unit="enemy_gouf" data-family="enemy_gouf">
         <span>⚡ TR-07 STORMBLADE</span>
         <span class="u-sub">Helios Ace • Thermal Saber</span>
       </button>
-      <button class="unit-btn ace" data-unit="enemy_sazabi">
+      <button class="unit-btn ace" data-unit="enemy_sazabi" data-family="enemy_sazabi">
         <span>🔥 NX-04 SOVEREIGN</span>
         <span class="u-sub">Crimson Apex • Emerald Eye</span>
       </button>
     </div>
+    <div id="unit-roster-empty" class="unit-roster-empty" style="display:none;">No units match your search filter.</div>
     <button id="btn-lineup" class="lineup-btn" title="Display Tactical Frames in dynamic 4x2 hangar deck at true relative scale (Hotkey: L)">
       <span>ALL MECHA UNITS</span>
       <span class="u-sub">Compare Tactical Frames in 4×2 deck • true scale</span>
@@ -4443,14 +4546,14 @@ grid-template-columns: 1fr;
       </button>
     </div>
 
-    <!-- Dual Randomizer Row (Active in All Mecha Units 4-Suit Lineup Mode) -->
+    <!-- Dual Randomizer Row (Active in All Mecha Units Lineup Mode) -->
     <div id="lineup-random-row" class="lineup-random-row">
       <button id="btn-random-all-same" class="loadout-btn agent-synth"
-        title="Equip the exact same randomized multi-zone loadout across all 4 Mobile Suits">
+        title="Equip the exact same randomized multi-zone loadout across ALL Mobile Suits (including every Bay &amp; Battle Arena)">
         🎲 RANDOM (ALL SAME)
       </button>
       <button id="btn-random-all-unique" class="loadout-btn agent-unique"
-        title="Equip 4 completely different randomized loadouts — 1 unique build per Mobile Suit">
+        title="Equip distinct randomized loadouts across EVERY Mobile Suit (1 unique build per unit, carried into Battle Arena)">
         🔀 RANDOM (ALL UNIQUE)
       </button>
     </div>
@@ -4733,8 +4836,8 @@ grid-template-columns: 1fr;
       <button id="btn-battle-bgm" class="battle-ctrl-btn active" title="Toggle Mecha Battle Background Music">🔊 BGM</button>
       <button id="btn-battle-track" class="battle-ctrl-btn" title="Switch Mecha Battle Track">🎵 Neon Laser</button>
       <button id="btn-battle-audio-mixer" class="battle-ctrl-btn" title="Adjust BGM &amp; Combat SFX Volume">🎚️ VOL</button>
-      <button id="btn-battle-rec" class="battle-ctrl-btn rec" title="Record Compressed MPEG-4 (.mp4) Full Presentation (3D + All HUD Panels + BGM & SFX Audio, Hotkey: R)">⏺ REC MP4</button>
-      <button id="btn-battle-rec-screen" class="battle-ctrl-btn" title="Record Compressed MPEG-4 (.mp4) Pure 3D Canvas Only + Audio (No HUD Panels)">🎬 3D MP4</button>
+      <button id="btn-battle-rec" class="battle-ctrl-btn rec" title="Record Compressed MPEG-4 (.mp4) Video + BGM & SFX Audio (Hotkey: R)">⏺ REC MP4</button>
+      <button id="btn-battle-wallpaper" class="battle-ctrl-btn wallpaper" title="Capture Full-Screen Zero-HUD HD Battle Wallpaper (Hotkey: P)">📸 WALLPAPER</button>
       <button id="btn-battle-hide-hud" class="battle-ctrl-btn" title="Hide All Battle HUD Panels for Pure Cinema View (Hotkey: H)">👁️ HIDE HUD</button>
       <button id="btn-battle-fullscreen" class="battle-ctrl-btn" title="Toggle Immersive Fullscreen Cinema Mode">⛶ FULLSCREEN</button>
       <button id="btn-battle-rematch" class="battle-ctrl-btn primary" title="Restart Battle Royale keeping all current mounted parts">🔄 REMATCH</button>
@@ -4962,6 +5065,8 @@ grid-template-columns: 1fr;
       adapterTemplate: null,
       snapAnimations: [],
       weaponDrawAnim: null,
+      unitCustomLoadouts: new Map(), // unitId -> Map<slotGroup, partObject> (unique loadouts across ALL units)
+      lineupUniqueLoadouts: false,
       agenticSynthNonce: 1,
       renderMode: 'standard',
       activeEnv: 'hangar',
@@ -8823,9 +8928,15 @@ function setIsolatedZone(zoneKey) {
 
       // Deduplicate by slotGroup so switching units can NEVER carry >1 weapon or >1 kit per zone!
       const prevBySlot = new Map();
-      for (const entry of state.equippedPacks.values()) {
-        const sg = entry.slotGroup || resolvePartSlotGroup(entry.part);
-        prevBySlot.set(sg, entry.part);
+      if (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.has(spec.id)) {
+        for (const [sg, part] of state.unitCustomLoadouts.get(spec.id).entries()) {
+          if (part) prevBySlot.set(sg, part);
+        }
+      } else {
+        for (const entry of state.equippedPacks.values()) {
+          const sg = entry.slotGroup || resolvePartSlotGroup(entry.part);
+          prevBySlot.set(sg, entry.part);
+        }
       }
       const previouslyEquipped = Array.from(prevBySlot.values());
 
@@ -10181,36 +10292,51 @@ async function mountPartOnAdapter(part, silent = false) {
   }
 }
 
-async function syncEquippedPartsToLineup() {
-  if (!Array.isArray(state.lineupUnits) || state.lineupUnits.length === 0) return;
-  const targetParts = Array.from(state.equippedPacks.values()).map(e => e.part);
-  const targetIds = new Set(targetParts.map(p => p.part_id));
+async function syncEquippedPartsToLineup(targetUnits = null) {
+  const units = (Array.isArray(targetUnits) && targetUnits.length > 0)
+    ? targetUnits
+    : (Array.isArray(state.lineupUnits) ? state.lineupUnits : []);
+  if (units.length === 0) return;
 
-  // 1. Remove any stale parts on lineup units that are no longer equipped
-  state.lineupUnits.forEach(u => {
+  const getDesiredPartsForUnit = (u) => {
+    if (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.has(u.id)) {
+      return Array.from(state.unitCustomLoadouts.get(u.id).values()).filter(Boolean);
+    }
+    return Array.from(state.equippedPacks.values()).map(e => e.part).filter(Boolean);
+  };
+
+  // 1. Remove any stale parts not in unit's target loadout & gather missing mounts
+  const missingRequests = [];
+  units.forEach(u => {
+    if (!u || !u.socketRig) return;
+    const desired = getDesiredPartsForUnit(u);
+    const desiredIds = new Set(desired.map(p => p.part_id));
     _withLineupUnitCtx(u, () => {
       for (const pid of [...state.equippedPacks.keys()]) {
-        if (!targetIds.has(pid)) _dismountPartCore(pid, true);
+        if (!desiredIds.has(pid)) _dismountPartCore(pid, true);
+      }
+    });
+    desired.forEach(part => {
+      if (!u.equippedPacks.has(part.part_id)) {
+        missingRequests.push({ u, part, slotGroup: resolvePartSlotGroup(part) });
       }
     });
   });
 
-  // 2. Mount missing equipped parts onto each lineup unit (reusing cached GLB buffer!)
-  await Promise.allSettled(targetParts.map(async (part) => {
-    const slotGroup = resolvePartSlotGroup(part);
-    const needing = state.lineupUnits.filter(u => !u.equippedPacks.has(part.part_id));
-    if (needing.length === 0) return;
-    const models = await Promise.all(needing.map(() => loadFreshPartModel(part)));
-    needing.forEach((u, idx) => {
-      if (!state.equippedPacks.has(part.part_id)) {
-        models[idx]?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
+  // 2. Mount missing equipped parts onto each unit (reusing cached GLB ArrayBuffers!)
+  if (missingRequests.length > 0) {
+    await Promise.allSettled(missingRequests.map(async ({ u, part, slotGroup }) => {
+      const uModel = await loadFreshPartModel(part);
+      const desiredNow = getDesiredPartsForUnit(u);
+      if (!desiredNow.some(p => p.part_id === part.part_id)) {
+        uModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
         return;
       }
       _withLineupUnitCtx(u, () => {
-        _attachLoadedPartToActiveState(part, models[idx], slotGroup, true);
+        _attachLoadedPartToActiveState(part, uModel, slotGroup, true);
       });
-    });
-  }));
+    }));
+  }
   enforceSinglePartPerSlotInvariant();
 }
 
@@ -11736,10 +11862,17 @@ function enforceSinglePartPerSlotInvariant() {
 async function toggleEquipPart(part) {
   state.batchLoadToken++;
   try {
+    const sg = resolvePartSlotGroup(part);
     if (state.equippedPacks.has(part.part_id)) {
       dismountPart(part.part_id, false);
+      if (state.lineupUniqueLoadouts && state.unitCustomLoadouts) {
+        state.unitCustomLoadouts.forEach(m => { if (m.get(sg)?.part_id === part.part_id) m.delete(sg); });
+      }
     } else {
       await mountPartOnAdapter(part, false);
+      if (state.lineupUniqueLoadouts && state.unitCustomLoadouts) {
+        state.unitCustomLoadouts.forEach(m => m.set(sg, part));
+      }
     }
   } catch (err) {
     console.error('Failed to toggle/mount modular part:', part?.part_id, err);
@@ -11755,15 +11888,25 @@ async function toggleEquipPart(part) {
 
 const CANONICAL_8_ZONES = ['head_sensor', 'chest_armor', 'shoulder_pods', 'dorsal_pack', 'aux_weapon', 'aux_shield', 'waist_ordnance', 'leg_thrusters'];
 
+function _getAllLoadedUnitContexts() {
+  const unique = new Set();
+  (state.lineupUnits || []).forEach(u => { if (u?.socketRig) unique.add(u); });
+  Object.values(state.lineupCache || {}).forEach(u => { if (u?.socketRig) unique.add(u); });
+  if (typeof battleEngine !== 'undefined') {
+    (battleEngine.activeBattleUnits || []).forEach(u => { if (u?.socketRig) unique.add(u); });
+    (battleEngine.extraBattleUnits || []).forEach(u => { if (u?.socketRig) unique.add(u); });
+  }
+  return Array.from(unique);
+}
+
 function invalidateAllSlotTokens() {
+  const allCtx = _getAllLoadedUnitContexts();
   CANONICAL_8_ZONES.forEach(z => {
     state.slotLoadToken[z] = (state.slotLoadToken[z] || 0) + 1;
-    if (Array.isArray(state.lineupUnits)) {
-      state.lineupUnits.forEach(u => {
-        u.slotLoadToken[z] = (u.slotLoadToken[z] || 0) + 1;
-        u.weaponDrawAnim = null;
-      });
-    }
+    allCtx.forEach(u => {
+      u.slotLoadToken[z] = (u.slotLoadToken[z] || 0) + 1;
+      u.weaponDrawAnim = null;
+    });
   });
 }
 
@@ -11801,14 +11944,13 @@ async function equipFullBodyLoadout() {
 function _clearAllLineupAndActiveUnits() {
   const ids = Array.from(state.equippedPacks.keys());
   ids.forEach(id => _dismountPartCore(id, true));
-  if (Array.isArray(state.lineupUnits) && state.lineupUnits.length > 0) {
-    state.lineupUnits.forEach(u => {
-      _withLineupUnitCtx(u, () => {
-        const uIds = Array.from(state.equippedPacks.keys());
-        uIds.forEach(id => _dismountPartCore(id, true));
-      });
+  _getAllLoadedUnitContexts().forEach(u => {
+    _withLineupUnitCtx(u, () => {
+      const uIds = Array.from(state.equippedPacks.keys());
+      uIds.forEach(id => _dismountPartCore(id, true));
     });
-  }
+  });
+  state.unitCustomLoadouts?.clear?.();
   state.lineupUniqueLoadouts = false;
 }
 
@@ -11822,13 +11964,14 @@ function clearAllEquippedParts() {
   applyRenderMode(state.renderMode);
   applyExplodedDisplacement(state.explodedFactor);
   battleAudio.playGunplaUnlatch();
-  showToast(state.lineupMode ? '🧹 Dismounted All 8 Body Zones (All 4 Units)' : '🧹 Dismounted All 8 Body Zones');
+  const nUnits = typeof getAllLineupUnitIds === 'function' ? getAllLineupUnitIds().length : (state.lineupUnits?.length || 4);
+  showToast(state.lineupMode ? `🧹 Dismounted All 8 Body Zones (All ${nUnits} Units)` : '🧹 Dismounted All 8 Body Zones');
 }
 
-// Smart Multi-Zone Tactical Build Randomizer (Supports Single Unit, Lineup Random All Same, & Lineup Random All Unique!)
+// Smart Multi-Zone Tactical Build Randomizer (Supports Single Unit, Random All Same across ALL units, & Random All Unique across ALL units!)
 async function synthesizeLiveAgenticPart(mode = 'same') {
   if (!state.catalog?.modular_parts || state.catalog.modular_parts.length === 0) return;
-  const randomMode = (typeof mode === 'string' && mode === 'unique' && state.lineupMode && Array.isArray(state.lineupUnits) && state.lineupUnits.length > 0)
+  const randomMode = (typeof mode === 'string' && mode === 'unique')
     ? 'unique'
     : 'same';
   const myBatchToken = ++state.batchLoadToken;
@@ -11874,16 +12017,19 @@ async function synthesizeLiveAgenticPart(mode = 'same') {
   ];
 
   const allParts = state.catalog.modular_parts;
+  const allUnitIds = (typeof getAllLineupUnitIds === 'function' ? getAllLineupUnitIds() : Object.keys(UNIT_REGISTRY))
+    .filter(id => Boolean(UNIT_REGISTRY[id]));
 
   if (randomMode === 'unique') {
     const prevIds = new Set(state.equippedPacks.keys());
-    state.lineupUnits.forEach(u => u.equippedPacks.forEach((_, pid) => prevIds.add(pid)));
+    _getAllLoadedUnitContexts().forEach(u => u.equippedPacks.forEach((_, pid) => prevIds.add(pid)));
+    state.unitCustomLoadouts?.forEach?.(m => m.forEach(p => { if (p?.part_id) prevIds.add(p.part_id); }));
     _clearAllLineupAndActiveUnits();
     invalidateAllSlotTokens();
     state.agenticSynthNonce++;
     state.lineupUniqueLoadouts = true;
 
-    // Shuffle distinct tactical presets across the 4 units so every Mobile Suit has a unique combat profile
+    // Shuffle distinct tactical presets across ALL roster units so EVERY Mobile Suit has its own build (Bay 1..N + Battle Arena!)
     const shuffledPresets = [...presets].sort(() => Math.random() - 0.5);
     const usedIdsByZone = {};
     CANONICAL_8_ZONES.forEach(z => { usedIdsByZone[z] = new Set(); });
@@ -11893,55 +12039,56 @@ async function synthesizeLiveAgenticPart(mode = 'same') {
       const scoped = filterFn ? candidates.filter(filterFn) : candidates;
       const base = scoped.length > 0 ? scoped : candidates;
       if (base.length === 0) return null;
-      const unusedAll = base.filter(p => !usedIdsByZone[z].has(p.part_id));
+      let unusedAll = base.filter(p => !usedIdsByZone[z].has(p.part_id));
+      if (unusedAll.length === 0) {
+        usedIdsByZone[z].clear();
+        unusedAll = base;
+      }
       const freshUnused = unusedAll.filter(p => !prevIds.has(p.part_id));
-      const pool = freshUnused.length > 0 ? freshUnused : (unusedAll.length > 0 ? unusedAll : base);
+      const pool = freshUnused.length > 0 ? freshUnused : unusedAll;
       const chosen = pool[Math.floor(Math.random() * pool.length)];
       if (chosen) usedIdsByZone[z].add(chosen.part_id);
       return chosen;
     };
 
-    const unitPlans = state.lineupUnits.map((u, ui) => {
+    let assignedModules = 0;
+    allUnitIds.forEach((uid, ui) => {
       const build = shuffledPresets[ui % shuffledPresets.length];
-      const zoneParts = build.zones.map(z => ({
-        slotGroup: z,
-        part: pickUniqueForZone(z, build.filters[z]),
-      })).filter(x => !!x.part);
-      return { u, build, zoneParts };
+      const planMap = new Map();
+      build.zones.forEach(z => {
+        const part = pickUniqueForZone(z, build.filters[z]);
+        if (part) {
+          planMap.set(z, part);
+          assignedModules++;
+        }
+      });
+      state.unitCustomLoadouts.set(uid, planMap);
     });
 
-    let totalMounted = 0;
     try {
-      await Promise.allSettled(unitPlans.map(async ({ u, zoneParts }) => {
-        await Promise.allSettled(zoneParts.map(async ({ slotGroup, part }) => {
-          if (state.batchLoadToken !== myBatchToken) return;
-          const uTok = (u.slotLoadToken[slotGroup] = (u.slotLoadToken[slotGroup] || 0) + 1);
-          const uModel = await loadFreshPartModel(part);
-          if (state.batchLoadToken !== myBatchToken || u.slotLoadToken[slotGroup] !== uTok) {
-            uModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
-            return;
-          }
-          _withLineupUnitCtx(u, () => {
-            _attachLoadedPartToActiveState(part, uModel, slotGroup, true);
-          });
-          totalMounted++;
+      // Mount immediately onto ALL loaded contexts (active bay + cache + Battle Royale combatants!)
+      const loadedContexts = _getAllLoadedUnitContexts();
+      await syncEquippedPartsToLineup(loadedContexts);
+      if (state.batchLoadToken !== myBatchToken) return;
 
-          // Mirror active single-unit chassis to match this unit's unique build if user exits Lineup
-          if (u.id === state.activeUnitId && state.socketRig) {
-            const sTok = (state.slotLoadToken[slotGroup] = (state.slotLoadToken[slotGroup] || 0) + 1);
-            const sModel = await loadFreshPartModel(part);
-            if (state.batchLoadToken === myBatchToken && state.slotLoadToken[slotGroup] === sTok) {
-              _attachLoadedPartToActiveState(part, sModel, slotGroup, true);
-            } else {
-              sModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
-            }
+      // Mirror active single-unit chassis to match activeUnitId's unique build
+      const activePlan = state.unitCustomLoadouts.get(state.activeUnitId);
+      if (state.socketRig && activePlan) {
+        await Promise.allSettled(Array.from(activePlan.entries()).map(async ([slotGroup, part]) => {
+          if (state.batchLoadToken !== myBatchToken) return;
+          const sTok = (state.slotLoadToken[slotGroup] = (state.slotLoadToken[slotGroup] || 0) + 1);
+          const sModel = await loadFreshPartModel(part);
+          if (state.batchLoadToken === myBatchToken && state.slotLoadToken[slotGroup] === sTok) {
+            _attachLoadedPartToActiveState(part, sModel, slotGroup, true);
+          } else {
+            sModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
           }
         }));
-      }));
+      }
       if (state.batchLoadToken !== myBatchToken) return;
       battleAudio.playGunplaSnapClick();
       triggerStagePulse(0xa855f7);
-      showToast(`🔀 [RANDOM ALL UNIQUE ×4 UNITS] 4 Distinct Loadouts Mounted (${totalMounted} Total Modules)!`, true);
+      showToast(`🔀 [RANDOM ALL UNIQUE ×${allUnitIds.length} UNITS] Distinct Builds Armed Across All ${allUnitIds.length} Units (${assignedModules} Modules)!`, true);
     } catch (err) {
       console.error('Random unique build partial error:', err);
     } finally {
@@ -11986,11 +12133,16 @@ async function synthesizeLiveAgenticPart(mode = 'same') {
       }
     }));
     if (state.batchLoadToken !== myBatchToken) return;
+    const extraLoaded = _getAllLoadedUnitContexts().filter(u => !(state.lineupUnits || []).includes(u));
+    if (extraLoaded.length > 0 && typeof syncEquippedPartsToLineup === 'function') {
+      await syncEquippedPartsToLineup(extraLoaded);
+    }
+    if (state.batchLoadToken !== myBatchToken) return;
     // RANDOM BUILD preserves the Tactical Mecha's current combat stance / movement scene untouched!
     battleAudio.playGunplaSnapClick();
     triggerStagePulse(0x00e5ff);
     showToast(state.lineupMode
-      ? `🎲 [RANDOM ALL SAME ×4 UNITS] ${build.name} — ${mountedCount} Modules Mounted on All 4 Suits!`
+      ? `🎲 [RANDOM ALL SAME ×${allUnitIds.length} UNITS] ${build.name} — ${mountedCount} Modules Armed Across All ${allUnitIds.length} Units!`
       : `🎲 [RANDOM BUILD] ${build.name} — ${mountedCount} Modules Mounted!`, true);
   } catch (err) {
     console.error('Random build partial error:', err);
@@ -12024,8 +12176,9 @@ function updateTelemetry() {
   telReactor.innerText = `${totalReactor.toLocaleString()} kW`;
   telThrust.innerText = `${totalThrust.toLocaleString()} kgf`;
   telTwr.innerText = `${twr.toFixed(2)} G`;
+  const totalAllUnits = typeof getAllLineupUnitIds === 'function' ? getAllLineupUnitIds().length : (state.lineupUnits?.length || 4);
   telEquippedCount.innerText = state.lineupMode
-    ? (state.lineupUniqueLoadouts ? '4 unique builds (×4 units)' : `${lockedCount} / 8 zones (×4 units)`)
+    ? (state.lineupUniqueLoadouts ? `${totalAllUnits} unique builds (all units)` : `${lockedCount} / 8 zones (×${totalAllUnits} units)`)
     : `${lockedCount} / 8 zones`;
   telAmbac.innerText = lockedCount > 0
     ? `🔒 SNAP-LOCKED: ${lockedCount} / 8 BODY ZONES • 0.0mm CLIP`
@@ -13099,6 +13252,83 @@ function applyExplodedDisplacement(factor) {
         }
       }
     ];
+
+    // Unit Roster Search & 4-Family Type Filter Tabs
+    let _activeUnitFamilyFilter = 'all';
+    function refreshUnitRosterFilters() {
+      const rosterEl = document.getElementById('unit-roster');
+      if (!rosterEl) return;
+      const searchInput = document.getElementById('unit-search-input');
+      const clearBtn = document.getElementById('btn-clear-unit-search');
+      const emptyEl = document.getElementById('unit-roster-empty');
+      const hdrEl = document.getElementById('lbl-mecha-units-header');
+      const q = (searchInput?.value || '').trim().toLowerCase();
+      if (clearBtn) clearBtn.style.display = q ? 'inline-block' : 'none';
+
+      const btns = Array.from(rosterEl.querySelectorAll('.unit-btn'));
+      const counts = { all: 0, vanguard_rx: 0, enemy_zaku: 0, enemy_gouf: 0, enemy_sazabi: 0 };
+      let visibleCount = 0;
+      for (const btn of btns) {
+        const uid = btn.dataset.unit || '';
+        const spec = UNIT_REGISTRY[uid] || {};
+        const fam = btn.dataset.family || spec.baseFamily || (uid.startsWith('enemy_') ? uid : 'vanguard_rx');
+        btn.dataset.family = fam;
+        counts.all++;
+        if (counts[fam] !== undefined) counts[fam]++;
+        const famMatch = (_activeUnitFamilyFilter === 'all') || (fam === _activeUnitFamilyFilter);
+        const hay = `${btn.textContent || ''} ${uid} ${fam} ${spec.desc || ''} ${spec.role || ''}`.toLowerCase();
+        const qMatch = !q || hay.includes(q);
+        const show = famMatch && qMatch;
+        btn.style.display = show ? '' : 'none';
+        if (show) visibleCount++;
+      }
+      if (emptyEl) emptyEl.style.display = visibleCount === 0 ? 'block' : 'none';
+      if (hdrEl) {
+        hdrEl.textContent = (q || _activeUnitFamilyFilter !== 'all')
+          ? `MECHA UNITS (${visibleCount} / ${counts.all} FRAMES)`
+          : `MECHA UNITS (${counts.all} FRAMES)`;
+      }
+      const labels = {
+        all: `ALL (${counts.all})`,
+        vanguard_rx: `🛡️ VANGUARD (${counts.vanguard_rx})`,
+        enemy_zaku: `👁️ ZAKU (${counts.enemy_zaku})`,
+        enemy_gouf: `⚡ GOUF (${counts.enemy_gouf})`,
+        enemy_sazabi: `🔥 SAZABI (${counts.enemy_sazabi})`
+      };
+      document.querySelectorAll('#unit-type-tabs .unit-type-tab').forEach(tab => {
+        const tf = tab.dataset.family || 'all';
+        if (labels[tf]) tab.textContent = labels[tf];
+        const isAct = tf === _activeUnitFamilyFilter;
+        tab.classList.toggle('active', isAct);
+        tab.setAttribute('aria-selected', isAct ? 'true' : 'false');
+      });
+    }
+
+    function initUnitRosterControls() {
+      const searchInput = document.getElementById('unit-search-input');
+      const clearBtn = document.getElementById('btn-clear-unit-search');
+      if (searchInput && !searchInput.dataset.bound) {
+        searchInput.dataset.bound = '1';
+        searchInput.addEventListener('input', refreshUnitRosterFilters);
+        searchInput.addEventListener('keydown', e => e.stopPropagation());
+      }
+      if (clearBtn && !clearBtn.dataset.bound) {
+        clearBtn.dataset.bound = '1';
+        clearBtn.addEventListener('click', () => {
+          if (searchInput) { searchInput.value = ''; searchInput.focus(); }
+          refreshUnitRosterFilters();
+        });
+      }
+      document.querySelectorAll('#unit-type-tabs .unit-type-tab').forEach(tab => {
+        if (tab.dataset.bound) return;
+        tab.dataset.bound = '1';
+        tab.addEventListener('click', () => {
+          _activeUnitFamilyFilter = tab.dataset.family || 'all';
+          refreshUnitRosterFilters();
+        });
+      });
+      refreshUnitRosterFilters();
+    }
 
     function escapePresetHtml(str) {
       return String(str || '').replace(/[&<>"']/g, (ch) => ({
@@ -26286,6 +26516,11 @@ window.__mixamoCatalog = {
         }
       }
 
+      // Guarantee EVERY participating fighter (active bay, off-page bays, and clones!) carries its mounted/randomized parts into the arena
+      if (typeof syncEquippedPartsToLineup === 'function' && battlePool.length > 0) {
+        await syncEquippedPartsToLineup(battlePool);
+      }
+
       battleEngine.activeBattleUnits = battlePool;
       if (typeof rebuildLineupDomBadges === 'function') {
         rebuildLineupDomBadges([...(state.lineupUnits || []), ...battleEngine.extraBattleUnits]);
@@ -27370,7 +27605,6 @@ window.__mixamoCatalog = {
       function _syncUi() {
         const navBtn = document.getElementById('btn-nav-rec');
         const batBtn = document.getElementById('btn-battle-rec');
-        const cnvBtn = document.getElementById('btn-battle-rec-screen');
         const pill = document.getElementById('rec-status-pill');
         const timerEl = document.getElementById('rec-timer-label');
         const elapsedStr = isRecording ? _fmtTime(performance.now() - startMs) : '00:00';
@@ -27382,12 +27616,8 @@ window.__mixamoCatalog = {
             : `⏺ <span class="pill-full">Record MP4</span><span class="pill-short">MP4</span>`;
         }
         if (batBtn) {
-          batBtn.classList.toggle('recording', isRecording && recMode === 'screen');
+          batBtn.classList.toggle('recording', isRecording);
           batBtn.textContent = isRecording ? `⏹ STOP (${elapsedStr})` : '⏺ REC MP4';
-        }
-        if (cnvBtn) {
-          cnvBtn.classList.toggle('recording', isRecording && recMode === 'canvas');
-          cnvBtn.textContent = (isRecording && recMode === 'canvas') ? `⏹ STOP 3D` : '🎬 3D MP4';
         }
         if (pill) pill.classList.toggle('visible', isRecording);
         if (timerEl) timerEl.textContent = `MP4 ${recMode === 'screen' ? 'FULL' : '3D'} ${elapsedStr}`;
@@ -27806,7 +28036,6 @@ window.__mixamoCatalog = {
       // Bind all universal REC / STOP buttons (DEFAULT = Full Presentation Compressed MP4!)
       document.getElementById('btn-nav-rec')?.addEventListener('click', () => toggle('screen'));
       document.getElementById('btn-battle-rec')?.addEventListener('click', () => toggle('screen'));
-      document.getElementById('btn-battle-rec-screen')?.addEventListener('click', () => toggle('canvas'));
       document.getElementById('btn-rec-stop-pill')?.addEventListener('click', () => stop());
       window.addEventListener('keydown', (e) => {
         if (document.activeElement && ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
@@ -27827,11 +28056,12 @@ async function captureFullscreenWallpaper() {
   if (isCapturingWallpaper) return;
   isCapturingWallpaper = true;
 
+  const inBattle = document.body.classList.contains('battle-mode-active') || !!(typeof battleState !== 'undefined' && battleState && battleState.active);
   const wasAllHidden = state.menus.allHidden;
   try {
     // 1. Visual Full-Screen Hide-All Cinema Moment + Camera Shutter Flash
     document.body.classList.add('wallpaper-capture-clean');
-    if (!wasAllHidden) toggleAllMenus();
+    if (!inBattle && !wasAllHidden) toggleAllMenus();
 
     if (shutterFlashEl) {
       shutterFlashEl.classList.add('flash');
@@ -27881,7 +28111,9 @@ async function captureFullscreenWallpaper() {
     if (!dataUrl) throw new Error('Canvas export returned empty image');
 
     const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
-    const safeUnit = unitSpec.name.replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '');
+    const safeUnit = inBattle
+      ? 'Battle_Royale'
+      : unitSpec.name.replace(/[^a-zA-Z0-9]+/g, '_').replace(/^_|_$/g, '');
     const now = new Date();
     const pad2 = (n) => String(n).padStart(2, '0');
     const ts = `${now.getFullYear()}${pad2(now.getMonth() + 1)}${pad2(now.getDate())}_${pad2(now.getHours())}${pad2(now.getMinutes())}${pad2(now.getSeconds())}`;
@@ -27897,7 +28129,9 @@ async function captureFullscreenWallpaper() {
         if (navigator.canShare({ files: [file] })) {
           await navigator.share({
             files: [file],
-            title: `${unitSpec.name} — 3D Mecha Wallpaper (${targetW}×${targetH})`,
+            title: inBattle
+              ? `Battle Royale — 3D Mecha Wallpaper (${targetW}×${targetH})`
+              : `${unitSpec.name} — 3D Mecha Wallpaper (${targetW}×${targetH})`,
             text: 'Full-Screen Zero-HUD 3D Mecha Wallpaper'
           });
           sharedOnMobile = true;
@@ -27919,11 +28153,11 @@ async function captureFullscreenWallpaper() {
     // 5. Smoothly Restore HUD after Brief Full-Screen Preview Moment
     setTimeout(() => {
       document.body.classList.remove('wallpaper-capture-clean');
-      if (!wasAllHidden && state.menus.allHidden) toggleAllMenus();
+      if (!inBattle && !wasAllHidden && state.menus.allHidden) toggleAllMenus();
       showToast(
         sharedOnMobile
           ? `📸 Wallpaper Ready (${targetW}×${targetH})!`
-          : `📸 Wallpaper Saved (${targetW}×${targetH})! Right-click file → Set as Desktop Background`,
+          : `📸 ${inBattle ? 'Battle ' : ''}Wallpaper Saved (${targetW}×${targetH})!`,
         true
       );
       isCapturingWallpaper = false;
@@ -27931,7 +28165,7 @@ async function captureFullscreenWallpaper() {
   } catch (err) {
     console.error('Wallpaper capture failed:', err);
     document.body.classList.remove('wallpaper-capture-clean');
-    if (!wasAllHidden && state.menus.allHidden) toggleAllMenus();
+    if (!inBattle && !wasAllHidden && state.menus.allHidden) toggleAllMenus();
     showToast('⚠️ Failed to capture wallpaper PNG');
     isCapturingWallpaper = false;
   }
@@ -27939,6 +28173,7 @@ async function captureFullscreenWallpaper() {
 
 document.getElementById('btn-wallpaper-shot')?.addEventListener('click', captureFullscreenWallpaper);
 document.getElementById('btn-dock-wallpaper')?.addEventListener('click', captureFullscreenWallpaper);
+document.getElementById('btn-battle-wallpaper')?.addEventListener('click', captureFullscreenWallpaper);
 window.addEventListener('keydown', (e) => {
   if (document.activeElement && ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
   if (e.key === 'p' || e.key === 'P') captureFullscreenWallpaper();
@@ -28214,11 +28449,13 @@ async function loadLocalExperimentUnits() {
         const fam = u.baseFamily || 'vanguard_rx';
         const isZk = fam === 'enemy_zaku';
         const isGf = fam === 'enemy_gouf';
-        btn.className = isZk ? 'unit-btn zeon' : (isGf ? 'unit-btn titans' : 'unit-btn vanguard');
+        const isSz = fam === 'enemy_sazabi';
+        btn.className = isZk ? 'unit-btn orbital' : (isGf ? 'unit-btn titans' : (isSz ? 'unit-btn ace' : 'unit-btn hero'));
         btn.dataset.unit = u.id;
-        btn.style.borderColor = isZk ? 'rgba(110, 231, 183, 0.55)' : (isGf ? 'rgba(147, 197, 253, 0.55)' : 'rgba(16, 245, 200, 0.55)');
-        const icon = isZk ? '👁️' : (isGf ? '⚡' : '🛡️');
-        const famLabel = isZk ? 'Pure Zaku Lineage' : (isGf ? 'Pure Gouf Lineage' : 'Pure Vanguard Lineage');
+        btn.dataset.family = fam;
+        btn.style.borderColor = isZk ? 'rgba(110, 231, 183, 0.55)' : (isGf ? 'rgba(147, 197, 253, 0.55)' : (isSz ? 'rgba(248, 113, 113, 0.58)' : 'rgba(16, 245, 200, 0.55)'));
+        const icon = isZk ? '👁️' : (isGf ? '⚡' : (isSz ? '🔥' : '🛡️'));
+        const famLabel = isZk ? 'Pure Zaku Lineage' : (isGf ? 'Pure Gouf Lineage' : (isSz ? 'Pure Sazabi Lineage' : 'Pure Vanguard Lineage'));
         const badgeHtml = u.isLocalExperiment
           ? ` <em style="font-style:normal;font-size:8px;color:#10f5c8;margin-left:4px;">[LOCAL EXP]</em>`
           : '';
@@ -28235,6 +28472,7 @@ async function loadLocalExperimentUnits() {
         rosterEl.appendChild(btn);
       }
     }
+    if (typeof refreshUnitRosterFilters === 'function') refreshUnitRosterFilters();
     if (typeof refreshDynamicBattleSelectors === 'function') refreshDynamicBattleSelectors();
     if (typeof syncLineupButtons === 'function') syncLineupButtons();
   } catch (_) { /* Procedural units manifest optional */ }
@@ -28250,6 +28488,7 @@ async function bootstrap() {
     state.catalog = await res.json();
   }
   await loadLocalExperimentUnits();
+  if (typeof initUnitRosterControls === 'function') initUnitRosterControls();
   renderInventory();
   await applyDeepLinkFromUrl();
   if (typeof renderer.compileAsync === 'function') {
