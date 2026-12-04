@@ -1,5 +1,16 @@
 [
   {
+    "topic": "GLI: Graph Learned Index for Dynamic Graph Search",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261204_140252_gli__graph_learned_index_for_d",
+    "source_file": "main",
+    "timestamp": "2026-12-04T14:03:10.220795+00:00",
+    "dir_name": "20261204_140252_gli__graph_learned_index_for_d"
+  },
+  {
     "topic": "GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",
     "language": "PHP",
     "folder": "php",
