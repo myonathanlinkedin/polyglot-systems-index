@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Algorithms with predictions",
-    "language": "Swift",
-    "folder": "swift",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "swift-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261204_010146_algorithms_with_predictions",
-    "source_file": "main",
-    "timestamp": "2026-12-04T01:02:23.470519+00:00",
-    "dir_name": "20261204_010146_algorithms_with_predictions"
-  },
-  {
     "topic": "Approximating the Geometric Graph Distance",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -306,6 +295,17 @@
     "source_file": "main",
     "timestamp": "2026-12-01T21:01:50.833500+00:00",
     "dir_name": "20261201_210135_efficient_cache_attacks_on_aes"
+  },
+  {
+    "topic": "Algorithms with predictions",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261201_200230_algorithms_with_predictions",
+    "source_file": "main",
+    "timestamp": "2026-12-01T20:02:45.719942+00:00",
+    "dir_name": "20261201_200230_algorithms_with_predictions"
   },
   {
     "topic": "Edge-Colored Clustering with Soft-Penalized Node Deletions",

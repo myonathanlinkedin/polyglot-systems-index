@@ -1,32 +1,32 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Algorithms with predictions,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-04T01:02:23.470519+00:00
-002,Approximating the Geometric Graph Distance,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-03T23:03:04.344686+00:00
-003,Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-03T21:01:50.608923+00:00
-004,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T20:03:15.218715+00:00
-005,"The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:02:33.780797+00:00
-006,Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:01:51.387829+00:00
-007,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-03T13:01:54.018510+00:00
-008,Linearizability: a correctness condition for concurrent objects,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-03T11:02:54.455378+00:00
-009,Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware,Python,⚡ Low-Latency & Memory Systems,python-advanced-lab,main,2026-12-03T09:01:37.958400+00:00
-010,Advances and Open Problems in Federated Learning,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-03T08:02:51.392371+00:00
-011,Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-03T05:02:34.519298+00:00
-012,Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-03T05:01:38.609107+00:00
-013,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T02:02:52.553755+00:00
-014,Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-03T01:01:42.404582+00:00
-015,Optimization of production planning using integer linear programming method (case study),Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-02T23:03:35.898738+00:00
-016,Sampling-based algorithms for optimal motion planning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-02T21:01:55.843688+00:00
-017,Diffusion probabilistic model for Tibetan painted sketch extraction,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-02T20:02:57.824473+00:00
-018,Lock-Free Transactional Transformation for Linked Data Structures,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-02T17:02:31.315100+00:00
-019,Weighted Steiner Tree in Subexponential Time,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-02T17:01:46.959408+00:00
-020,Ubiquitous B-Tree,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-02T14:03:05.000283+00:00
-021,Graph neural networks: A review of methods and applications,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-02T13:01:51.885910+00:00
-022,Effect of Hadamard multiplication on bloom filter and double bloom filter transformations,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-02T09:01:45.046661+00:00
-023,"Assembly of long, error-prone reads using repeat graphs",Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-02T08:08:32.379236+00:00
-024,"RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-02T05:02:33.949986+00:00
-025,Better reporting of interventions: template for intervention description and replication,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-02T05:01:38.494230+00:00
-026,A Novel Edge Cache-Based Private Set Intersection Protocol via Lightweight Oblivious PRF,Kotlin,⚡ Low-Latency & Memory Systems,kotlin-systems-core,main,2026-12-02T02:02:58.802489+00:00
-027,StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-01T23:03:23.353920+00:00
-028,"Efficient Cache Attacks on AES, and Countermeasures",Haskell,⚡ Low-Latency & Memory Systems,haskell-functional-core,main,2026-12-01T21:01:50.833500+00:00
+001,Approximating the Geometric Graph Distance,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-03T23:03:04.344686+00:00
+002,Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-03T21:01:50.608923+00:00
+003,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T20:03:15.218715+00:00
+004,"The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:02:33.780797+00:00
+005,Exponential Lower Bounds on Semidefinite Programming Relaxations for CSPs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-03T17:01:51.387829+00:00
+006,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-03T13:01:54.018510+00:00
+007,Linearizability: a correctness condition for concurrent objects,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-03T11:02:54.455378+00:00
+008,Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware,Python,⚡ Low-Latency & Memory Systems,python-advanced-lab,main,2026-12-03T09:01:37.958400+00:00
+009,Advances and Open Problems in Federated Learning,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-03T08:02:51.392371+00:00
+010,Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-03T05:02:34.519298+00:00
+011,Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-03T05:01:38.609107+00:00
+012,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-03T02:02:52.553755+00:00
+013,Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-03T01:01:42.404582+00:00
+014,Optimization of production planning using integer linear programming method (case study),Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-02T23:03:35.898738+00:00
+015,Sampling-based algorithms for optimal motion planning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-02T21:01:55.843688+00:00
+016,Diffusion probabilistic model for Tibetan painted sketch extraction,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-02T20:02:57.824473+00:00
+017,Lock-Free Transactional Transformation for Linked Data Structures,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-02T17:02:31.315100+00:00
+018,Weighted Steiner Tree in Subexponential Time,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-02T17:01:46.959408+00:00
+019,Ubiquitous B-Tree,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-02T14:03:05.000283+00:00
+020,Graph neural networks: A review of methods and applications,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-02T13:01:51.885910+00:00
+021,Effect of Hadamard multiplication on bloom filter and double bloom filter transformations,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-02T09:01:45.046661+00:00
+022,"Assembly of long, error-prone reads using repeat graphs",Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-02T08:08:32.379236+00:00
+023,"RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-02T05:02:33.949986+00:00
+024,Better reporting of interventions: template for intervention description and replication,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-02T05:01:38.494230+00:00
+025,A Novel Edge Cache-Based Private Set Intersection Protocol via Lightweight Oblivious PRF,Kotlin,⚡ Low-Latency & Memory Systems,kotlin-systems-core,main,2026-12-02T02:02:58.802489+00:00
+026,StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-01T23:03:23.353920+00:00
+027,"Efficient Cache Attacks on AES, and Countermeasures",Haskell,⚡ Low-Latency & Memory Systems,haskell-functional-core,main,2026-12-01T21:01:50.833500+00:00
+028,Algorithms with predictions,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-01T20:02:45.719942+00:00
 029,Edge-Colored Clustering with Soft-Penalized Node Deletions,Haskell,⚡ Low-Latency & Memory Systems,haskell-functional-core,main,2026-12-01T17:10:32.202142+00:00
 030,CoreFi: A Core Calculus for Embedded Systems with Bounded Shared-Memory Channels,Go,⚡ Low-Latency & Memory Systems,go-concurrency-lab,main,2026-12-01T17:02:05.455772+00:00
 031,Exact Matrix Completion via Convex Optimization,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-01T14:03:13.437773+00:00
