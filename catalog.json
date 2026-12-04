@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261204_080311_diffusion_probabilistic_model",
+    "source_file": "main",
+    "timestamp": "2026-12-04T08:03:26.569516+00:00",
+    "dir_name": "20261204_080311_diffusion_probabilistic_model"
+  },
+  {
     "topic": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm",
     "language": "Zig",
     "folder": "zig",
@@ -185,17 +196,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T21:01:55.843688+00:00",
     "dir_name": "20261202_210141_sampling-based_algorithms_for"
-  },
-  {
-    "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261202_200233_diffusion_probabilistic_model",
-    "source_file": "main",
-    "timestamp": "2026-12-02T20:02:57.824473+00:00",
-    "dir_name": "20261202_200233_diffusion_probabilistic_model"
   },
   {
     "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
