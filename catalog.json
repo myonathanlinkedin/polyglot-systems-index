@@ -1,5 +1,27 @@
 [
   {
+    "topic": "One Helicity Flip and the Complexity of Gluon and Graviton Tree Amplitudes",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261204_110208_one_helicity_flip_and_the_comp",
+    "source_file": "main",
+    "timestamp": "2026-12-04T11:02:24.971802+00:00",
+    "dir_name": "20261204_110208_one_helicity_flip_and_the_comp"
+  },
+  {
+    "topic": "Bridging Tiled Domain-Specific Languages to CPU Matrix Accelerator via MLIR Nano-Kernels",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261204_090155_bridging_tiled_domain-specific",
+    "source_file": "main",
+    "timestamp": "2026-12-04T09:02:16.604690+00:00",
+    "dir_name": "20261204_090155_bridging_tiled_domain-specific"
+  },
+  {
     "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
     "language": "TypeScript",
     "folder": "typescript",
