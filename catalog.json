@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261205_200237_hierarchical_quadrant_spatial",
+    "source_file": "main",
+    "timestamp": "2026-12-05T20:02:54.462363+00:00",
+    "dir_name": "20261205_200237_hierarchical_quadrant_spatial"
+  },
+  {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261205_170207_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-05T17:02:26.173887+00:00",
+    "dir_name": "20261205_170207_distributed_snapshots__determi"
+  },
+  {
+    "topic": "A zero-copy lock-free data pipeline for edge streaming",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261205_170133_a_zero-copy_lock-free_data_pip",
+    "source_file": "main",
+    "timestamp": "2026-12-05T17:01:49.048629+00:00",
+    "dir_name": "20261205_170133_a_zero-copy_lock-free_data_pip"
+  },
+  {
     "topic": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
     "language": "Kotlin",
     "folder": "kotlin",
