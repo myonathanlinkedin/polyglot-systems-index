@@ -1,5 +1,16 @@
 [
   {
+    "topic": "HEALPix: A Framework for High\u2010Resolution Discretization and Fast Analysis of Data Distributed",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261205_080410_healpix__a_framework_for_highr",
+    "source_file": "main",
+    "timestamp": "2026-12-05T08:04:46.997961+00:00",
+    "dir_name": "20261205_080410_healpix__a_framework_for_highr"
+  },
+  {
     "topic": "Concurrent updates to pages with fixed-size rows using lock-free algorithms",
     "language": "Zig",
     "folder": "zig",
