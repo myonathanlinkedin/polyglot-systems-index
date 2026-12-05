@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A zero-copy lock-free data pipeline for edge streaming",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261205_170133_a_zero-copy_lock-free_data_pip",
+    "source_file": "main",
+    "timestamp": "2026-12-05T17:01:49.048629+00:00",
+    "dir_name": "20261205_170133_a_zero-copy_lock-free_data_pip"
+  },
+  {
     "topic": "SemMV: Materialized Views for Semantic Query Processing over Evolving Data",
     "language": "Kotlin",
     "folder": "kotlin",
