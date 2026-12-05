@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Convergence acceleration of preconditioned conjugate gradient solver based on error vector",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261205_050120_convergence_acceleration_of_pr",
+    "source_file": "main",
+    "timestamp": "2026-12-05T05:01:35.571394+00:00",
+    "dir_name": "20261205_050120_convergence_acceleration_of_pr"
+  },
+  {
     "topic": "Subexponential-Time Algorithms for k-Set Cover and Hamiltonicity via Containers",
     "language": "C#",
     "folder": "csharp",
