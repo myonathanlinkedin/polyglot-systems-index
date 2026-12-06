@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261206_170247_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-06T17:03:07.701366+00:00",
+    "dir_name": "20261206_170247_distributed_snapshots__determi"
+  },
+  {
     "topic": "Assembly of long, error-prone reads using repeat graphs",
     "language": "C",
     "folder": "c",
@@ -20,17 +31,6 @@
     "source_file": "main",
     "timestamp": "2026-12-06T14:02:42.481145+00:00",
     "dir_name": "20261206_140227_not_all_e-graph_cycles_are_equ"
-  },
-  {
-    "topic": "Distributed snapshots: determining global states of distributed systems",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261206_130114_distributed_snapshots__determi",
-    "source_file": "main",
-    "timestamp": "2026-12-06T13:01:42.455961+00:00",
-    "dir_name": "20261206_130114_distributed_snapshots__determi"
   },
   {
     "topic": "Two-Phase Locking (2PL) Wait-Die Deadlock Prevention Manager",

@@ -1,7 +1,7 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,"Assembly of long, error-prone reads using repeat graphs",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-06T17:01:37.628787+00:00
-002,Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-06T14:02:42.481145+00:00
-003,Distributed snapshots: determining global states of distributed systems,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-06T13:01:42.455961+00:00
+001,Distributed snapshots: determining global states of distributed systems,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-06T17:03:07.701366+00:00
+002,"Assembly of long, error-prone reads using repeat graphs",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-06T17:01:37.628787+00:00
+003,Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-06T14:02:42.481145+00:00
 004,Two-Phase Locking (2PL) Wait-Die Deadlock Prevention Manager,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-06T11:02:42.068986+00:00
 005,Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-06T09:01:36.620775+00:00
 006,The emerging field of signal processing on graphs,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-06T08:02:24.706482+00:00
