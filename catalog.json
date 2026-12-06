@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Two-Phase Locking (2PL) Wait-Die Deadlock Prevention Manager",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261206_110224_two-phase_locking__2pl__wait-d",
+    "source_file": "main",
+    "timestamp": "2026-12-06T11:02:42.068986+00:00",
+    "dir_name": "20261206_110224_two-phase_locking__2pl__wait-d"
+  },
+  {
     "topic": "Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based",
     "language": "Java",
     "folder": "java",
