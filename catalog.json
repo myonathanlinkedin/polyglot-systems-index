@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Linearizability: a correctness condition for concurrent objects",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261206_230247_linearizability__a_correctness",
+    "source_file": "main",
+    "timestamp": "2026-12-06T23:03:01.608311+00:00",
+    "dir_name": "20261206_230247_linearizability__a_correctness"
+  },
+  {
+    "topic": "Sampling-based algorithms for optimal motion planning",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261206_210126_sampling-based_algorithms_for",
+    "source_file": "main",
+    "timestamp": "2026-12-06T21:01:41.066823+00:00",
+    "dir_name": "20261206_210126_sampling-based_algorithms_for"
+  },
+  {
     "topic": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification",
     "language": "Go",
     "folder": "go",
@@ -440,17 +462,6 @@
     "dir_name": "20261203_130137_finding_structure_with_randomn"
   },
   {
-    "topic": "Linearizability: a correctness condition for concurrent objects",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261203_110238_linearizability__a_correctness",
-    "source_file": "main",
-    "timestamp": "2026-12-03T11:02:54.455378+00:00",
-    "dir_name": "20261203_110238_linearizability__a_correctness"
-  },
-  {
     "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
     "language": "Python",
     "folder": "python",
@@ -504,17 +515,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T23:03:35.898738+00:00",
     "dir_name": "20261202_230310_optimization_of_production_pla"
-  },
-  {
-    "topic": "Sampling-based algorithms for optimal motion planning",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261202_210141_sampling-based_algorithms_for",
-    "source_file": "main",
-    "timestamp": "2026-12-02T21:01:55.843688+00:00",
-    "dir_name": "20261202_210141_sampling-based_algorithms_for"
   },
   {
     "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
