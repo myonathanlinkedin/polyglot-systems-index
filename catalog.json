@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Assembly of long, error-prone reads using repeat graphs",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261206_170123_assembly_of_long__error-prone",
+    "source_file": "main",
+    "timestamp": "2026-12-06T17:01:37.628787+00:00",
+    "dir_name": "20261206_170123_assembly_of_long__error-prone"
+  },
+  {
     "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
     "language": "C",
     "folder": "c",
@@ -537,17 +548,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T13:01:51.885910+00:00",
     "dir_name": "20261202_130134_graph_neural_networks__a_revie"
-  },
-  {
-    "topic": "Assembly of long, error-prone reads using repeat graphs",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261202_080814_assembly_of_long__error-prone",
-    "source_file": "main",
-    "timestamp": "2026-12-02T08:08:32.379236+00:00",
-    "dir_name": "20261202_080814_assembly_of_long__error-prone"
   },
   {
     "topic": "RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",
