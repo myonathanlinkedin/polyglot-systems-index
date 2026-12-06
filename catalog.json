@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Sampling-based algorithms for optimal motion planning",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261206_210126_sampling-based_algorithms_for",
-    "source_file": "main",
-    "timestamp": "2026-12-06T21:01:41.066823+00:00",
-    "dir_name": "20261206_210126_sampling-based_algorithms_for"
-  },
-  {
     "topic": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification",
     "language": "Go",
     "folder": "go",
@@ -515,6 +504,17 @@
     "source_file": "main",
     "timestamp": "2026-12-02T23:03:35.898738+00:00",
     "dir_name": "20261202_230310_optimization_of_production_pla"
+  },
+  {
+    "topic": "Sampling-based algorithms for optimal motion planning",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261202_210141_sampling-based_algorithms_for",
+    "source_file": "main",
+    "timestamp": "2026-12-02T21:01:55.843688+00:00",
+    "dir_name": "20261202_210141_sampling-based_algorithms_for"
   },
   {
     "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
