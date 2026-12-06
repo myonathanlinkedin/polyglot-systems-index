@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261206_140227_not_all_e-graph_cycles_are_equ",
+    "source_file": "main",
+    "timestamp": "2026-12-06T14:02:42.481145+00:00",
+    "dir_name": "20261206_140227_not_all_e-graph_cycles_are_equ"
+  },
+  {
     "topic": "Distributed snapshots: determining global states of distributed systems",
     "language": "Go",
     "folder": "go",
@@ -427,17 +438,6 @@
     "source_file": "main",
     "timestamp": "2026-12-03T09:01:37.958400+00:00",
     "dir_name": "20261203_090123_exploring_neuromorphic_computi"
-  },
-  {
-    "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261203_050212_not_all_e-graph_cycles_are_equ",
-    "source_file": "main",
-    "timestamp": "2026-12-03T05:02:34.519298+00:00",
-    "dir_name": "20261203_050212_not_all_e-graph_cycles_are_equ"
   },
   {
     "topic": "Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems",
