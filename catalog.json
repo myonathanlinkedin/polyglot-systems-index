@@ -1,5 +1,38 @@
 [
   {
+    "topic": "The emerging field of signal processing on graphs",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261206_080209_the_emerging_field_of_signal_p",
+    "source_file": "main",
+    "timestamp": "2026-12-06T08:02:24.706482+00:00",
+    "dir_name": "20261206_080209_the_emerging_field_of_signal_p"
+  },
+  {
+    "topic": "A hybrid parallel algorithm for large sparse linear systems",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261206_050248_a_hybrid_parallel_algorithm_fo",
+    "source_file": "main",
+    "timestamp": "2026-12-06T05:03:04.514087+00:00",
+    "dir_name": "20261206_050248_a_hybrid_parallel_algorithm_fo"
+  },
+  {
+    "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261206_050112_a_fast__lock-free_approach_for",
+    "source_file": "main",
+    "timestamp": "2026-12-06T05:01:29.659711+00:00",
+    "dir_name": "20261206_050112_a_fast__lock-free_approach_for"
+  },
+  {
     "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
     "language": "TypeScript",
     "folder": "typescript",
@@ -198,17 +231,6 @@
     "dir_name": "20261204_210213_advances_and_open_problems_in"
   },
   {
-    "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
-    "language": "C",
-    "folder": "c",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261204_200230_a_fast__lock-free_approach_for",
-    "source_file": "main",
-    "timestamp": "2026-12-04T20:02:47.071476+00:00",
-    "dir_name": "20261204_200230_a_fast__lock-free_approach_for"
-  },
-  {
     "topic": "Deterministic Combinatorial k-Dyck Edit Distance in O(n)+widetilde O (k\u00b3\u207e Time)",
     "language": "Haskell",
     "folder": "haskell",
@@ -218,17 +240,6 @@
     "source_file": "main",
     "timestamp": "2026-12-04T17:02:26.534208+00:00",
     "dir_name": "20261204_170210_deterministic_combinatorial_k-"
-  },
-  {
-    "topic": "The emerging field of signal processing on graphs",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261204_170115_the_emerging_field_of_signal_p",
-    "source_file": "main",
-    "timestamp": "2026-12-04T17:01:38.193217+00:00",
-    "dir_name": "20261204_170115_the_emerging_field_of_signal_p"
   },
   {
     "topic": "GLI: Graph Learned Index for Dynamic Graph Search",
