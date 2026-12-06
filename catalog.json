@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261206_010123_compiler-directed_parallelism",
-    "source_file": "main",
-    "timestamp": "2026-12-06T01:01:37.781298+00:00",
-    "dir_name": "20261206_010123_compiler-directed_parallelism"
-  },
-  {
     "topic": "Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph",
     "language": "Swift",
     "folder": "swift",
