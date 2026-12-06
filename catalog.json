@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A hybrid parallel algorithm for large sparse linear systems",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261206_050248_a_hybrid_parallel_algorithm_fo",
+    "source_file": "main",
+    "timestamp": "2026-12-06T05:03:04.514087+00:00",
+    "dir_name": "20261206_050248_a_hybrid_parallel_algorithm_fo"
+  },
+  {
     "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
     "language": "C++",
     "folder": "cpp",
