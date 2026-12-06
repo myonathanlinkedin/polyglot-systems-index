@@ -1,5 +1,38 @@
 [
   {
+    "topic": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification",
+    "language": "Go",
+    "folder": "go",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "go-concurrency-lab",
+    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261206_200213_svlang-sdk__a_zero-dependency",
+    "source_file": "main",
+    "timestamp": "2026-12-06T20:02:41.795857+00:00",
+    "dir_name": "20261206_200213_svlang-sdk__a_zero-dependency"
+  },
+  {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261206_170247_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-06T17:03:07.701366+00:00",
+    "dir_name": "20261206_170247_distributed_snapshots__determi"
+  },
+  {
+    "topic": "Assembly of long, error-prone reads using repeat graphs",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261206_170123_assembly_of_long__error-prone",
+    "source_file": "main",
+    "timestamp": "2026-12-06T17:01:37.628787+00:00",
+    "dir_name": "20261206_170123_assembly_of_long__error-prone"
+  },
+  {
     "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
     "language": "C",
     "folder": "c",
@@ -9,17 +42,6 @@
     "source_file": "main",
     "timestamp": "2026-12-06T14:02:42.481145+00:00",
     "dir_name": "20261206_140227_not_all_e-graph_cycles_are_equ"
-  },
-  {
-    "topic": "Distributed snapshots: determining global states of distributed systems",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261206_130114_distributed_snapshots__determi",
-    "source_file": "main",
-    "timestamp": "2026-12-06T13:01:42.455961+00:00",
-    "dir_name": "20261206_130114_distributed_snapshots__determi"
   },
   {
     "topic": "Two-Phase Locking (2PL) Wait-Die Deadlock Prevention Manager",
@@ -537,17 +559,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T13:01:51.885910+00:00",
     "dir_name": "20261202_130134_graph_neural_networks__a_revie"
-  },
-  {
-    "topic": "Assembly of long, error-prone reads using repeat graphs",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261202_080814_assembly_of_long__error-prone",
-    "source_file": "main",
-    "timestamp": "2026-12-02T08:08:32.379236+00:00",
-    "dir_name": "20261202_080814_assembly_of_long__error-prone"
   },
   {
     "topic": "RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",
