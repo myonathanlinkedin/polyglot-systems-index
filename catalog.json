@@ -1,5 +1,16 @@
 [
   {
+    "topic": "An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D",
+    "language": "Go",
+    "folder": "go",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "go-concurrency-lab",
+    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261207_050140_an_algorithm_to_find_the_short",
+    "source_file": "main",
+    "timestamp": "2026-12-07T05:02:06.186739+00:00",
+    "dir_name": "20261207_050140_an_algorithm_to_find_the_short"
+  },
+  {
     "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
     "language": "Haskell",
     "folder": "haskell",
