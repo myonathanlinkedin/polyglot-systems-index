@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Fast Multiprocessor Memory Allocation and Garbage Collection",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261207_010111_fast_multiprocessor_memory_all",
+    "source_file": "main",
+    "timestamp": "2026-12-07T01:01:25.245553+00:00",
+    "dir_name": "20261207_010111_fast_multiprocessor_memory_all"
+  },
+  {
     "topic": "Linearizability: a correctness condition for concurrent objects",
     "language": "Ruby",
     "folder": "ruby",
