@@ -1,20 +1,20 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Algorithms with predictions,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-07T20:02:34.539585+00:00
-002,A Dynamic Adaptive Framework for Practical Byzantine Fault Tolerance Consensus Protocol,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-07T17:03:18.945207+00:00
-003,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-07T17:02:22.699715+00:00
-004,Diffusion probabilistic model for Tibetan painted sketch extraction,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-07T14:02:48.175516+00:00
-005,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-07T13:01:44.706037+00:00
-006,The solution of shortest path and critical path in directed graph,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-07T11:03:04.867931+00:00
-007,Boosting Compiler Testing via Compiler Optimization Exploration,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-07T09:01:41.340693+00:00
-008,Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-07T08:02:42.570421+00:00
-009,Advances and Open Problems in Federated Learning,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-07T05:02:33.840678+00:00
-010,An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-07T05:02:06.186739+00:00
-011,"Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-07T02:02:21.250252+00:00
-012,Fast Multiprocessor Memory Allocation and Garbage Collection,TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-07T01:01:25.245553+00:00
-013,Linearizability: a correctness condition for concurrent objects,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-06T23:03:01.608311+00:00
-014,Sampling-based algorithms for optimal motion planning,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-06T21:01:41.066823+00:00
-015,svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-06T20:02:41.795857+00:00
-016,Distributed snapshots: determining global states of distributed systems,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-06T17:03:07.701366+00:00
+001,Distributed snapshots: determining global states of distributed systems,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-07T21:01:47.256720+00:00
+002,Algorithms with predictions,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-07T20:02:34.539585+00:00
+003,A Dynamic Adaptive Framework for Practical Byzantine Fault Tolerance Consensus Protocol,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-07T17:03:18.945207+00:00
+004,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-07T17:02:22.699715+00:00
+005,Diffusion probabilistic model for Tibetan painted sketch extraction,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-07T14:02:48.175516+00:00
+006,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-07T13:01:44.706037+00:00
+007,The solution of shortest path and critical path in directed graph,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-07T11:03:04.867931+00:00
+008,Boosting Compiler Testing via Compiler Optimization Exploration,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-07T09:01:41.340693+00:00
+009,Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-07T08:02:42.570421+00:00
+010,Advances and Open Problems in Federated Learning,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-07T05:02:33.840678+00:00
+011,An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-07T05:02:06.186739+00:00
+012,"Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-07T02:02:21.250252+00:00
+013,Fast Multiprocessor Memory Allocation and Garbage Collection,TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-07T01:01:25.245553+00:00
+014,Linearizability: a correctness condition for concurrent objects,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-06T23:03:01.608311+00:00
+015,Sampling-based algorithms for optimal motion planning,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-06T21:01:41.066823+00:00
+016,svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-06T20:02:41.795857+00:00
 017,"Assembly of long, error-prone reads using repeat graphs",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-06T17:01:37.628787+00:00
 018,Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-06T14:02:42.481145+00:00
 019,Two-Phase Locking (2PL) Wait-Die Deadlock Prevention Manager,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-06T11:02:42.068986+00:00
