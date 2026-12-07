@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261207_020207_internet_of_things__a_survey_o",
+    "source_file": "main",
+    "timestamp": "2026-12-07T02:02:21.250252+00:00",
+    "dir_name": "20261207_020207_internet_of_things__a_survey_o"
+  },
+  {
     "topic": "Fast Multiprocessor Memory Allocation and Garbage Collection",
     "language": "TypeScript",
     "folder": "typescript",
