@@ -1,5 +1,27 @@
 [
   {
+    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261207_130123_jiujitsu__removing_gadgets_wit",
+    "source_file": "main",
+    "timestamp": "2026-12-07T13:01:44.706037+00:00",
+    "dir_name": "20261207_130123_jiujitsu__removing_gadgets_wit"
+  },
+  {
+    "topic": "The solution of shortest path and critical path in directed graph",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261207_110245_the_solution_of_shortest_path",
+    "source_file": "main",
+    "timestamp": "2026-12-07T11:03:04.867931+00:00",
+    "dir_name": "20261207_110245_the_solution_of_shortest_path"
+  },
+  {
     "topic": "Boosting Compiler Testing via Compiler Optimization Exploration",
     "language": "Zig",
     "folder": "zig",
