@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Distributed snapshots: determining global states of distributed systems",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261207_210120_distributed_snapshots__determi",
-    "source_file": "main",
-    "timestamp": "2026-12-07T21:01:47.256720+00:00",
-    "dir_name": "20261207_210120_distributed_snapshots__determi"
-  },
-  {
     "topic": "Algorithms with predictions",
     "language": "PHP",
     "folder": "php",
@@ -174,6 +163,17 @@
     "source_file": "main",
     "timestamp": "2026-12-06T20:02:41.795857+00:00",
     "dir_name": "20261206_200213_svlang-sdk__a_zero-dependency"
+  },
+  {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261206_170247_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-06T17:03:07.701366+00:00",
+    "dir_name": "20261206_170247_distributed_snapshots__determi"
   },
   {
     "topic": "Assembly of long, error-prone reads using repeat graphs",
