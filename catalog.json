@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261208_210120_plasmod__an_agent-native_datab",
-    "source_file": "main",
-    "timestamp": "2026-12-08T21:01:35.455842+00:00",
-    "dir_name": "20261208_210120_plasmod__an_agent-native_datab"
-  },
-  {
     "topic": "Distributed snapshots: determining global states of distributed systems",
     "language": "C#",
     "folder": "csharp",
