@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A review on genetic algorithm: past, present, and future",
+    "language": "Go",
+    "folder": "go",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "go-concurrency-lab",
+    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261208_170122_a_review_on_genetic_algorithm",
+    "source_file": "main",
+    "timestamp": "2026-12-08T17:01:55.833961+00:00",
+    "dir_name": "20261208_170122_a_review_on_genetic_algorithm"
+  },
+  {
     "topic": "Ward\u2019s Hierarchical Agglomerative Clustering Method",
     "language": "Swift",
     "folder": "swift",
@@ -53,17 +64,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T08:03:07.616466+00:00",
     "dir_name": "20261208_080252_mash__fast_genome_and_metageno"
-  },
-  {
-    "topic": "A review on genetic algorithm: past, present, and future",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261208_050301_a_review_on_genetic_algorithm",
-    "source_file": "main",
-    "timestamp": "2026-12-08T05:03:16.891597+00:00",
-    "dir_name": "20261208_050301_a_review_on_genetic_algorithm"
   },
   {
     "topic": "3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provable Byzantine Fault",
