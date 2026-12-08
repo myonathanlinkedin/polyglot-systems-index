@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Adaptive Radix Tree (ART) Prefix-Compressed In-Memory Index",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261208_170350_adaptive_radix_tree__art__pref",
+    "source_file": "main",
+    "timestamp": "2026-12-08T17:04:07.668042+00:00",
+    "dir_name": "20261208_170350_adaptive_radix_tree__art__pref"
+  },
+  {
     "topic": "A review on genetic algorithm: past, present, and future",
     "language": "Go",
     "folder": "go",
