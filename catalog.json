@@ -1,5 +1,16 @@
 [
   {
+    "topic": "3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provable Byzantine Fault",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261208_050131_3rvav__a_three-round_voting_an",
+    "source_file": "main",
+    "timestamp": "2026-12-08T05:01:51.118704+00:00",
+    "dir_name": "20261208_050131_3rvav__a_three-round_voting_an"
+  },
+  {
     "topic": "Efficient Cache Attacks on AES, and Countermeasures",
     "language": "C#",
     "folder": "csharp",
