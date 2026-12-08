@@ -1,6 +1,6 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-07T23:02:51.468806+00:00
-002,Distributed snapshots: determining global states of distributed systems,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-07T21:01:47.256720+00:00
+001,Distributed snapshots: determining global states of distributed systems,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-08T01:01:57.734195+00:00
+002,SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-07T23:02:51.468806+00:00
 003,Algorithms with predictions,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-07T20:02:34.539585+00:00
 004,A Dynamic Adaptive Framework for Practical Byzantine Fault Tolerance Consensus Protocol,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-07T17:03:18.945207+00:00
 005,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-07T17:02:22.699715+00:00

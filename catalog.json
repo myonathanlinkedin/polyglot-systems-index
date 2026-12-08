@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261208_010137_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-08T01:01:57.734195+00:00",
+    "dir_name": "20261208_010137_distributed_snapshots__determi"
+  },
+  {
     "topic": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
     "language": "Java",
     "folder": "java",
@@ -9,17 +20,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T23:02:51.468806+00:00",
     "dir_name": "20261207_230230_sprint__scalable_private_retri"
-  },
-  {
-    "topic": "Distributed snapshots: determining global states of distributed systems",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261207_210120_distributed_snapshots__determi",
-    "source_file": "main",
-    "timestamp": "2026-12-07T21:01:47.256720+00:00",
-    "dir_name": "20261207_210120_distributed_snapshots__determi"
   },
   {
     "topic": "Algorithms with predictions",
