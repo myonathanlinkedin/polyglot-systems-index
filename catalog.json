@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Efficient Cache Attacks on AES, and Countermeasures",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261208_020215_efficient_cache_attacks_on_aes",
+    "source_file": "main",
+    "timestamp": "2026-12-08T02:02:50.096628+00:00",
+    "dir_name": "20261208_020215_efficient_cache_attacks_on_aes"
+  },
+  {
     "topic": "Distributed snapshots: determining global states of distributed systems",
     "language": "Java",
     "folder": "java",
@@ -702,17 +713,6 @@
     "source_file": "main",
     "timestamp": "2026-12-01T23:03:23.353920+00:00",
     "dir_name": "20261201_230248_stratumengine__evolution_of_de"
-  },
-  {
-    "topic": "Efficient Cache Attacks on AES, and Countermeasures",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_210135_efficient_cache_attacks_on_aes",
-    "source_file": "main",
-    "timestamp": "2026-12-01T21:01:50.833500+00:00",
-    "dir_name": "20261201_210135_efficient_cache_attacks_on_aes"
   },
   {
     "topic": "Edge-Colored Clustering with Soft-Penalized Node Deletions",
