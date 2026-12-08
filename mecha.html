@@ -2342,6 +2342,7 @@ body.wallpaper-capture-clean #gfx-panel,
 body.wallpaper-capture-clean #callout-layer,
 body.wallpaper-capture-clean #lineup-labels-layer,
 body.wallpaper-capture-clean #battle-hud-layer,
+body.wallpaper-capture-clean #pilot-hud-layer,
 body.wallpaper-capture-clean #btn-restore-top {
 opacity: 0 !important;
 pointer-events: none !important;
@@ -2842,26 +2843,79 @@ color: #ffffff;
 box-shadow: 0 0 10px rgba(0, 229, 255, 0.3);
 }
 
+.bmenu-sec-hdr {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 6px;
+margin: 4px 0 3px;
+padding: 0 2px;
+font-family: var(--font-display);
+font-size: 8px;
+font-weight: 800;
+letter-spacing: 0.75px;
+color: #93c5fd;
+text-transform: uppercase;
+}
+
+.bmenu-sec-badge {
+font-family: var(--font-mono);
+font-size: 7.5px;
+font-weight: 800;
+padding: 1px 6px;
+border-radius: 4px;
+border: 1px solid rgba(56, 189, 248, 0.38);
+background: rgba(14, 165, 233, 0.14);
+color: #bae6fd;
+}
+
 .battle-stage-tabs {
 display: grid;
 grid-template-columns: repeat(2, 1fr);
-gap: 4px;
+gap: 5px;
 margin-bottom: 5px;
 }
 
 .bstage-tab {
+display: flex;
+flex-direction: column;
+align-items: flex-start;
+gap: 2px;
+text-align: left;
 font-family: var(--font-display);
-font-size: 8.2px;
+font-size: 8.4px;
 font-weight: 800;
 letter-spacing: 0.4px;
-padding: 5px 6px;
+padding: 6px 8px;
 border-radius: 7px;
-border: 1px solid rgba(255, 255, 255, 0.16);
-background: rgba(15, 23, 42, 0.72);
+border: 1px solid rgba(255, 255, 255, 0.18);
+background: rgba(15, 23, 42, 0.78);
 color: #cbd5e1;
 cursor: pointer;
 transition: all 0.16s ease;
+}
+
+.bstage-name {
+font-size: 8.6px;
+font-weight: 800;
+color: inherit;
 white-space: nowrap;
+}
+
+.bstage-sub {
+font-family: var(--font-mono);
+font-size: 7.4px;
+font-weight: 600;
+color: #94a3b8;
+letter-spacing: 0.2px;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+max-width: 100%;
+}
+
+.bstage-tab.active .bstage-sub {
+color: #bae6fd;
 }
 
 .bstage-tab:hover {
@@ -3729,42 +3783,48 @@ will-change: transform, opacity;
     }
     .pc-caret { width: 0; height: 0; border-left: 4px solid transparent; border-right: 4px solid transparent; border-bottom: 5px solid #38bdf8; filter: drop-shadow(0 1px 2px rgba(0,0,0,0.9)); }
 
-    /* 2. TOP-RIGHT FRAMELESS TELEMETRY + MINIMAL TACTICAL CONTROLS */
+    /* 2. TOP-RIGHT FRAMELESS TELEMETRY + AAA GLASSMORPHIC TACTICAL CONTROLS */
     #pilot-top-hud {
       position: fixed; top: 12px; right: 16px;
       display: flex; flex-direction: column; align-items: flex-end; gap: 6px;
-      pointer-events: auto;
+      pointer-events: auto; z-index: 440;
     }
     .ph-stats-row {
       display: flex; align-items: center; gap: 14px;
-      padding: 4px 10px;
-      background: linear-gradient(90deg, transparent, rgba(8, 13, 24, 0.52) 22%, rgba(8, 13, 24, 0.68));
-      border-right: 2px solid #38bdf8;
+      padding: 5px 12px;
+      background: linear-gradient(90deg, rgba(6, 12, 24, 0.36), rgba(8, 16, 32, 0.78) 24%, rgba(6, 12, 24, 0.88));
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(56, 189, 248, 0.24); border-right: 2.5px solid #38bdf8;
+      clip-path: polygon(8px 0, 100% 0, 100% 100%, 0 100%, 0 8px);
+      box-shadow: 0 6px 20px rgba(2, 6, 23, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.08);
       text-shadow: 0 1px 3px rgba(0, 0, 0, 0.92);
     }
-    .ph-stat { display: inline-flex; align-items: baseline; gap: 5px; font-size: 9px; font-weight: 700; letter-spacing: 0.9px; color: rgba(226, 232, 240, 0.76); }
-    .ph-stat strong { font-family: var(--font-display); font-size: 14px; font-weight: 900; color: #ffffff; letter-spacing: 0.4px; }
-    .ph-stat.zone strong { color: #bae6fd; font-size: 12px; }
-    .ph-actions-row { display: flex; align-items: center; gap: 5px; }
+    .ph-stat { display: inline-flex; align-items: baseline; gap: 5px; font-size: 9px; font-weight: 700; letter-spacing: 0.9px; color: rgba(203, 213, 225, 0.80); white-space: nowrap; }
+    .ph-stat strong { font-family: var(--font-display); font-size: 13.5px; font-weight: 900; color: #ffffff; letter-spacing: 0.4px; font-variant-numeric: tabular-nums; }
+    .ph-stat.zone strong { color: #7dd3fc; font-size: 12px; }
+    .ph-actions-row { display: flex; align-items: center; gap: 5px; flex-wrap: nowrap; }
     .ph-btn {
-      padding: 3px 8px; cursor: pointer;
-      border: 1px solid rgba(241, 245, 249, 0.24); border-left: 2px solid rgba(56, 189, 248, 0.8);
-      background: rgba(8, 13, 24, 0.48); backdrop-filter: blur(4px);
-      color: #f1f5f9; font-family: var(--font-mono); font-size: 9px; font-weight: 700; letter-spacing: 0.7px;
+      padding: 4px 9px; cursor: pointer; white-space: nowrap;
+      border: 1px solid rgba(148, 163, 184, 0.28); border-left: 2px solid rgba(56, 189, 248, 0.85);
+      background: linear-gradient(180deg, rgba(15, 26, 48, 0.78), rgba(6, 12, 24, 0.86));
+      backdrop-filter: blur(8px); -webkit-backdrop-filter: blur(8px);
+      color: #f1f5f9; font-family: var(--font-mono); font-size: 9px; font-weight: 800; letter-spacing: 0.65px;
       text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+      box-shadow: 0 4px 12px rgba(2, 6, 23, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.10);
       clip-path: polygon(5px 0, 100% 0, 100% calc(100% - 5px), calc(100% - 5px) 100%, 0 100%, 0 5px);
-      transition: background 0.14s ease, border-color 0.14s ease;
+      transition: background 0.14s ease, border-color 0.14s ease, transform 0.12s ease;
     }
-    .ph-btn:hover { background: rgba(14, 165, 233, 0.28); border-color: #38bdf8; color: #ffffff; }
-    .ph-btn.ph-btn-cam { border-color: rgba(56, 189, 248, 0.72); background: rgba(14, 165, 233, 0.22); color: #ffffff; }
+    .ph-btn:hover { background: rgba(14, 165, 233, 0.30); border-color: #38bdf8; color: #ffffff; }
+    .ph-btn:active { transform: scale(0.96); }
+    .ph-btn.ph-btn-cam { border-color: rgba(56, 189, 248, 0.65); background: linear-gradient(180deg, rgba(14, 116, 144, 0.52), rgba(8, 47, 73, 0.78)); color: #e0f2fe; }
     .ph-btn.ph-btn-rec {
-      border-color: rgba(244, 63, 94, 0.72); border-left-color: #fb7185;
-      background: rgba(159, 18, 57, 0.44); color: #ffe4e6;
+      border-color: rgba(244, 63, 94, 0.68); border-left-color: #fb7185;
+      background: linear-gradient(180deg, rgba(159, 18, 57, 0.62), rgba(88, 12, 34, 0.82)); color: #ffe4e6;
     }
-    .ph-btn.ph-btn-rec:hover { background: rgba(225, 29, 72, 0.68); border-color: #fb7185; color: #ffffff; }
+    .ph-btn.ph-btn-rec:hover { background: rgba(225, 29, 72, 0.76); border-color: #fb7185; color: #ffffff; }
     .ph-btn.ph-btn-rec.recording {
-      border-color: #ff4d6d; background: linear-gradient(135deg, rgba(225, 29, 72, 0.92), rgba(190, 18, 60, 0.92));
-      color: #ffffff; box-shadow: 0 0 14px rgba(244, 63, 94, 0.72);
+      border-color: #ff4d6d; background: linear-gradient(135deg, rgba(225, 29, 72, 0.95), rgba(190, 18, 60, 0.95));
+      color: #ffffff; box-shadow: 0 0 16px rgba(244, 63, 94, 0.78);
       animation: pilotRecPulse 1.1s ease-in-out infinite;
     }
     @keyframes pilotRecPulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.74; } }
@@ -3801,6 +3861,50 @@ will-change: transform, opacity;
       box-shadow: 0 4px 18px rgba(0, 0, 0, 0.5);
     }
     #pilot-lock-prompt.show { display: inline-block; }
+
+    /* 2b. COMPACT 60FPS FLOATING OPPONENT HP & SHIELD BARS (Non-intrusive micro-bars) */
+    #pilot-enemy-bars {
+      position: fixed; inset: 0; pointer-events: none; z-index: 412; overflow: hidden;
+    }
+    .pe-bar-wrap {
+      position: absolute; left: 0; top: 0; width: 70px;
+      transform: translate(-50%, -100%);
+      display: none; flex-direction: column; align-items: stretch; gap: 1.5px;
+      pointer-events: none; will-change: transform;
+      filter: drop-shadow(0 1px 2px rgba(0, 0, 0, 0.92));
+    }
+    .pe-head {
+      display: flex; align-items: baseline; justify-content: space-between; gap: 3px;
+      font-family: var(--font-mono); font-size: 7.5px; font-weight: 800; letter-spacing: 0.4px;
+      color: #f8fafc; line-height: 1; text-shadow: 0 1px 2px #000, 0 0 4px rgba(0,0,0,0.85);
+      white-space: nowrap;
+    }
+    .pe-name { overflow: hidden; text-overflow: ellipsis; max-width: 44px; }
+    .pe-pct { font-size: 7px; color: #cbd5e1; font-variant-numeric: tabular-nums; }
+    .pe-sh-track {
+      height: 2px; background: rgba(6, 12, 24, 0.78); overflow: hidden;
+      border-radius: 1px;
+    }
+    .pe-sh-fill { height: 100%; width: 100%; background: #38bdf8; transition: width 0.08s linear; }
+    .pe-hp-track {
+      position: relative; height: 4px; background: rgba(6, 12, 24, 0.86); overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.24); border-radius: 1.5px;
+    }
+    .pe-hp-trail {
+      position: absolute; inset: 0 auto 0 0; width: 100%;
+      background: rgba(254, 240, 138, 0.85); transition: width 0.42s ease-out;
+    }
+    .pe-hp-fill {
+      position: relative; height: 100%; width: 100%;
+      background: #22c55e; transition: width 0.07s linear;
+    }
+    @media (max-width: 960px), (pointer: coarse) {
+      .pe-bar-wrap { width: 58px; }
+      .pe-head { font-size: 6.8px; }
+      .pe-name { max-width: 36px; }
+      .pe-pct { font-size: 6.4px; }
+      .pe-hp-track { height: 3.5px; }
+    }
 
     /* 3. CENTER FCS PRECISION RETICLE (Armored Core VI Minimalist Brackets) */
     #pilot-crosshair {
@@ -3854,9 +3958,12 @@ will-change: transform, opacity;
     }
     #pilot-minimap { width: 116px; height: 116px; display: block; border-radius: 50%; }
     .pv-bars {
-      width: 248px; padding: 6px 10px 6px 12px;
-      background: linear-gradient(90deg, rgba(8, 13, 24, 0.66) 0%, rgba(8, 13, 24, 0.34) 72%, transparent 100%);
-      border-left: 2.5px solid #f8fafc;
+      width: 254px; padding: 8px 12px 8px 14px;
+      background: linear-gradient(110deg, rgba(6, 12, 26, 0.84) 0%, rgba(10, 20, 40, 0.56) 76%, rgba(8, 14, 28, 0.22) 100%);
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(56, 189, 248, 0.22); border-left: 3px solid #38bdf8;
+      clip-path: polygon(0 0, calc(100% - 10px) 0, 100% 10px, 100% 100%, 0 100%);
+      box-shadow: 0 8px 24px rgba(2, 6, 23, 0.50), inset 0 1px 0 rgba(255, 255, 255, 0.08);
       display: flex; flex-direction: column; gap: 5px;
       text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
     }
@@ -3930,31 +4037,70 @@ will-change: transform, opacity;
     }
     .pw-slot.overdrive.active .pw-key { border-color: #fbbf24; background: #fbbf24; color: #020617; }
 
-    /* Mobile Touch Controls (Thumbstick + Look Pad + Action Cluster) */
+    /* Mobile Touch Controls — AAA Mecha Cockpit Glassmorphic Controls (1:1 Parity with Desktop!) */
     #pilot-touch-controls { display: none; position: fixed; inset: 0; pointer-events: none; z-index: 430; }
-    #pilot-look-zone { position: fixed; top: 58px; right: 0; width: 54vw; bottom: 0; pointer-events: auto; touch-action: none; }
+    #pilot-look-zone { position: fixed; top: 96px; right: 0; width: 58vw; bottom: 54px; pointer-events: auto; touch-action: none; }
     #pilot-stick-left {
-      position: fixed; left: 16px; bottom: 118px; width: 110px; height: 110px; border-radius: 50%;
-      border: 1.5px solid rgba(241, 245, 249, 0.42); background: rgba(8, 13, 24, 0.32);
+      position: fixed; left: 16px; bottom: 62px; width: 108px; height: 108px; border-radius: 50%;
+      border: 1.5px solid rgba(56, 189, 248, 0.52);
+      background: radial-gradient(circle, rgba(14, 165, 233, 0.14) 0%, rgba(6, 12, 24, 0.58) 68%, rgba(6, 12, 24, 0.78) 100%);
+      box-shadow: 0 0 18px rgba(14, 165, 233, 0.22), inset 0 0 14px rgba(56, 189, 248, 0.16);
+      backdrop-filter: blur(6px); -webkit-backdrop-filter: blur(6px);
       pointer-events: auto; touch-action: none;
+    }
+    #pilot-stick-left::before {
+      content: ''; position: absolute; inset: 14px; border-radius: 50%;
+      border: 1px dashed rgba(125, 211, 252, 0.30); pointer-events: none;
     }
     #pilot-stick-knob {
       position: absolute; left: 50%; top: 50%; width: 42px; height: 42px; border-radius: 50%;
-      transform: translate(-50%, -50%); background: rgba(241, 245, 249, 0.62); border: 2px solid #ffffff;
-      box-shadow: 0 2px 10px rgba(0, 0, 0, 0.5);
+      transform: translate(-50%, -50%);
+      background: radial-gradient(circle at 35% 32%, #e0f2fe 0%, #38bdf8 48%, #0284c7 100%);
+      border: 2px solid rgba(255, 255, 255, 0.92);
+      box-shadow: 0 0 16px rgba(56, 189, 248, 0.75), 0 4px 10px rgba(0, 0, 0, 0.55);
     }
     .pt-actions {
-      position: fixed; right: 12px; bottom: 84px; display: grid; grid-template-columns: repeat(2, 54px);
-      gap: 8px; pointer-events: auto;
+      position: fixed; right: 12px; bottom: 62px;
+      display: grid; grid-template-columns: 64px 64px; grid-template-rows: 54px 66px;
+      gap: 8px; align-items: end; justify-items: end;
+      pointer-events: auto;
     }
     .pt-act-btn {
-      width: 54px; height: 54px; border-radius: 50%; border: 1.5px solid rgba(241, 245, 249, 0.48);
-      background: rgba(8, 13, 24, 0.58); color: #f8fafc; font-size: 9px; font-weight: 800; letter-spacing: 0.6px;
-      text-shadow: 0 1px 2px rgba(0, 0, 0, 0.9);
+      width: 62px; height: 52px; padding: 4px 2px;
+      display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px;
+      border: 1px solid rgba(148, 163, 184, 0.42);
+      background: linear-gradient(160deg, rgba(15, 26, 48, 0.84), rgba(6, 12, 24, 0.90));
+      backdrop-filter: blur(10px); -webkit-backdrop-filter: blur(10px);
+      color: #f8fafc; font-family: var(--font-display); font-size: 8.5px; font-weight: 800; letter-spacing: 0.75px;
+      text-shadow: 0 1px 3px rgba(0, 0, 0, 0.95);
+      clip-path: polygon(9px 0, 100% 0, 100% calc(100% - 9px), calc(100% - 9px) 100%, 0 100%, 0 9px);
+      box-shadow: 0 6px 16px rgba(2, 6, 23, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
       touch-action: manipulation; cursor: pointer;
+      transition: transform 0.1s ease, box-shadow 0.14s ease, border-color 0.14s ease;
     }
-    .pt-act-btn.fire { border-color: #f43f5e; background: rgba(225, 29, 72, 0.46); }
-    .pt-act-btn.ult { border-color: #f59e0b; background: rgba(217, 119, 6, 0.42); }
+    .pt-act-btn .pt-ic { font-size: 14px; line-height: 1; }
+    .pt-act-btn .pt-lbl { font-size: 8px; font-weight: 800; letter-spacing: 0.8px; line-height: 1; }
+    .pt-act-btn:active, .pt-act-btn.pressed { transform: scale(0.93); }
+    .pt-act-btn.fire {
+      width: 66px; height: 64px;
+      border-color: rgba(251, 113, 133, 0.88);
+      background: linear-gradient(155deg, rgba(225, 29, 72, 0.86), rgba(136, 19, 55, 0.92));
+      box-shadow: 0 0 20px rgba(244, 63, 94, 0.52), inset 0 1px 0 rgba(255, 228, 230, 0.32);
+    }
+    .pt-act-btn.fly {
+      border-color: rgba(56, 189, 248, 0.82);
+      background: linear-gradient(155deg, rgba(2, 132, 199, 0.72), rgba(7, 45, 76, 0.88));
+      box-shadow: 0 0 14px rgba(56, 189, 248, 0.34), inset 0 1px 0 rgba(224, 242, 254, 0.25);
+    }
+    .pt-act-btn.boost {
+      border-color: rgba(251, 191, 36, 0.82);
+      background: linear-gradient(155deg, rgba(217, 119, 6, 0.72), rgba(92, 45, 6, 0.88));
+      box-shadow: 0 0 14px rgba(245, 158, 11, 0.34), inset 0 1px 0 rgba(254, 243, 199, 0.25);
+    }
+    .pt-act-btn.guard {
+      border-color: rgba(148, 163, 184, 0.72);
+      background: linear-gradient(155deg, rgba(51, 65, 85, 0.82), rgba(15, 23, 42, 0.92));
+    }
 
     /* Pilot Pause Overlay */
     #pilot-pause-overlay {
@@ -3971,25 +4117,50 @@ will-change: transform, opacity;
 
     @media (max-width: 960px), (pointer: coarse) {
       body.pilot-mode-active #pilot-touch-controls { display: block; }
-      #pilot-key-hints, #pilot-lock-prompt { display: none !important; }
-      #pilot-compass-wrap { top: 6px; width: 62vw; }
-      #pilot-top-hud { top: 44px; right: 8px; gap: 4px; }
-      .ph-stats-row { gap: 8px; padding: 3px 6px; }
-      .ph-stat strong { font-size: 11.5px; }
-      .pv-radar-wrap { display: none; }
-      #pilot-vitals-hud { left: 8px; top: 44px; bottom: auto; }
-      .pv-bars { width: 166px; padding: 4px 7px; gap: 3px; }
-      .pv-ap-val { font-size: 13.5px; }
-      .pv-row-head { font-size: 7.4px; letter-spacing: 0.3px; white-space: nowrap; gap: 4px; }
-      .pv-sub-grid { gap: 7px; }
-      #pilot-stick-left { left: 16px; bottom: 76px; width: 112px; height: 112px; }
-      #pilot-weapon-strip {
-        left: 50%; right: auto; bottom: 10px; transform: translateX(-50%);
-        max-width: calc(100vw - 12px);
-        flex-direction: row; align-items: center; gap: 4px;
+      #pilot-key-hints, #pilot-lock-prompt, #btn-pilot-lock, #btn-pilot-shoulder, #ph-rtt-wrap { display: none !important; }
+      /* Band 1 (Top 4px..32px): Single-Row Full-Width Telemetry + Compact Actions (ZERO overlap!) */
+      #pilot-top-hud {
+        top: 6px; left: 8px; right: 8px;
+        flex-direction: row; align-items: center; justify-content: space-between; gap: 6px;
       }
-      .pw-slot { min-width: 0; padding: 5px 8px; font-size: 8px; gap: 5px; white-space: nowrap; }
-      .pw-slot.active { transform: translateY(-3px); }
+      .ph-stats-row { gap: 5px; padding: 4px 7px; flex: 0 1 auto; overflow: hidden; }
+      .ph-stat { font-size: 7.2px; gap: 3px; letter-spacing: 0.35px; }
+      .ph-stat strong { font-size: 10px; }
+      .ph-stat.zone strong { font-size: 9.5px; }
+      .ph-actions-row { gap: 3px; flex: 0 0 auto; }
+      .ph-btn { padding: 4px 6px; font-size: 7.8px; letter-spacing: 0.35px; }
+      .ph-wp-lbl { display: none; }
+      /* Band 2 (Top 40px): Left = Compact Vitals Card, Right = Compact Heading Pill (ZERO overlap!) */
+      .pv-radar-wrap { display: none; }
+      #pilot-vitals-hud { left: 8px; top: 40px; bottom: auto; z-index: 435; }
+      .pv-bars { width: 174px; padding: 5px 8px 5px 10px; gap: 3px; }
+      .pv-ap-lbl { font-size: 7.2px; letter-spacing: 0.8px; }
+      .pv-ap-val { font-size: 14px; }
+      .pv-row-head { font-size: 7.2px; letter-spacing: 0.3px; white-space: nowrap; gap: 4px; }
+      .pv-bar-track { height: 4px; }
+      .pv-bar-track.ap-track { height: 6px; }
+      .pv-sub-grid { gap: 6px; margin-top: 1px; }
+      #pilot-compass-wrap {
+        top: 40px; right: 8px; left: auto; transform: none;
+        width: 112px; height: auto; align-items: flex-end; z-index: 435;
+      }
+      .pc-viewport { display: none; }
+      .pc-center-readout {
+        margin-top: 0; padding: 3px 8px; font-size: 9px;
+        background: rgba(6, 12, 26, 0.78); backdrop-filter: blur(8px);
+        border: 1px solid rgba(56, 189, 248, 0.34); border-right: 2px solid #38bdf8;
+        clip-path: polygon(5px 0, 100% 0, 100% 100%, 0 100%, 0 5px);
+      }
+      /* Bottom Controls cleanly stacked ABOVE bottom Weapon Dock (ZERO overlap!) */
+      #pilot-stick-left { left: 14px; bottom: 58px; width: 102px; height: 102px; }
+      .pt-actions { right: 10px; bottom: 58px; gap: 7px; }
+      #pilot-weapon-strip {
+        left: 8px; right: 8px; bottom: 8px; transform: none; max-height: 44px;
+        overflow-x: auto; overflow-y: hidden; padding-left: 0;
+        flex-direction: row; align-items: center; justify-content: center; gap: 5px;
+      }
+      .pw-slot { min-width: 0; padding: 6px 9px; font-size: 8.4px; gap: 5px; white-space: nowrap; }
+      .pw-slot.active { transform: translateY(-2px); }
     }
 
     /* Battle Royale 3-Mode Control Bar (All AI / Shooter + AI / Full-Width Glowing Online Multiplayer + AI) */
@@ -4880,10 +5051,10 @@ grid-template-columns: 1fr;
           <div>
             <div
               style="font-family:var(--font-display);font-size:13px;font-weight:800;color:var(--accent-cyan);letter-spacing:1.2px;">
-              BROWSER-NATIVE 3D MODULAR ASSEMBLY &amp; SIMULATION ENGINE
+              BROWSER-NATIVE 3D MODULAR ASSEMBLY &amp; MULTIPLAYER MECH ARENA
             </div>
             <div style="font-family:var(--font-mono);font-size:9.3px;color:var(--text-muted);margin-top:2px;">
-              ZERO-INSTALL WEBGL ENGINEERING CASE STUDY • AGENTIC 3D MESH PIPELINE • DETERMINISTIC QA &amp; 60FPS PHYSICS
+              ZERO-INSTALL WEBGL PLATFORM • AGENTIC CUSTOMIZATION • DESKTOP &amp; MOBILE READY
             </div>
           </div>
         </div>
@@ -4891,96 +5062,88 @@ grid-template-columns: 1fr;
       </div>
 
       <p style="font-size:11.4px;color:#e2e8f0;line-height:1.6;">
-        Mecha kits are the visual testbed; underneath is a <strong>zero-install browser 3D assembly, kinematics, and
-          real-time simulation engine</strong> built directly on a custom WebGL runtime and GLSL shaders (no Unity, no Unreal,
-        no backend server). It hot-swaps procedurally compiled GLB parts across <strong>8 anatomical hardpoint
-          zones</strong> and <strong>60 tactical mecha frames</strong> with physical socket alignment, collision-aware
-        strut auto-routing, orthogonal exploded views, an autonomous Battle Arena (<strong>1v1</strong>,
-        <strong>2v2</strong>, scalable <strong>Battle Royale</strong>), and a playable <strong>TPP / FPP Pilot
-          Shooter</strong> with <strong>drop-in serverless WebRTC P2P multiplayer</strong>.
+        Explore a <strong>browser-native WebGL 3D customization and real-time combat arena</strong> with
+        <strong>zero installation</strong> on Desktop and Mobile. Assemble custom loadouts from an ever-growing
+        roster of <strong>60+ tactical mecha frames</strong> and <strong>1,174+ modular 8-zone snap-fit parts</strong>
+        powered by agentic synthesis, then drop straight into <strong>20-player real-time multiplayer</strong>,
+        <strong>Solo vs AI</strong>, or <strong>All-AI Spectator Battle Royale</strong> across playable 3rd-Person (TPP)
+        and 1st-Person (FPP) cameras.
       </p>
 
       <div class="guide-card" style="border-color:rgba(0,229,255,0.45);background:rgba(0,229,255,0.07);margin-bottom:10px;">
-        <h4>📐 ENGINEERING ARCHITECTURE &amp; VERIFICATION BENCHMARKS</h4>
+        <h4>🚀 KEY CAPABILITIES &amp; MULTIPLAYER FEATURES</h4>
         <ul style="margin:4px 0 0 16px;padding:0;font-size:10.5px;color:#dbe4f0;line-height:1.54;">
           <li style="margin-bottom:4px;">
-            <strong>Modular Build &amp; Parity Pipeline:</strong> Compiled from <strong>50 modular source partials</strong>
-            (every combat, shader, pilot, and animation module kept strictly under 1,000 lines) with automated SHA-256
-            build parity checks into a single static web bundle.
+            <strong>20-Player Real-Time Multiplayer &amp; Flexible Lobbies:</strong> Launch straight into <strong>20P</strong>
+            matches via 1-click invite links and room codes with optional AI backfill (<strong>Online MP + AI</strong>),
+            pure <strong>All-Humans PvP</strong>, <strong>Solo vs AI</strong>, <strong>1v1</strong>, <strong>2v2</strong>,
+            or <strong>All-AI Spectator Royale</strong>.
           </li>
           <li style="margin-bottom:4px;">
-            <strong>Photorealistic Daylight Metropolis (2.1 km Custom GLSL):</strong> Built with <strong>analytical 3D
-              ray-box interior-mapped skyscrapers</strong> (world-space story coordinates, zero UV stretching),
-            world-space triplanar precast concrete &amp; expressways, static sunlit asphalt with multi-lane road
-            markings, an aerospace helipad drop apron, and pale-azure daylight aerial perspective fog for crisp mecha
-            silhouette readability.
+            <strong>Instant TPP ↔ FPP &amp; Compact Tactical HUD:</strong> Switch cleanly between over-the-shoulder
+            <strong>3rd-Person</strong> (with left/right shoulder swap) and <strong>1st-Person cockpit view</strong>,
+            complete with compass tape, live radar, usable-only weapon strip, and <strong>compact floating opponent HP &amp;
+              shield bars</strong>.
           </li>
           <li style="margin-bottom:4px;">
-            <strong>Real-Time 3D Math &amp; Physics:</strong> O(1) cached 3D vertex muzzle-bore and thruster-nozzle
-            extraction (including armed-shield emitters), unlocked 3D raycast laser &amp; mega-beam intersection,
-            34-node Verlet rope physics, analytical critically-damped springs, 2D spatial-hash urban collision
-            (walkable rooftops, ramps &amp; jump-pads), and zero-GC VFX object pooling.
+            <strong>Dynamic Combat, 72 Sword Forms &amp; Varied KOs:</strong> Unleash chained 72-style sword combos with
+            luminous blade trails, reticle-accurate ballistic and rocket weapons, aerial booster flight, active shield guard,
+            Overdrive finishers, and multi-angle KO takedown poses.
           </li>
           <li style="margin-bottom:4px;">
-            <strong>Collision-Aware Assembly &amp; Kinematics:</strong> Local OBB &amp; surface probing across all
-            <strong>60 frames</strong> (Vanguard, Zaku, Gouf, Sazabi), conformal chest/shoulder adaptation, auto-routed
-            under-pauldron bridges, flat-planted humanoid victory &amp; combat stances, and zero-floating socket locks.
+            <strong>Two Playable 3D Arenas:</strong> Battle across the 2.1 km <strong>Neo-Ripton Daylight Metropolis</strong>
+            (multi-level rooftops, expressways, and launch apron) or the classic <strong>Orbital Containment Disc</strong>.
           </li>
           <li>
-            <strong>Autonomous Utility AI, Audio &amp; Automated QA:</strong> Dave Mark Utility AI with Softmax
-            Boltzmann sampling, 736-motion procedural AnimationMixer, NCS Battle BGM + Volume Mixer (default 100% SFX /
-            20% BGM), non-blocking rematch loader, and automated Desktop + separate fresh Mobile Playwright QA checks.
+            <strong>Cross-Device Parity &amp; Zero-HUD Media Capture:</strong> Full touch cockpit HUD for Mobile and
+            keyboard/mouse controls for Desktop, plus 1-click <strong>MP4 + audio video recording</strong> and
+            <strong>Zero-HUD HD Wallpaper capture</strong> directly mid-battle or in the hangar.
           </li>
         </ul>
       </div>
 
       <div class="guide-card" style="border-color:rgba(52,211,153,0.45);background:rgba(52,211,153,0.07);margin-bottom:10px;">
         <h4 style="color:var(--accent-green);">🏭 PRACTICAL TRANSFERABILITY (BEYOND THE MECHA SKIN)</h4>
-        <p>The mecha theme is a non-commercial R&amp;D playground. The underlying browser architecture transfers directly
-          to practical web applications: <strong>interactive 3D product configurators</strong> for modular hardware,
-          <strong>exploded-view technical and maintenance manuals</strong> running on any tablet or laptop without
-          desktop licenses, automated GLB asset-optimization pipelines, and lightweight browser simulation viewers.
-          <em>(Note: this uses stylized GLB polygon meshes, not an industrial ISO STEP/B-Rep CAD kernel.)</em></p>
+        <p>The mecha theme serves as an interactive showcase for browser-native 3D applications: <strong>modular 3D
+            product configurators</strong>, <strong>exploded-view technical and maintenance manuals</strong> on any
+          phone or laptop with zero client software, and real-time multi-user WebGL inspection environments.</p>
       </div>
 
       <div class="guide-grid">
         <div class="guide-card">
-          <h4>🦾 8-ZONE MODULAR ASSEMBLY &amp; VAULT</h4>
-          <p>Hot-swap agent-compiled GLB parts across <strong>Head</strong>, <strong>Chest</strong>,
-            <strong>Shoulders</strong>, <strong>Backpack</strong>, <strong>Right Weapon</strong>,
-            <strong>Left Shield</strong>, <strong>Waist</strong>, and <strong>Legs</strong> with snap-fit sockets,
-            orthogonal exploded views, 1-click <strong>RANDOM BUILD</strong>, and <strong>Loadout Vault</strong>
-            local presets + JSON backup.</p>
+          <h4>🦾 AGENTIC 8-ZONE ASSEMBLY &amp; VAULT</h4>
+          <p>Hot-swap parts across <strong>Head</strong>, <strong>Chest</strong>, <strong>Shoulders</strong>,
+            <strong>Backpack</strong>, <strong>Right Weapon</strong>, <strong>Left Shield</strong>, <strong>Waist</strong>,
+            and <strong>Legs</strong> with snap-fit precision, exploded views, 1-click <strong>RANDOM BUILD</strong> /
+            <strong>ALL UNIQUE</strong>, and <strong>Loadout Vault</strong> saved presets + JSON backup.</p>
         </div>
         <div class="guide-card">
-          <h4>⚔️ BATTLE ROYALE: ALL AI · SHOOTER · DROP-IN MP</h4>
-          <p>Launch <strong>1v1</strong>, <strong>2v2</strong>, or scalable <strong>Battle Royale (2–20 units)</strong>
-            across <strong>Neo-Ripton Twilight Metropolis</strong> or <strong>Orbital Disc</strong>. Choose
-            <strong>All AI</strong> spectator battles, <strong>Shooter + AI</strong> (you pilot Slot 1 vs 1–19 AI bots),
-            or <strong>Open MP + AI (Drop-In)</strong> where friends join mid-match anytime via live
-            <code>?mode=pilot&amp;room=XXXXXX</code> invite links and take over AI slots.</p>
+          <h4>⚔️ BATTLE ARENA &amp; 20P DROP-IN MULTIPLAYER</h4>
+          <p>Choose your location (<strong>Neo-Ripton City</strong> or <strong>Orbital Disc</strong>), unit roster, and
+            total combatants up to <strong>20 players</strong>. Share your room invite link so friends drop in mid-match
+            anytime and seamlessly replace AI bots on either Desktop or Mobile.</p>
         </div>
         <div class="guide-card">
-          <h4>🎮 PILOT CONTROLS (TPP / FPP) &amp; HOTKEYS</h4>
-          <p><strong>Pilot Mode:</strong> <strong>WASD</strong> Move · <strong>Shift</strong> Boost ·
-            <strong>Space</strong> Jet Flight · <strong>C</strong> Evade Roll · <strong>V</strong> TPP↔FPP (120ms) ·
-            <strong>X</strong> Shoulder Swap · <strong>Alt</strong> Free-Look · <strong>Wheel / 1–4 / Q</strong> Swap
-            Weapon · <strong>LMB</strong> Fire · <strong>RMB</strong> ADS/Guard · <strong>Esc</strong> Pause.
-            <strong>Hangar / Cinema:</strong> <strong>H</strong> Hide HUD · <strong>C</strong> Hide Battle Bar ·
-            <strong>P</strong> HD Wallpaper · <strong>R</strong> MP4 Record.</p>
+          <h4>🎮 PILOT CONTROLS (DESKTOP &amp; MOBILE)</h4>
+          <p><strong>Pilot Mode:</strong> <strong>WASD / Stick</strong> Move · <strong>Shift / BOOST</strong> Dash ·
+            <strong>Space / FLY</strong> Flight · <strong>V</strong> TPP ↔ FPP · <strong>X</strong> Shoulder Swap ·
+            <strong>L</strong> Pointer Lock · <strong>Scroll / 1–9</strong> Weapon Swap · <strong>LMB / SLASH</strong>
+            Attack · <strong>RMB / GUARD</strong> Shield · <strong>P</strong> Pause.
+            <strong>Media &amp; HUD:</strong> <strong>R</strong> MP4 Record · <strong>📸 Wallpaper</strong> Zero-HUD PNG ·
+            <strong>H</strong> Hide Hangar HUD.</p>
         </div>
         <div class="guide-card">
-          <h4>⚖️ TRANSPARENCY &amp; NON-COMMERCIAL SCOPE</h4>
-          <p>Parts are generated via an automated AI-assisted procedural pipeline bounded by deterministic collision,
-            symmetry, and byte-budget gates. Provided <strong>"AS IS"</strong> strictly as an independent, non-commercial
-            engineering portfolio PoC with no franchise affiliation.</p>
+          <h4>⚖️ INDEPENDENT NON-COMMERCIAL SCOPE</h4>
+          <p>New modular parts and unit variants continue to expand as an independent, browser-native <strong>WebGL</strong>
+            R&amp;D showcase provided <strong>"AS IS"</strong> with zero downloads required and no commercial franchise
+            affiliation.</p>
         </div>
       </div>
 
       <div
         style="display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid rgba(255,255,255,0.08);padding-top:12px;flex-wrap:wrap;">
-        <span style="font-family:var(--font-mono);font-size:9.3px;color:var(--accent-green);">● STATIC WEBGL RUNTIME •
-          0 BACKEND • AUTOMATED CDP QA VERIFIED</span>
+        <span style="font-family:var(--font-mono);font-size:9.3px;color:var(--accent-green);">● ZERO-INSTALL WEBGL •
+          20P REAL-TIME MULTIPLAYER • DESKTOP &amp; MOBILE</span>
         <button id="btn-dismiss-guide" class="action-btn active" style="padding:7px 16px;font-size:10.5px;">Enter
           Hangar</button>
       </div>
@@ -5155,11 +5318,25 @@ grid-template-columns: 1fr;
           <button type="button" id="btn-2v2-shuffle" class="bmatch-shuffle-btn" title="Shuffle 2v2 teams from all registered units">🎲</button>
         </div>
       </div>
-      <div id="battle-stage-tabs" class="battle-stage-tabs" role="tablist" aria-label="Battle Arena Stage">
-        <button type="button" class="bstage-tab active" data-stage="futuristic_city" title="Neo-Ripton Twilight Metropolis: 2.1 km Photorealistic Showcase City">🏙️ NEO-RIPTON 20P</button>
-        <button type="button" class="bstage-tab" data-stage="orbital_disc" title="Orbital Containment Disc: Open Flat Arena">🛰️ ORBITAL DISC</button>
+      <div class="bmenu-sec-hdr">
+        <span>📍 BATTLE LOCATION / STAGE</span>
+        <span id="lbl-active-stage-badge" class="bmenu-sec-badge">URBAN · 2.1 KM</span>
       </div>
-      <div id="battle-play-mode-tabs" class="battle-stage-tabs battle-play-mode-grid" role="tablist" aria-label="Control and Multiplayer Mode" style="margin-top:4px;">
+      <div id="battle-stage-tabs" class="battle-stage-tabs" role="tablist" aria-label="Battle Arena Location">
+        <button type="button" class="bstage-tab active" data-stage="futuristic_city" title="Neo-Ripton Twilight Metropolis: 2.1 km Photorealistic Showcase City">
+          <span class="bstage-name">🏙️ NEO-RIPTON CITY</span>
+          <span class="bstage-sub">2.1km Metropolis · 20P Arena</span>
+        </button>
+        <button type="button" class="bstage-tab" data-stage="orbital_disc" title="Orbital Containment Disc: Open Flat Arena">
+          <span class="bstage-name">🛰️ ORBITAL DISC</span>
+          <span class="bstage-sub">Classic Open Flat Platform</span>
+        </button>
+      </div>
+      <div class="bmenu-sec-hdr" style="margin-top:4px;">
+        <span>🎮 CONTROL &amp; MULTIPLAYER MODE</span>
+        <span class="bmenu-sec-badge">20P MAX</span>
+      </div>
+      <div id="battle-play-mode-tabs" class="battle-stage-tabs battle-play-mode-grid" role="tablist" aria-label="Control and Multiplayer Mode" style="margin-top:2px;">
         <button type="button" class="bplay-tab active" data-bplay="all_ai" title="Classic Battle Royale: All units piloted by autonomous AI">🤖 ALL AI</button>
         <button type="button" class="bplay-tab" data-bplay="pilot_ai" title="Battle Royale Shooter: You pilot Unit 1 (TPP/FPP) vs chosen AI count">🎮 SHOOTER + AI</button>
         <button type="button" class="bplay-tab bplay-mp-hero" data-bplay="pilot_mp" title="Online Multiplayer + AI: Friends can join anytime via live invite link &amp; take over AI slots">🌐 ONLINE MULTIPLAYER + AI (JOIN ANYTIME)</button>
@@ -5168,9 +5345,9 @@ grid-template-columns: 1fr;
       <div id="battle-pilot-ai-bar" class="ffa-count-bar" style="display:none;margin-top:4px;">
         <span class="bmatch-team-tag ffa">AI BOTS</span>
         <button type="button" id="btn-pilot-ai-dec" class="ffa-stepper-btn" title="Decrease AI bot count">−</button>
-        <input type="number" id="inp-pilot-ai-count" class="ffa-count-input" min="0" max="19" step="1" value="3" aria-label="Pilot Mode AI Bot Count" />
+        <input type="number" id="inp-pilot-ai-count" class="ffa-count-input" min="0" max="19" step="1" value="19" aria-label="Pilot Mode AI Bot Count" />
         <button type="button" id="btn-pilot-ai-inc" class="ffa-stepper-btn" title="Increase AI bot count">+</button>
-        <span style="font-size:9px;color:#94a3b8;margin-left:auto;">0–19 AI Bots</span>
+        <span id="lbl-battle-total-players" style="font-size:9px;color:#7dd3fc;font-weight:700;margin-left:auto;">20P Total (1+19 AI)</span>
       </div>
       <button id="btn-start-battle" class="battle-launch-btn"
         title="Start Combat Arena using mounted parts (Hotkey: B)">
@@ -5614,22 +5791,33 @@ grid-template-columns: 1fr;
         </label>
       </div>
       <div id="pilot-roster-grid" class="pl-roster-grid"></div>
-      <div class="pl-row">
-        <select id="sel-pilot-stage" class="pl-input">
-          <option value="futuristic_city" selected>🏙️ Neo-Ripton Daylight Metropolis (2.1km Showcase)</option>
-          <option value="orbital_disc">🛰️ Orbital Containment Disc (Classic)</option>
-        </select>
-        <select id="sel-pilot-mode" class="pl-input" title="Choose All Humans, Online Multiplayer + AI, Solo Shooter, or All AI">
-          <option value="pilot_mp" selected>🌐 Online Multiplayer + AI (Join Anytime)</option>
-          <option value="pilot_human_only">👥 Online Multiplayer: All Humans (0 AI)</option>
-          <option value="pilot_ai">🎮 Shooter: You + AI</option>
-          <option value="all_ai">🤖 All-AI Spectator Royale</option>
-        </select>
-        <label style="font-size:10.5px;display:flex;align-items:center;gap:5px;white-space:nowrap;" title="Number of AI bots in the match (0–19)">
-          AI:
-          <input id="input-pilot-ai-count" class="pl-input" type="number" min="0" max="19" value="3" style="width:54px;flex:0 0 54px;text-align:center;" />
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;width:100%;align-items:start;flex:0 0 auto;">
+        <label style="display:flex;flex-direction:column;gap:3px;min-width:0;font-size:9.5px;font-weight:800;letter-spacing:0.6px;color:#7dd3fc;">
+          <span>📍 BATTLE LOCATION / ARENA</span>
+          <select id="sel-pilot-stage" class="pl-input" style="width:100%;min-width:0;height:34px;flex:0 0 auto;">
+            <option value="futuristic_city" selected>🏙️ Neo-Ripton Daylight Metropolis (2.1km Showcase)</option>
+            <option value="orbital_disc">🛰️ Orbital Containment Disc (Classic Flat)</option>
+          </select>
         </label>
-        <button id="btn-pilot-launch" class="pl-btn-primary">🚀 LAUNCH</button>
+        <label style="display:flex;flex-direction:column;gap:3px;min-width:0;font-size:9.5px;font-weight:800;letter-spacing:0.6px;color:#7dd3fc;">
+          <span>🎮 CONTROL &amp; MULTIPLAYER MODE</span>
+          <select id="sel-pilot-mode" class="pl-input" style="width:100%;min-width:0;height:34px;flex:0 0 auto;" title="Choose All Humans, Online Multiplayer + AI, Solo Shooter, or All AI">
+            <option value="pilot_mp" selected>🌐 Online Multiplayer + AI (Join Anytime)</option>
+            <option value="pilot_human_only">👥 Online Multiplayer: All Humans (0 AI)</option>
+            <option value="pilot_ai">🎮 Shooter: You + AI</option>
+            <option value="all_ai">🤖 All-AI Spectator Royale</option>
+          </select>
+        </label>
+      </div>
+      <div class="pl-row" style="justify-content:space-between;align-items:center;">
+        <div style="display:flex;align-items:center;gap:8px;flex-wrap:wrap;">
+          <label style="font-size:10.5px;display:flex;align-items:center;gap:5px;white-space:nowrap;" title="Total 20 players default (1 You + 19 AI)">
+            🤖 AI BOTS:
+            <input id="input-pilot-ai-count" class="pl-input" type="number" min="0" max="19" value="19" style="width:54px;flex:0 0 54px;text-align:center;" />
+          </label>
+          <span id="lbl-pilot-total-players" style="font-size:10px;font-weight:800;color:#7dd3fc;white-space:nowrap;padding:4px 8px;border-radius:4px;border:1px solid rgba(56,189,248,0.42);background:rgba(14,165,233,0.14);">20P TOTAL (1+19)</span>
+        </div>
+        <button id="btn-pilot-launch" class="pl-btn-primary" style="min-width:160px;">🚀 LAUNCH ARENA</button>
       </div>
     </div>
   </div>
@@ -5651,15 +5839,17 @@ grid-template-columns: 1fr;
         <span class="ph-stat" id="ph-rtt-wrap" style="display:none;">RTT <strong id="ph-rtt">0ms</strong></span>
       </div>
       <div class="ph-actions-row">
-        <button id="btn-pilot-hud-invite" class="ph-btn" style="display:none;" title="Copy Live Drop-In Multiplayer Invite Link (Friends Can Join Anytime!)">🌐 INVITE</button>
-        <button id="btn-pilot-rec" class="ph-btn ph-btn-rec" title="Record Compressed MP4 Video + BGM &amp; SFX Audio (Hotkey: R)">⏺ [R] REC MP4</button>
-        <button id="btn-pilot-view" class="ph-btn ph-btn-cam" title="Switch 3rd Person ↔ 1st Person Camera (Press V)">📷 [V] 3RD PERSON</button>
-        <button id="btn-pilot-lock" class="ph-btn" title="Mouse Follow / Lock Pointer (Press L)">🖱️ [L] LOCK AIM</button>
+        <button id="btn-pilot-hud-invite" class="ph-btn" style="display:none;" title="Copy Live Drop-In Multiplayer Invite Link">🌐 INVITE</button>
+        <button id="btn-pilot-wallpaper" class="ph-btn ph-btn-wp" title="Capture Zero-HUD HD Wallpaper">📸 <span class="ph-wp-lbl">WP</span></button>
+        <button id="btn-pilot-rec" class="ph-btn ph-btn-rec" title="Record Compressed MP4 Video + Audio (Hotkey: R)">⏺ REC</button>
+        <button id="btn-pilot-view" class="ph-btn ph-btn-cam" title="Switch 3rd Person ↔ 1st Person Camera (Press V)">📷 3RD</button>
+        <button id="btn-pilot-lock" class="ph-btn" title="Mouse Follow / Lock Pointer (Press L)">🖱️ [L] LOCK</button>
         <button id="btn-pilot-shoulder" class="ph-btn" title="Swap Left/Right Shoulder Camera (Press X)">[X] ⇄ R</button>
-        <button id="btn-pilot-pause" class="ph-btn" title="Pause / Controls &amp; Settings (Press P)">[P] PAUSE</button>
+        <button id="btn-pilot-pause" class="ph-btn" title="Pause / Controls &amp; Settings (Press P)">⏸ PAUSE</button>
       </div>
     </div>
 
+    <div id="pilot-enemy-bars" aria-hidden="true"></div>
     <div id="pilot-crosshair"></div>
     <div id="pilot-hitmarker"></div>
     <div id="pilot-hit-arcs"></div>
@@ -5709,12 +5899,10 @@ grid-template-columns: 1fr;
       <div id="pilot-look-zone"></div>
       <div id="pilot-stick-left"><div id="pilot-stick-knob"></div></div>
       <div class="pt-actions">
-        <button id="btn-pt-fire" class="pt-act-btn fire">FIRE</button>
-        <button id="btn-pt-ads" class="pt-act-btn">ADS</button>
-        <button id="btn-pt-boost" class="pt-act-btn">BOOST</button>
-        <button id="btn-pt-evade" class="pt-act-btn">EVADE</button>
-        <button id="btn-pt-ult" class="pt-act-btn ult">ULT</button>
-        <button id="btn-pilot-swap-weapon" class="pt-act-btn">SWAP</button>
+        <button id="btn-pt-fly" class="pt-act-btn fly" title="Fly Up (Same as Desktop SPACE)"><span class="pt-ic">▲</span><span class="pt-lbl">FLY</span></button>
+        <button id="btn-pt-boost" class="pt-act-btn boost" title="Boost Dash / Sprint (Same as Desktop SHIFT)"><span class="pt-ic">⚡</span><span class="pt-lbl">BOOST</span></button>
+        <button id="btn-pt-guard" class="pt-act-btn guard" title="Shield Guard / Aim Zoom (Same as Desktop RMB)"><span class="pt-ic">🛡</span><span class="pt-lbl" id="lbl-pt-guard">GUARD</span></button>
+        <button id="btn-pt-fire" class="pt-act-btn fire" title="Attack / Fire Active Weapon (Same as Desktop LMB)"><span class="pt-ic">⚔</span><span class="pt-lbl" id="lbl-pt-fire">SLASH</span></button>
       </div>
     </div>
     <div id="pilot-pause-overlay">
@@ -11159,6 +11347,7 @@ function resolveWeaponGripType(part) {
 async function mountPartOnAdapter(part, silent = false) {
   if (!state.socketRig) return;
   const slotGroup = resolvePartSlotGroup(part);
+  const myBatchToken = state.batchLoadToken;
 
   // Monotonic per-slot token prevents rapid multi-clicks from stacking 2-3 weapons in the same hand!
   const myToken = (state.slotLoadToken[slotGroup] = (state.slotLoadToken[slotGroup] || 0) + 1);
@@ -11192,8 +11381,8 @@ async function mountPartOnAdapter(part, silent = false) {
 
   const packModel = await loadFreshPartModel(part);
 
-  // Abort stale async download if the user clicked a newer weapon/kit or unequipped while fetching!
-  if (state.slotLoadToken[slotGroup] !== myToken) {
+  // Abort stale async download if a newer batch/part/unequip arrived while fetching!
+  if (state.batchLoadToken !== myBatchToken || state.slotLoadToken[slotGroup] !== myToken) {
     packModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
     enforceSinglePartPerSlotInvariant();
     return;
@@ -11202,12 +11391,12 @@ async function mountPartOnAdapter(part, silent = false) {
   // Mount on active single-unit chassis (silently if Lineup Mode is currently showing all 4 units)
   _attachLoadedPartToActiveState(part, packModel, slotGroup, silent || lineupTargets.length > 0);
 
-  // Mirror mount onto ALL 4 rigged lineup units using the already-cached ArrayBuffer!
+  // Mirror mount onto ALL rigged lineup units using the already-cached ArrayBuffer!
   if (lineupTargets.length > 0) {
     const unitModels = await Promise.all(lineupTargets.map(() => loadFreshPartModel(part)));
     lineupTargets.forEach((u, idx) => {
       const uModel = unitModels[idx];
-      if (state.slotLoadToken[slotGroup] !== myToken || u.slotLoadToken[slotGroup] !== lineupTokens[idx]) {
+      if (state.batchLoadToken !== myBatchToken || state.slotLoadToken[slotGroup] !== myToken || u.slotLoadToken[slotGroup] !== lineupTokens[idx]) {
         uModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
         return;
       }
@@ -11224,6 +11413,7 @@ async function syncEquippedPartsToLineup(targetUnits = null) {
     : (Array.isArray(state.lineupUnits) ? state.lineupUnits : []);
   if (units.length === 0) return;
 
+  const myBatchToken = state.batchLoadToken;
   const getDesiredPartsForUnit = (u) => {
     if (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.has(u.id)) {
       return Array.from(state.unitCustomLoadouts.get(u.id).values()).filter(Boolean);
@@ -11231,7 +11421,7 @@ async function syncEquippedPartsToLineup(targetUnits = null) {
     return Array.from(state.equippedPacks.values()).map(e => e.part).filter(Boolean);
   };
 
-  // 1. Remove any stale parts not in unit's target loadout & gather missing mounts
+  // 1. Remove any stale parts not in unit's target loadout & gather missing mounts with monotonic slot tokens
   const missingRequests = [];
   units.forEach(u => {
     if (!u || !u.socketRig) return;
@@ -11244,17 +11434,24 @@ async function syncEquippedPartsToLineup(targetUnits = null) {
     });
     desired.forEach(part => {
       if (!u.equippedPacks.has(part.part_id)) {
-        missingRequests.push({ u, part, slotGroup: resolvePartSlotGroup(part) });
+        const sg = resolvePartSlotGroup(part);
+        const uTok = (u.slotLoadToken[sg] = (u.slotLoadToken[sg] || 0) + 1);
+        missingRequests.push({ u, part, slotGroup: sg, uTok });
       }
     });
   });
 
-  // 2. Mount missing equipped parts onto each unit (reusing cached GLB ArrayBuffers!)
+  // 2. Mount missing equipped parts onto each unit, aborting stale async downloads before attaching!
   if (missingRequests.length > 0) {
-    await Promise.allSettled(missingRequests.map(async ({ u, part, slotGroup }) => {
+    await Promise.allSettled(missingRequests.map(async ({ u, part, slotGroup, uTok }) => {
       const uModel = await loadFreshPartModel(part);
       const desiredNow = getDesiredPartsForUnit(u);
-      if (!desiredNow.some(p => p.part_id === part.part_id)) {
+      const isStale = (
+        state.batchLoadToken !== myBatchToken ||
+        u.slotLoadToken[slotGroup] !== uTok ||
+        !desiredNow.some(p => p.part_id === part.part_id)
+      );
+      if (isStale) {
         uModel?.traverse?.(n => { if (n.geometry) n.geometry.dispose(); });
         return;
       }
@@ -12721,8 +12918,7 @@ function _attachLoadedPartToActiveState(part, packModel, slotGroup, silent = fal
   }
 }
 
-// Ironclad 4-Unit Invariant: guarantees STRICTLY <= 1 weapon in right hand, <= 1 shield in left hand,
-// <= 1 part in EVERY ONE of the 8 zones, and native Helios weapons strictly hidden whenever aux_weapon is locked!
+// Ironclad 4-Unit Invariant: strictly <= 1 weapon in right hand, <= 1 shield in left hand, <= 1 part in each of the 8 zones!
 function _enforceSinglePartCore() {
   if (!state.socketRig) return;
   const keepBySlot = new Map();
@@ -12732,7 +12928,8 @@ function _enforceSinglePartCore() {
   }
   for (const [eid, entry] of [...state.equippedPacks.entries()]) {
     const sg = entry.slotGroup || resolvePartSlotGroup(entry.part);
-    const winner = state.slotOccupancy[sg] || keepBySlot.get(sg);
+    const occId = state.slotOccupancy[sg];
+    const winner = (occId && state.equippedPacks.has(occId)) ? occId : keepBySlot.get(sg);
     if (eid !== winner) {
       (entry.models || []).forEach(m => {
         if (m.parent) m.parent.remove(m);
@@ -12821,9 +13018,9 @@ function _enforceSinglePartCore() {
 
 function enforceSinglePartPerSlotInvariant() {
   _enforceSinglePartCore();
-  if (Array.isArray(state.lineupUnits) && state.lineupUnits.length > 0) {
-    state.lineupUnits.forEach(u => _withLineupUnitCtx(u, _enforceSinglePartCore));
-  }
+  const seen = new Set();
+  const allCtx = typeof _getAllLoadedUnitContexts === 'function' ? _getAllLoadedUnitContexts() : (state.lineupUnits || []);
+  allCtx.forEach(u => { if (u && !seen.has(u)) { seen.add(u); _withLineupUnitCtx(u, _enforceSinglePartCore); } });
 }
 
 async function toggleEquipPart(part) {
@@ -12935,8 +13132,13 @@ function clearAllEquippedParts() {
   showToast(state.lineupMode ? `🧹 Dismounted All 8 Body Zones (All ${nUnits} Units)` : '🧹 Dismounted All 8 Body Zones');
 }
 
-// Smart Multi-Zone Tactical Build Randomizer (Supports Single Unit, Random All Same across ALL units, & Random All Unique across ALL units!)
-async function synthesizeLiveAgenticPart(mode = 'same') {
+// Smart Multi-Zone Tactical Build Randomizer (Single Unit, Random All Same, & Random All Unique!)
+function synthesizeLiveAgenticPart(mode = 'same') {
+  const runPromise = _runSynthesizeLiveAgenticPart(mode).finally(() => { if (state._activeSynthPromise === runPromise) state._activeSynthPromise = null; });
+  state._activeSynthPromise = runPromise;
+  return runPromise;
+}
+async function _runSynthesizeLiveAgenticPart(mode = 'same') {
   if (!state.catalog?.modular_parts || state.catalog.modular_parts.length === 0) return;
   const randomMode = (typeof mode === 'string' && mode === 'unique')
     ? 'unique'
@@ -12996,7 +13198,7 @@ async function synthesizeLiveAgenticPart(mode = 'same') {
     state.agenticSynthNonce++;
     state.lineupUniqueLoadouts = true;
 
-    // Shuffle distinct tactical presets across ALL roster units so EVERY Mobile Suit has its own build (Bay 1..N + Battle Arena!)
+    // Shuffle distinct tactical presets across ALL roster units so EVERY Mobile Suit has its own build!
     const shuffledPresets = [...presets].sort(() => Math.random() - 0.5);
     const usedIdsByZone = {};
     CANONICAL_8_ZONES.forEach(z => { usedIdsByZone[z] = new Set(); });
@@ -24409,6 +24611,11 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
       ['Getting Up',17,'hit_body',0.44,0.27,0.33,0.044,0],
       ['Standing Block Idle',17,'shield_block',0.52,0.19,0.25,0.042,0],
       ['Standing React Death Right',17,'ko_fall',1.68,0.18,0.24,0.043,0],
+      ['Standing React Death Left',18,'ko_fall',1.66,0.18,0.24,0.043,0],
+      ['Kneel Poweroff Death',19,'ko_fall',1.64,0.16,0.22,0.042,0],
+      ['One Knee Slump Death',20,'ko_fall',1.62,0.18,0.24,0.043,0],
+      ['Sit Crumple Death',21,'ko_fall',1.65,0.20,0.26,0.044,0],
+      ['Spiral Twist Death',22,'ko_fall',1.60,0.24,0.30,0.045,0],
       ['Turn To Knocked Unconscious',17,'hit_body',0.45,0.2,0.26,0.04,0],
       ['Hit To Body',18,'hit_body',0.5,0.16,0.22,0.045,0],
       ['Knocked Down',18,'hit_body',0.53,0.25,0.31,0.042,0],
@@ -24444,7 +24651,6 @@ function _getRocketCaliberScale(c, zoneKey, isBazooka) {
       ['Shove Reaction',36,'hit_body',0.49,0.27,0.33,0.044,0],
       ['Side Hit',37,'hit_side',0.45,0.18,0.24,0.043,0],
       ['Dying Backwards',39,'ko_fall',1.61,0.25,0.31,0.041,0],
-      ['Falling Back Death',41,'ko_fall',1.66,0.2,0.26,0.04,0],
       ['Hit On The Back',41,'hit_back',0.54,0.21,0.27,0.039,0],
       ['Prone Death',41,'ko_fall',1.57,0.16,0.22,0.045,0],
       ['Getting Hit',42,'hit_back',0.44,0.22,0.28,0.038,0],
@@ -26215,14 +26421,19 @@ function _compileMixamoDescriptor(entry, s, pelvisRestY) {
       _makeBoneQuatTrack('Rig_Shin_L', t, [[0.32, 0, 0], [0.68, 0, 0], isKick ? [1.26, 0, 0] : [0.66, 0, 0], [0.46, 0, 0], [0.30, 0, 0]])
     ];
   } else if (style === 'ko_fall') {
-    // Full 23-bone articulated Mixamo KO collapses (ZERO stiff upright drops!)
+    // 10 Dramatically Varied Full-Body KO Death Poses: Prone Faceplant, Right/Left Flank, Gundam Kneel Power-Off,
+    // One-Knee Slump, Seated Back-Arch Crumple, Spiral Twist Ragdoll, Crouch Slump, & Supine Back-Fall!
     const t = T([0, 0.20, 0.48, 0.78, 1.0]);
-    const isBack = nl.includes('back');
-    const isProne = nl.includes('flat') || nl.includes('prone');
+    const isBack   = nl.includes('back');
+    const isProne  = nl.includes('flat') || nl.includes('prone');
+    const isKneel  = nl.includes('kneel') && !nl.includes('one knee');
+    const isOneKn  = nl.includes('one knee');
+    const isSit    = nl.includes('sit crumple');
+    const isSpiral = nl.includes('spiral');
     const isCrouch = nl.includes('crouch');
-    const dirSide = nl.includes('right') ? 1 : -1;
+    const dirSide  = nl.includes('left') ? -1 : 1;
     if (isBack) {
-      // Falling Back Death / Dying Backwards: violent supine backward blast launch -> full flat sprawl!
+      // 1. Supine Backward Sprawl (Terlentang — only 1 of 10 poses!)
       tracks = [
         _makePelvisYTrack(pelvisRestY, t, [0, -10.0, -44.0, -76.0, -82.0]),
         _makeBoneQuatTrack('Rig_Pelvis', t, [[0.04, 0, 0], [-0.46, -s * 0.14, s * 0.08], [-1.06, -s * 0.20, s * 0.14], [-1.46, -s * 0.22, s * 0.18], [-1.42, -s * 0.22, s * 0.16]], 'ko'),
@@ -26238,7 +26449,7 @@ function _compileMixamoDescriptor(entry, s, pelvisRestY) {
         _makeBoneQuatTrack('Rig_Shin_L', t, [[0.28, 0, 0], [0.76, 0, 0], [0.46, 0, 0], [0.34, 0, 0], [0.28, 0, 0]])
       ];
     } else if (isProne) {
-      // Fall Flat / Prone Death: knees give out -> heavy forward faceplant onto deck!
+      // 2. Face-Down Prone Faceplant (Tengkurap penuh!)
       tracks = [
         _makePelvisYTrack(pelvisRestY, t, [0, -18.0, -54.0, -78.0, -82.0]),
         _makeBoneQuatTrack('Rig_Pelvis', t, [[0.08, 0, 0], [0.54, s * 0.10, -s * 0.06], [1.14, s * 0.16, -s * 0.12], [1.46, s * 0.18, -s * 0.14], [1.44, s * 0.18, -s * 0.14]], 'ko'),
@@ -26253,8 +26464,41 @@ function _compileMixamoDescriptor(entry, s, pelvisRestY) {
         _makeBoneQuatTrack('Rig_Leg_L', t, [[-0.18, 0, -s * 0.04], [-0.52, 0, -s * 0.08], [-0.22, 0, -s * 0.12], [0.12, 0, -s * 0.14], [0.14, 0, -s * 0.14]]),
         _makeBoneQuatTrack('Rig_Shin_L', t, [[0.30, 0, 0], [1.08, 0, 0], [0.54, 0, 0], [0.36, 0, 0], [0.34, 0, 0]])
       ];
+    } else if (isKneel || isOneKn) {
+      // 3 & 4. Iconic Gundam Kneel Power-Off / One-Knee Slump (Berlutut tertunduk / satu lutut miring!)
+      const tiltZ = isOneKn ? s * 0.48 : s * 0.12;
+      tracks = [
+        _makePelvisYTrack(pelvisRestY, t, [0, -28.0, -50.0, -58.0, -60.0]),
+        _makeBoneQuatTrack('Rig_Pelvis', t, [[0.08, 0, 0], [0.32, s * 0.10, tiltZ * 0.3], [0.56, s * 0.16, tiltZ * 0.7], [0.76, s * 0.20, tiltZ], [0.78, s * 0.20, tiltZ]], 'ko'),
+        _makeBoneQuatTrack('Rig_Torso', t, [[0.10, 0, 0], [0.42, 0, tiltZ * 0.2], [0.68, -s * 0.12, tiltZ * 0.3], [0.84, -s * 0.16, tiltZ * 0.35], [0.86, -s * 0.16, tiltZ * 0.35]]),
+        _makeBoneQuatTrack('Rig_Head', t, [[0, 0, 0], [0.46, 0, 0.12], [0.68, s * 0.16, 0.22], [0.78, s * 0.22, 0.26], [0.78, s * 0.22, 0.26]]),
+        _makeBoneQuatTrack('Rig_Arm_R', t, [[-0.40, 0, s * 0.14], [-0.14, 0, s * 0.26], [0.22, 0, s * 0.36], [0.36, 0, s * 0.42], [0.38, 0, s * 0.42]]),
+        _makeBoneQuatTrack('Rig_Forearm_R', t, [[-0.48, 0, 0], [-0.32, 0, 0], [-0.22, 0, 0], [-0.18, 0, 0], [-0.18, 0, 0]]),
+        _makeBoneQuatTrack('Rig_Arm_L', t, [[-0.40, 0, -s * 0.14], [-0.18, 0, -s * 0.28], [0.16, 0, -s * 0.38], [0.32, 0, -s * 0.44], [0.34, 0, -s * 0.44]]),
+        _makeBoneQuatTrack('Rig_Forearm_L', t, [[-0.46, 0, 0], [-0.30, 0, 0], [-0.24, 0, 0], [-0.20, 0, 0], [-0.20, 0, 0]]),
+        _makeBoneQuatTrack('Rig_Leg_R', t, [[-0.22, 0, s * 0.06], [-1.06, 0, s * 0.12], [-1.36, 0, s * 0.14], [-1.42, 0, s * 0.16], [-1.42, 0, s * 0.16]]),
+        _makeBoneQuatTrack('Rig_Shin_R', t, [[0.38, 0, 0], [1.82, 0, 0], [2.18, 0, 0], [2.26, 0, 0], [2.26, 0, 0]]),
+        _makeBoneQuatTrack('Rig_Leg_L', t, [[-0.18, 0, -s * 0.06], isOneKn ? [-0.42, 0, -s * 0.12] : [-1.02, 0, -s * 0.10], isOneKn ? [-0.62, 0, -s * 0.16] : [-1.32, 0, -s * 0.14], isOneKn ? [-0.68, 0, -s * 0.18] : [-1.38, 0, -s * 0.16], isOneKn ? [-0.68, 0, -s * 0.18] : [-1.38, 0, -s * 0.16]]),
+        _makeBoneQuatTrack('Rig_Shin_L', t, [[0.34, 0, 0], isOneKn ? [0.92, 0, 0] : [1.76, 0, 0], isOneKn ? [1.22, 0, 0] : [2.12, 0, 0], isOneKn ? [1.28, 0, 0] : [2.22, 0, 0], isOneKn ? [1.28, 0, 0] : [2.22, 0, 0]])
+      ];
+    } else if (isSit) {
+      // 5. Seated Back-Arch Crumple (Duduk tergeletak miring — legs splayed forward!)
+      tracks = [
+        _makePelvisYTrack(pelvisRestY, t, [0, -26.0, -56.0, -74.0, -76.0]),
+        _makeBoneQuatTrack('Rig_Pelvis', t, [[0.04, 0, 0], [-0.34, s * 0.18, s * 0.24], [-0.68, s * 0.28, s * 0.44], [-0.88, s * 0.34, s * 0.56], [-0.86, s * 0.34, s * 0.54]], 'ko'),
+        _makeBoneQuatTrack('Rig_Torso', t, [[0.06, 0, 0], [-0.18, -s * 0.16, s * 0.16], [0.24, -s * 0.22, s * 0.26], [0.36, -s * 0.26, s * 0.32], [0.38, -s * 0.26, s * 0.32]]),
+        _makeBoneQuatTrack('Rig_Head', t, [[0, 0, 0], [-0.22, s * 0.24, 0.20], [0.34, s * 0.38, 0.36], [0.48, s * 0.44, 0.42], [0.48, s * 0.44, 0.42]]),
+        _makeBoneQuatTrack('Rig_Arm_R', t, [[-0.42, 0, s * 0.16], [-0.64, 0, s * 0.54], [-0.18, 0, s * 0.86], [0.16, 0, s * 0.94], [0.18, 0, s * 0.92]]),
+        _makeBoneQuatTrack('Rig_Forearm_R', t, [[-0.48, 0, 0], [-0.42, 0, 0], [-0.34, 0, 0], [-0.28, 0, 0], [-0.28, 0, 0]]),
+        _makeBoneQuatTrack('Rig_Arm_L', t, [[-0.42, 0, -s * 0.16], [-0.58, 0, -s * 0.52], [-0.12, 0, -s * 0.82], [0.12, 0, -s * 0.88], [0.14, 0, -s * 0.86]]),
+        _makeBoneQuatTrack('Rig_Forearm_L', t, [[-0.46, 0, 0], [-0.38, 0, 0], [-0.30, 0, 0], [-0.24, 0, 0], [-0.24, 0, 0]]),
+        _makeBoneQuatTrack('Rig_Leg_R', t, [[-0.18, 0, s * 0.08], [-0.68, 0, s * 0.18], [-1.06, 0, s * 0.28], [-1.18, 0, s * 0.34], [-1.16, 0, s * 0.34]]),
+        _makeBoneQuatTrack('Rig_Shin_R', t, [[0.32, 0, 0], [0.58, 0, 0], [0.34, 0, 0], [0.22, 0, 0], [0.22, 0, 0]]),
+        _makeBoneQuatTrack('Rig_Leg_L', t, [[-0.16, 0, -s * 0.08], [-0.56, 0, -s * 0.16], [-0.88, 0, -s * 0.26], [-0.98, 0, -s * 0.30], [-0.96, 0, -s * 0.30]]),
+        _makeBoneQuatTrack('Rig_Shin_L', t, [[0.28, 0, 0], [0.64, 0, 0], [0.52, 0, 0], [0.46, 0, 0], [0.46, 0, 0]])
+      ];
     } else if (isCrouch) {
-      // Crouch Death: drops hard to both knees, reactor fails, slumps forward-sideways!
+      // 6. Crouch Side-Forward Collapse (Berlutut jatuh miring ke depan!)
       tracks = [
         _makePelvisYTrack(pelvisRestY, t, [0, -32.0, -52.0, -72.0, -78.0]),
         _makeBoneQuatTrack('Rig_Pelvis', t, [[0.10, 0, 0], [0.26, s * 0.12, s * 0.10], [0.58, s * 0.18, s * 0.36], [1.04, s * 0.24, s * 0.68], [1.14, s * 0.24, s * 0.74]], 'ko'),
@@ -26270,12 +26514,13 @@ function _compileMixamoDescriptor(entry, s, pelvisRestY) {
         _makeBoneQuatTrack('Rig_Shin_L', t, [[0.34, 0, 0], [1.56, 0, 0], [1.68, 0, 0], [1.38, 0, 0], [1.34, 0, 0]])
       ];
     } else {
-      // Standing React Death Right / Mutant Dying: dramatic sideways-spiral crumple onto flank!
+      // 7, 8, 9, 10. Right Flank / Left Flank / Twisted Spiral Collapse (Jatuh miring kanan / miring kiri / terpelintir!)
       const sd = dirSide * s;
+      const pitchEnd = isSpiral ? 0.96 : 0.36;
       tracks = [
         _makePelvisYTrack(pelvisRestY, t, [0, -14.0, -48.0, -76.0, -82.0]),
-        _makeBoneQuatTrack('Rig_Pelvis', t, [[0.06, 0, 0], [-0.22, sd * 0.24, sd * 0.44], [0.16, sd * 0.34, sd * 1.06], [0.34, sd * 0.38, sd * 1.38], [0.36, sd * 0.38, sd * 1.36]], 'ko'),
-        _makeBoneQuatTrack('Rig_Torso', t, [[0.06, 0, 0], [-0.28, -sd * 0.22, sd * 0.24], [0.18, -sd * 0.16, sd * 0.18], [0.14, -sd * 0.12, sd * 0.10], [0.14, -sd * 0.12, sd * 0.10]]),
+        _makeBoneQuatTrack('Rig_Pelvis', t, [[0.06, 0, 0], [-0.22, sd * 0.28, sd * 0.46], [pitchEnd * 0.55, sd * 0.42, sd * 1.12], [pitchEnd, sd * 0.46, sd * 1.44], [pitchEnd, sd * 0.46, sd * 1.42]], 'ko'),
+        _makeBoneQuatTrack('Rig_Torso', t, [[0.06, 0, 0], [-0.28, -sd * 0.24, sd * 0.26], [0.22, -sd * 0.20, sd * 0.18], [0.16, -sd * 0.16, sd * 0.12], [0.16, -sd * 0.16, sd * 0.12]]),
         _makeBoneQuatTrack('Rig_Head', t, [[0, 0, 0], [-0.36, -sd * 0.28, sd * 0.24], [0.14, sd * 0.22, sd * 0.30], [0.22, sd * 0.28, sd * 0.34], [0.22, sd * 0.28, sd * 0.34]]),
         _makeBoneQuatTrack('Rig_Arm_R', t, [[-0.44, 0, s * 0.14], [-1.18, 0, s * 0.78], [-0.84, 0, s * 1.04], [-0.38, 0, s * 0.96], [-0.32, 0, s * 0.92]]),
         _makeBoneQuatTrack('Rig_Forearm_R', t, [[-0.50, 0, 0], [-0.46, 0, 0], [-0.72, 0, 0], [-0.58, 0, 0], [-0.54, 0, 0]]),
@@ -26513,15 +26758,17 @@ function _playMixamoByStyle(c, packKey, styleOrPred = null, fadeDur = 0.14, opts
   const activeList = list.length > 0 ? list : rawList;
   if (activeList.length === 0) return null;
   const bagKey = opts.tag || (typeof styleOrPred === 'string' ? `${packKey}:${styleOrPred}` : packKey);
-  if (!c._mixBags) c._mixBags = {};
-  if (!c._mixBags[bagKey] || c._mixBags[bagKey].length === 0) {
-    c._mixBags[bagKey] = activeList.map((_, idx) => idx);
-    for (let k = c._mixBags[bagKey].length - 1; k > 0; k--) {
+  // Global shared no-repeat shuffle bag for `ko_fall` so consecutive deaths across ALL units NEVER repeat the same pose!
+  const bagOwner = (styleOrPred === 'ko_fall') ? window : c;
+  if (!bagOwner._mixBags) bagOwner._mixBags = {};
+  if (!bagOwner._mixBags[bagKey] || bagOwner._mixBags[bagKey].length === 0) {
+    bagOwner._mixBags[bagKey] = activeList.map((_, idx) => idx);
+    for (let k = bagOwner._mixBags[bagKey].length - 1; k > 0; k--) {
       const j = Math.floor(Math.random() * (k + 1));
-      const tmp = c._mixBags[bagKey][k]; c._mixBags[bagKey][k] = c._mixBags[bagKey][j]; c._mixBags[bagKey][j] = tmp;
+      const tmp = bagOwner._mixBags[bagKey][k]; bagOwner._mixBags[bagKey][k] = bagOwner._mixBags[bagKey][j]; bagOwner._mixBags[bagKey][j] = tmp;
     }
   }
-  const entry = activeList[c._mixBags[bagKey].pop()];
+  const entry = activeList[bagOwner._mixBags[bagKey].pop()];
   if (!entry) return null;
   const clip = _compileMixamoDescriptor(entry, rig.rSign || -1, rig.pelvis.userData?.restPos?.y ?? 102.0);
   const key = clip.name;
@@ -29629,7 +29876,17 @@ window.__mixamoCatalog = {
       }
       u.revertedToDefaultWeapon = false;
       const auxCont = u.socketRig?.aux_weapon?.payloadContainer;
-      if (auxCont) auxCont.visible = true;
+      if (auxCont) {
+        auxCont.visible = true;
+        if (auxCont.children.length > 1) {
+          const activeAuxId = u.slotOccupancy?.aux_weapon;
+          const activeEntry = activeAuxId ? u.equippedPacks?.get?.(activeAuxId) : null;
+          const keepChild = activeEntry?.models?.[0] || auxCont.children[auxCont.children.length - 1];
+          for (const ch of [...auxCont.children]) {
+            if (ch !== keepChild) auxCont.remove(ch);
+          }
+        }
+      }
       const hasAuxWep = Boolean(auxCont && auxCont.children.length > 0);
       if (Array.isArray(u.kinematicRig?.nativeRightWeaponMeshes)) {
         u.kinematicRig.nativeRightWeaponMeshes.forEach(m => {
@@ -29876,6 +30133,10 @@ window.__mixamoCatalog = {
     }
 
     async function _syncBattleRosterPoolForMode() {
+      // Wait for any in-flight Random Parts batch to settle before snapshotting battle loadouts
+      if (state._activeSynthPromise) {
+        try { await state._activeSynthPromise; } catch (_) {}
+      }
       const modeNow = battleEngine.matchMode || 'ffa';
       const allRegIds = typeof getAllLineupUnitIds === 'function' ? getAllLineupUnitIds() : Object.keys(UNIT_REGISTRY);
       const pilotUnitId = (battleEngine.pilotFocusUnitId && UNIT_REGISTRY[battleEngine.pilotFocusUnitId]) ? battleEngine.pilotFocusUnitId : null;
@@ -29963,6 +30224,9 @@ window.__mixamoCatalog = {
       // Guarantee EVERY participating fighter (active bay, off-page bays, and clones!) carries its mounted/randomized parts into the arena
       if (typeof syncEquippedPartsToLineup === 'function' && battlePool.length > 0) {
         await syncEquippedPartsToLineup(battlePool);
+      }
+      if (typeof enforceSinglePartPerSlotInvariant === 'function') {
+        enforceSinglePartPerSlotInvariant();
       }
 
       battleEngine.activeBattleUnits = battlePool;
@@ -30543,6 +30807,11 @@ window.__mixamoCatalog = {
       const tANames = (battleEngine.teamA || []).map(sn).join(' + ');
       const tBNames = (battleEngine.teamB || []).map(sn).join(' + ');
       const totalN = m === '1v1' ? 2 : (m === '2v2' ? 4 : ffaN);
+      const stageBadge = document.getElementById('lbl-active-stage-badge');
+      if (stageBadge) {
+        const stg = typeof getBattleStagePreset === 'function' ? getBattleStagePreset() : (battleEngine.stagePreset || 'futuristic_city');
+        stageBadge.textContent = stg === 'futuristic_city' ? 'URBAN · 2.1 KM' : 'OPEN PLATFORM';
+      }
       const aiBar = document.getElementById('battle-pilot-ai-bar');
       const aiInp = document.getElementById('inp-pilot-ai-count');
       const showAiBar = (pm === 'pilot_ai' || pm === 'pilot_mp');
@@ -30552,6 +30821,8 @@ window.__mixamoCatalog = {
       }
       const aiCount = pm === 'pilot_human_only' ? 0 : Math.max(0, Math.min(19, Math.floor(battleEngine.pilotAiCount)));
       if (aiInp && document.activeElement !== aiInp) aiInp.value = String(aiCount);
+      const bTotalLbl = document.getElementById('lbl-battle-total-players');
+      if (bTotalLbl) bTotalLbl.textContent = `${1 + aiCount}P Total (1+${aiCount} AI)`;
       if (titleEl) {
         if (pm === 'pilot_human_only' || (pm === 'pilot_mp' && aiCount === 0)) {
           titleEl.textContent = '👥 START ONLINE MULTIPLAYER — ALL HUMANS (0 AI)';
@@ -30680,9 +30951,10 @@ window.__mixamoCatalog = {
       btn.addEventListener('click', () => {
         const nextStage = btn.dataset.stage || 'futuristic_city';
         if (typeof setBattleStagePreset === 'function') setBattleStagePreset(nextStage);
+        _syncBattleModeMenuUi();
         showToast(nextStage === 'futuristic_city'
-          ? '🏙️ Stage Selected: Neo-Ripton Sector-09 (1.2 km Urban 20P)'
-          : '🛰️ Stage Selected: Orbital Containment Disc');
+          ? '🏙️ Battle Location: Neo-Ripton City (2.1km 20P Urban Arena)'
+          : '🛰️ Battle Location: Orbital Containment Disc (Classic Open Platform)');
       });
     });
 
@@ -30690,6 +30962,7 @@ window.__mixamoCatalog = {
       const cur = typeof getBattleStagePreset === 'function' ? getBattleStagePreset() : 'futuristic_city';
       const nextStage = cur === 'futuristic_city' ? 'orbital_disc' : 'futuristic_city';
       if (typeof setBattleStagePreset === 'function') setBattleStagePreset(nextStage);
+      _syncBattleModeMenuUi();
       if (state.battleMode) {
         battleEngine.combatants?.forEach(c => {
           if (c.alive && nextStage === 'orbital_disc') c.supportGroundY = 0;
@@ -30711,8 +30984,8 @@ window.__mixamoCatalog = {
       battleEngine.pilotAiCount = Math.max(0, Math.min(19, Math.floor(Number(v) || 0)));
       _syncBattleModeMenuUi();
     };
-    document.getElementById('btn-pilot-ai-dec')?.addEventListener('click', () => _setPilotAiCount((battleEngine.pilotAiCount ?? 3) - 1));
-    document.getElementById('btn-pilot-ai-inc')?.addEventListener('click', () => _setPilotAiCount((battleEngine.pilotAiCount ?? 3) + 1));
+    document.getElementById('btn-pilot-ai-dec')?.addEventListener('click', () => _setPilotAiCount((battleEngine.pilotAiCount ?? 19) - 1));
+    document.getElementById('btn-pilot-ai-inc')?.addEventListener('click', () => _setPilotAiCount((battleEngine.pilotAiCount ?? 19) + 1));
     document.getElementById('inp-pilot-ai-count')?.addEventListener('input', (e) => _setPilotAiCount(e.target.value));
 
     document.getElementById('btn-start-battle')?.addEventListener('click', () => {
@@ -31086,6 +31359,8 @@ const pilotEngine = {
   stickX: 0,
   stickY: 0,
   stickSprint: false,
+  touchFly: false,
+  touchSprint: false,
   touchBoost: false,
   touchAds: false,
   lastWheelAt: 0,
@@ -31106,7 +31381,7 @@ function _pilotClearInputs() {
   pilotEngine.keys = {}; pilotEngine.codes = {};
   pilotEngine.mouseDownL = false; pilotEngine.mouseDownR = false;
   pilotEngine.stickX = 0; pilotEngine.stickY = 0;
-  pilotEngine.stickSprint = false; pilotEngine.touchBoost = false; pilotEngine.touchAds = false;
+  pilotEngine.stickSprint = false; pilotEngine.touchFly = false; pilotEngine.touchSprint = false; pilotEngine.touchBoost = false; pilotEngine.touchAds = false;
 }
 
 function setPilotSelfHeadVisible(c, visible) {
@@ -31175,6 +31450,11 @@ function _renderPilotWeaponStrip(c) {
     ch.classList.toggle('melee', cur.reticle === 'melee');
     ch.classList.toggle('heavy', cur.reticle === 'heavy');
   }
+  const fireLbl = document.getElementById('lbl-pt-fire');
+  const guardLbl = document.getElementById('lbl-pt-guard');
+  const isMeleeNow = cur?.kind === 'melee';
+  if (fireLbl) fireLbl.textContent = isMeleeNow ? 'SLASH' : 'FIRE';
+  if (guardLbl) guardLbl.textContent = isMeleeNow ? 'GUARD' : 'AIM';
 }
 
 let _compassBuilt = false;
@@ -31260,8 +31540,14 @@ function _firePilotActiveWeapon(c) {
   if (now < (c.pilotEquipLockUntil || 0)) return;
   const slot = c.pilotSlots[c.pilotSlotIdx] || c.pilotSlots[0];
   const fireMult = (c.pilotOverdriveTimer > 0) ? 1.5 : 1.0;
-  const minMs = 1000 / Math.max(0.2, slot.fireRateHz * fireMult);
-  if (now - (slot._lastFireAt || 0) < minMs) return;
+  if (slot.kind === 'melee') {
+    const dur = c.pilotMeleeSwingDur || 0.44;
+    if ((c.pilotMeleeSwingTimer || 0) > dur * 0.28) return;
+  } else {
+    const minMs = 1000 / Math.max(0.2, slot.fireRateHz * fireMult);
+    if (now - (slot._lastFireAt || 0) < minMs) return;
+  }
+  c._pilotMeleeBuffered = false;
   slot._lastFireAt = now;
   c.pilotLastFireAt = now;
 
@@ -31419,8 +31705,8 @@ function updatePilotCombatant(c, dt, elapsed) {
   const mag = Math.hypot(inFwd, inRight);
   if (mag > 1) { inFwd /= mag; inRight /= mag; }
 
-  const wantSprint = Boolean(cd.ShiftLeft || cd.ShiftRight || k.shift || pilotEngine.stickSprint) && c.boostEnergy > 6;
-  const wantFly = Boolean(cd.Space || k[' '] || pilotEngine.touchBoost) && c.boostEnergy > 8 && !battleEngine.noFlyMode;
+  const wantSprint = Boolean(cd.ShiftLeft || cd.ShiftRight || k.shift || pilotEngine.stickSprint || pilotEngine.touchSprint) && c.boostEnergy > 6;
+  const wantFly = Boolean(cd.Space || k[' '] || pilotEngine.touchFly || pilotEngine.touchBoost) && c.boostEnergy > 8 && !battleEngine.noFlyMode;
   const wantGuard = Boolean(pilotEngine.mouseDownR || pilotEngine.touchAds) && c.pilotSlots?.[c.pilotSlotIdx]?.kind === 'melee' && c.hasShield;
 
   // Camera-aligned flat horizontal basis (Three.js +Y up: fwd = [sin(yaw), cos(yaw)], right = [-cos(yaw), sin(yaw)])
@@ -31515,8 +31801,8 @@ function updatePilotCombatant(c, dt, elapsed) {
   u.holder.rotation.set(c.bodyPitch, c.yaw, 0, 'YXZ');
 
   c.fireRecoil = Math.max(0, (c.fireRecoil || 0) - dt * 6.5);
-  // Trigger continuous firing while LMB / Touch FIRE held BEFORE mixer update so full-body melee combo clips start on frame 0!
-  if ((pilotEngine.mouseDownL) && !pilotEngine.paused) {
+  // Trigger continuous firing while LMB / Touch SLASH held OR buffered melee click reaches 72% cancel window!
+  if ((pilotEngine.mouseDownL || c._pilotMeleeBuffered) && !pilotEngine.paused) {
     _firePilotActiveWeapon(c);
   }
   // 8-Way Ground Strafe/Backpedal Locomotion vs Iconic Gundam Aerial Flight Stance (ZERO air-pedaling while flying!)
@@ -31699,6 +31985,7 @@ function updatePilotCamera(rawDt) {
     camera.fov = targetFov;
     camera.updateProjectionMatrix();
   }
+  if (typeof _updatePilotEnemyBars === 'function') _updatePilotEnemyBars();
 }
 
 function _syncPilotHud(c, dt) {
@@ -31824,8 +32111,8 @@ async function enterPilotMode(unitId, opts = {}) {
   const allHumans = Boolean(opts.allHumans);
   const aiCount = allHumans ? 0 : (Number.isFinite(Number(opts.aiCount))
     ? Math.max(0, Math.min(19, Math.floor(Number(opts.aiCount))))
-    : (opts.scenario === '1v1' ? 1 : (opts.scenario === '20p' ? 19 : 3)));
-  const count = allHumans ? 4 : Math.max(2, Math.min(20, 1 + aiCount));
+    : (opts.scenario === '1v1' ? 1 : 19));
+  const count = allHumans ? 20 : Math.max(2, Math.min(20, 1 + aiCount));
   const openDropIn = Boolean(opts.openDropIn || allHumans);
 
   document.getElementById('pilot-lobby-modal')?.classList.remove('open');
@@ -31891,7 +32178,7 @@ async function enterPilotMode(unitId, opts = {}) {
     }
     if (invBtn) {
       invBtn.style.display = 'inline-block';
-      invBtn.textContent = `🌐 INVITE (${window.pilotP2P.roomCode || 'LIVE'})`;
+      invBtn.textContent = window.innerWidth <= 960 ? '🌐 INV' : `🌐 INVITE (${window.pilotP2P.roomCode || 'LIVE'})`;
     }
   } else if (invBtn) {
     invBtn.style.display = window.pilotP2P?.roomCode ? 'inline-block' : 'none';
@@ -31957,8 +32244,15 @@ function togglePilotPause(forceState) {
 }
 
 function _syncPilotViewUi() {
+  const compact = window.innerWidth <= 960;
   const vb = document.getElementById('btn-pilot-view');
-  if (vb) vb.textContent = state.pilotConfig.view === 'fpp' ? '📷 [V] 1ST PERSON' : '📷 [V] 3RD PERSON';
+  if (vb) {
+    vb.textContent = state.pilotConfig.view === 'fpp'
+      ? (compact ? '📷 1ST' : '📷 [V] 1ST PERSON')
+      : (compact ? '📷 3RD' : '📷 [V] 3RD PERSON');
+  }
+  const pb = document.getElementById('btn-pilot-pause');
+  if (pb) pb.textContent = compact ? '⏸' : '[P] PAUSE';
   const sb = document.getElementById('btn-pilot-shoulder');
   if (sb) sb.textContent = pilotEngine.shoulderSide > 0 ? '[X] ⇄ R' : '[X] ⇄ L';
   const lb = document.getElementById('btn-pilot-lock');
@@ -31989,8 +32283,10 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
     if (!grid || typeof UNIT_REGISTRY === 'undefined') return;
     const q = (searchEl?.value || '').trim().toLowerCase();
     const fac = facEl?.value || 'all';
+    const seen = new Set();
     const specs = Object.values(UNIT_REGISTRY).filter(sp => {
-      if (!sp?.id) return false;
+      if (!sp?.id || seen.has(sp.id)) return false;
+      seen.add(sp.id);
       const bf = sp.baseFamily || sp.id;
       if (fac !== 'all' && bf !== fac && sp.id !== fac) return false;
       if (q && !(sp.name || sp.id).toLowerCase().includes(q)) return false;
@@ -32010,6 +32306,18 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
   searchEl?.addEventListener('keydown', (e) => e.stopPropagation());
   searchEl?.addEventListener('input', renderRoster);
   facEl?.addEventListener('change', renderRoster);
+  const totalLbl = document.getElementById('lbl-pilot-total-players');
+  const syncTotalPlayersBadge = () => {
+    if (!totalLbl) return;
+    const pm = modeSel?.value || 'pilot_mp';
+    if (pm === 'pilot_human_only') {
+      totalLbl.textContent = '20P HUMANS (0 AI)';
+      return;
+    }
+    const aiVal = Math.max(0, Math.min(19, Math.floor(Number(aiInp?.value ?? 19))));
+    totalLbl.textContent = pm === 'all_ai' ? `${aiVal + 1}P ALL AI` : `${1 + aiVal}P TOTAL (1+${aiVal})`;
+  };
+  aiInp?.addEventListener('input', syncTotalPlayersBadge);
   modeSel?.addEventListener('change', () => {
     if (!aiInp) return;
     if (modeSel.value === 'pilot_human_only') {
@@ -32017,8 +32325,9 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
       aiInp.disabled = true;
     } else {
       aiInp.disabled = false;
-      if (Number(aiInp.value) < 1) aiInp.value = '3';
+      if (Number(aiInp.value) < 1) aiInp.value = '19';
     }
+    syncTotalPlayersBadge();
   });
 
   document.getElementById('btn-nav-pilot')?.addEventListener('click', () => {
@@ -32026,7 +32335,8 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
     renderRoster();
     modal?.querySelectorAll('.pl-tab').forEach(b => b.classList.toggle('active', b.dataset.ptab === 'p2p'));
     document.getElementById('pilot-p2p-panel')?.classList.add('active');
-    if (modeSel) { modeSel.value = 'pilot_mp'; if (aiInp) aiInp.disabled = false; }
+    if (modeSel) { modeSel.value = 'pilot_mp'; if (aiInp) { aiInp.disabled = false; if (!aiInp.value) aiInp.value = '19'; } }
+    syncTotalPlayersBadge();
     if (typeof window.pilotP2P?.ensureReady === 'function') window.pilotP2P.ensureReady();
     modal?.classList.add('open');
   });
@@ -32045,7 +32355,7 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
     const pMode = modeSel?.value || 'pilot_mp';
     const rawAi = Math.floor(Number(aiInp?.value));
     const allHumans = pMode === 'pilot_human_only' || (pMode === 'pilot_mp' && rawAi === 0);
-    const aiCount = allHumans ? 0 : Math.max(1, Math.min(19, Number.isFinite(rawAi) ? rawAi : 3));
+    const aiCount = allHumans ? 0 : Math.max(1, Math.min(19, Number.isFinite(rawAi) ? rawAi : 19));
     state.pilotConfig.bringCustomParts = Boolean(document.getElementById('chk-pilot-custom')?.checked);
     state.pilotConfig.callsign = (document.getElementById('input-pilot-callsign')?.value || 'PILOT-01').slice(0, 14);
     if (pMode === 'all_ai') {
@@ -32210,7 +32520,11 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
     if (window.innerWidth > 960 && document.pointerLockElement !== canvas) {
       lockPointerNow();
     }
-    if (e.button === 0) pilotEngine.mouseDownL = true;
+    if (e.button === 0) {
+      pilotEngine.mouseDownL = true;
+      const p0 = battleEngine.combatants?.[0];
+      if (p0 && p0.pilotSlots?.[p0.pilotSlotIdx]?.kind === 'melee') p0._pilotMeleeBuffered = true;
+    }
     if (e.button === 2) pilotEngine.mouseDownR = true;
   });
   window.addEventListener('contextmenu', (e) => { if (state.pilotMode) e.preventDefault(); });
@@ -32247,7 +32561,13 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
   strip?.addEventListener('click', (e) => {
     const b = e.target?.closest?.('.pw-slot');
     const c = battleEngine.combatants?.[0];
-    if (b && c) switchPilotWeaponSlot(c, Number(b.dataset.pslot));
+    if (!b || !c) return;
+    const idx = Number(b.dataset.pslot);
+    switchPilotWeaponSlot(c, idx);
+    if (c.pilotSlots?.[idx]?.kind === 'overdrive' && (c.specialGauge || 0) >= 100) {
+      c.pilotEquipLockUntil = 0;
+      _firePilotActiveWeapon(c);
+    }
   });
   strip?.addEventListener('touchstart', (e) => { if (e.touches[0]) swipeX0 = e.touches[0].clientX; }, { passive: true });
   strip?.addEventListener('touchend', (e) => {
@@ -32291,25 +32611,21 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
 
   const bindHold = (id, onDown, onUp) => {
     const el = document.getElementById(id); if (!el) return;
-    el.addEventListener('pointerdown', (e) => { e.stopPropagation(); onDown(); });
-    el.addEventListener('pointerup', (e) => { e.stopPropagation(); onUp(); });
-    el.addEventListener('pointercancel', onUp);
+    el.addEventListener('pointerdown', (e) => { e.stopPropagation(); el.classList.add('pressed'); onDown(); });
+    const release = (e) => { e?.stopPropagation?.(); el.classList.remove('pressed'); onUp(); };
+    el.addEventListener('pointerup', release);
+    el.addEventListener('pointercancel', release);
+    el.addEventListener('pointerleave', release);
   };
-  bindHold('btn-pt-fire', () => { pilotEngine.mouseDownL = true; }, () => { pilotEngine.mouseDownL = false; });
-  bindHold('btn-pt-ads', () => { pilotEngine.touchAds = true; }, () => { pilotEngine.touchAds = false; });
-  bindHold('btn-pt-boost', () => { pilotEngine.touchBoost = true; }, () => { pilotEngine.touchBoost = false; });
-  document.getElementById('btn-pt-evade')?.addEventListener('click', () => {
-    const c = battleEngine.combatants?.[0];
-    if (c && c.boostEnergy >= 18) { c.boostEnergy -= 18; c.vx += Math.sin(pilotEngine.aimYaw) * 340; c.vz += Math.cos(pilotEngine.aimYaw) * 340; }
-  });
-  document.getElementById('btn-pt-ult')?.addEventListener('click', () => {
-    const c = battleEngine.combatants?.[0];
-    if (c && c.pilotSlots) { switchPilotWeaponSlot(c, c.pilotSlots.length - 1); _firePilotActiveWeapon(c); }
-  });
-  document.getElementById('btn-pilot-swap-weapon')?.addEventListener('click', () => {
-    const c = battleEngine.combatants?.[0];
-    if (c) switchPilotWeaponSlot(c, c.pilotSlotIdx + 1);
-  });
+  // 1:1 Desktop Parity Touch Bindings: SLASH/FIRE (LMB), FLY (SPACE), BOOST (SHIFT), GUARD/AIM (RMB)
+  bindHold('btn-pt-fire',  () => {
+    pilotEngine.mouseDownL = true;
+    const p0 = battleEngine.combatants?.[0];
+    if (p0 && p0.pilotSlots?.[p0.pilotSlotIdx]?.kind === 'melee') p0._pilotMeleeBuffered = true;
+  }, () => { pilotEngine.mouseDownL = false; });
+  bindHold('btn-pt-fly',   () => { pilotEngine.touchFly = true; },    () => { pilotEngine.touchFly = false; });
+  bindHold('btn-pt-boost', () => { pilotEngine.touchSprint = true; }, () => { pilotEngine.touchSprint = false; });
+  bindHold('btn-pt-guard', () => { pilotEngine.touchAds = true; },    () => { pilotEngine.touchAds = false; });
 })();
 
 // =========================================================================
@@ -32378,7 +32694,7 @@ function _buildDynamic8ZonePilotSlots(c) {
     const mDef = wt === 'melee_whip' ? 'HEAT ROD' : (mods.meleeSubStyle === 'axe' ? 'HEAT HAWK' : 'BEAM SABER');
     addSlot({
       kind: 'melee', zoneTag: 'R-ARM', label: _shortPilotPartLabel(c, 'aux_weapon', mDef),
-      fireRateHz: 2.35, recoil: 0.014, reticle: 'melee'
+      fireRateHz: 2.75, recoil: 0.012, reticle: 'melee'
     });
   } else {
     const rDef = wt === 'bazooka' ? 'BAZOOKA' : (wt === 'autocannon' ? 'AUTOCANNON' : (wt === 'beam_shotgun' ? 'SHOT-RIFLE' : (wt === 'railgun' ? 'RAILGUN' : 'BEAM RIFLE')));
@@ -32397,7 +32713,7 @@ function _buildDynamic8ZonePilotSlots(c) {
     );
     if (hasActualSecondaryMelee) {
       const mLbl = mods.meleeSubStyle === 'whip' ? 'HEAT ROD' : ((mods.meleeSubStyle === 'axe' || mods.hasLeftHandMelee) ? 'HEAT HAWK' : 'BEAM SABER');
-      addSlot({ kind: 'melee', zoneTag: 'MELEE', label: mLbl, fireRateHz: 2.35, recoil: 0.014, reticle: 'melee' });
+      addSlot({ kind: 'melee', zoneTag: 'MELEE', label: mLbl, fireRateHz: 2.75, recoil: 0.012, reticle: 'melee' });
     }
   }
 
@@ -32653,43 +32969,238 @@ function _firePilotZoneWeapon(c, slot, aimTarget, fallbackTarget, tgtIdx) {
   }
 }
 
+const _peProjVec = new THREE.Vector3();
+function _updatePilotEnemyBars() {
+  const layer = document.getElementById('pilot-enemy-bars');
+  if (!layer) return;
+  const active = Boolean(state.pilotMode && window.pilotEngine?.active && Array.isArray(battleEngine?.combatants));
+  if (!active) {
+    if (layer.childElementCount > 0) layer.innerHTML = '';
+    return;
+  }
+  const w = window.innerWidth, h = window.innerHeight;
+  camera.updateMatrixWorld();
+  for (const opp of battleEngine.combatants) {
+    if (!opp) continue;
+    const hide = opp.isPlayerControlled || opp.waitingForHuman || !opp.alive;
+    if (hide) {
+      if (opp._peBarEl) opp._peBarEl.style.display = 'none';
+      continue;
+    }
+    if (!opp._peBarEl || opp._peBarEl.parentNode !== layer) {
+      const el = document.createElement('div');
+      el.className = 'pe-bar-wrap';
+      const rawNm = (opp.displayName || opp.base?.shortName || opp.base?.name || opp.id || 'UNIT').replace(/^VANGUARD\s+/i, '');
+      el.innerHTML =
+        `<div class="pe-head"><span class="pe-name">${rawNm}</span><span class="pe-pct">100%</span></div>` +
+        `<div class="pe-sh-track"><div class="pe-sh-fill"></div></div>` +
+        `<div class="pe-hp-track"><div class="pe-hp-trail"></div><div class="pe-hp-fill"></div></div>`;
+      layer.appendChild(el);
+      opp._peBarEl = el;
+      opp._pePct = el.querySelector('.pe-pct');
+      opp._peShFill = el.querySelector('.pe-sh-fill');
+      opp._peShTrack = el.querySelector('.pe-sh-track');
+      opp._peHpTrail = el.querySelector('.pe-hp-trail');
+      opp._peHpFill = el.querySelector('.pe-hp-fill');
+    }
+    const uH = (opp.unitCtx?.scaledHeight || 180) + 22;
+    _peProjVec.set(opp.x, opp.y + uH, opp.z);
+    const dist = _peProjVec.distanceTo(camera.position);
+    _peProjVec.project(camera);
+    if (_peProjVec.z > 1.0 || _peProjVec.z < -1.0 || dist > 4200) {
+      opp._peBarEl.style.display = 'none';
+      continue;
+    }
+    const sx = (_peProjVec.x * 0.5 + 0.5) * w;
+    const sy = (-_peProjVec.y * 0.5 + 0.5) * h;
+    if (sx < -60 || sx > w + 60 || sy < 24 || sy > h - 24) {
+      opp._peBarEl.style.display = 'none';
+      continue;
+    }
+    const hpPct = Math.max(0, Math.min(100, (opp.hp / Math.max(1, opp.maxHp || 1)) * 100));
+    const shMax = opp.maxShieldHp || 0;
+    const shPct = shMax > 0 ? Math.max(0, Math.min(100, ((opp.shieldHp || 0) / shMax) * 100)) : 0;
+    opp._peBarEl.style.display = 'flex';
+    opp._peBarEl.style.opacity = dist > 2800 ? String(Math.max(0.25, 1 - (dist - 2800) / 1400).toFixed(2)) : '1';
+    opp._peBarEl.style.left = `${sx.toFixed(1)}px`;
+    opp._peBarEl.style.top = `${Math.max(72, sy).toFixed(1)}px`;
+    if (opp._pePct) opp._pePct.textContent = `${Math.ceil(hpPct)}%`;
+    if (opp._peShTrack) opp._peShTrack.style.display = shMax > 0 && (opp.shieldHp || 0) > 0 ? 'block' : 'none';
+    if (opp._peShFill) opp._peShFill.style.width = `${shPct.toFixed(1)}%`;
+    if (opp._peHpTrail) opp._peHpTrail.style.width = `${hpPct.toFixed(1)}%`;
+    if (opp._peHpFill) {
+      opp._peHpFill.style.width = `${hpPct.toFixed(1)}%`;
+      opp._peHpFill.style.background = hpPct <= 25 ? '#ef4444' : (hpPct <= 55 ? '#f59e0b' : '#22c55e');
+    }
+  }
+}
 // =========================================================================
-// AAA FLUID 14-STYLE KINETIC-CHAIN MECHA SWORD CHOREOGRAPHY & SLASH-ARC VFX
-// Grounded in Sekiro / DMC / Gundam EXVS biomechanics:
-//   Anticipation Coil -> Staggered Pelvis/Torso/Shoulder/Wrist Whip-Snap ->
-//   Alternating-Momentum Follow-Through + Contextual Dash/Side/Back/Air/Plunge
+// 09L1C. THREE.JS FLUID 72-STYLE MULTI-WAYPOINT MECHA SWORD CHOREOGRAPHY ENGINE
+// Engineered from Three.js AAA Combat Principles:
+//   1. Zero-Pop Inertial THREE.Quaternion.slerp Blending across strikes & idle recovery
+//   2. Multi-Waypoint Biomechanical Curves (3 to 6 poses per art!):
+//      - True Twin-Pass X-Slashes & Z-Cuts, Continuous Figure-8 Infinity Weaves,
+//        Triple Rapid Fencing Flurries, 360/720 Cyclone Vortexes, Two-Handed Slams,
+//        Full-Body 360 Frontflips (pitch360), Backflips (backFlip360), Barrel Rolls (roll360)!
+//   3. Hooke's Law Spring-Damper Secondary Inertia + Contact Recoil
+//   4. World-Space THREE.CatmullRomCurve3 + Custom GLSL ShaderMaterial Blade Ribbon
+//   5. 72 Truly Distinct Contextual Sword Arts (32 Ground + 12 Dash + 10 Side +
+//      6 Backstep + 8 Aerial/Plunge + 4 Shield Ripostes) + Anti-Repeat Deck!
 // =========================================================================
 const _PILOT_SLASH_ARCS = [];
+const _SW_EULER = new THREE.Euler(0, 0, 0, 'XYZ');
+const _SW_TGT_Q = new THREE.Quaternion();
+const _SW_TMP_V1 = new THREE.Vector3();
+const _SW_TMP_V2 = new THREE.Vector3();
+
+function _evalCubicBezier(x, p1x, p1y, p2x, p2y) {
+  const cx = 3 * p1x, bx = 3 * (p2x - p1x) - cx, ax = 1 - cx - bx;
+  const cy = 3 * p1y, by = 3 * (p2y - p1y) - cy, ay = 1 - cy - by;
+  let t = Math.max(0, Math.min(1, x));
+  for (let i = 0; i < 6; i++) {
+    const sx = ((ax * t + bx) * t + cx) * t - x;
+    if (Math.abs(sx) < 1e-4) break;
+    const dx = (3 * ax * t + 2 * bx) * t + cx;
+    if (Math.abs(dx) < 1e-5) break;
+    t = Math.max(0, Math.min(1, t - sx / dx));
+  }
+  return ((ay * t + by) * t + cy) * t;
+}
+
+function _stepPilotSpring(sp, dt) {
+  const cdt = Math.min(dt, 0.033);
+  const acc = -sp.k * (sp.p - sp.t) - sp.c * sp.v;
+  sp.v += acc * cdt;
+  sp.p += sp.v * cdt;
+  return sp.p;
+}
+
+const _PILOT_RIBBON_VERT = `
+  varying vec2 vUv;
+  void main() {
+    vUv = uv;
+    gl_Position = projectionMatrix * modelViewMatrix * vec4(position, 1.0);
+  }
+`;
+const _PILOT_RIBBON_FRAG = `
+  uniform vec3 uColor;
+  uniform float uTime;
+  uniform float uAlpha;
+  varying vec2 vUv;
+  void main() {
+    float headFade = smoothstep(0.0, 0.14, vUv.x) * pow(1.0 - vUv.x, 1.25);
+    float edgeSoft = sin(clamp(vUv.y, 0.0, 1.0) * 3.14159265);
+    float core = pow(edgeSoft, 2.0) * (0.85 + 0.15 * sin(vUv.x * 26.0 - uTime * 24.0));
+    float tipEdge = smoothstep(0.66, 1.0, vUv.y);
+    vec3 col = mix(uColor * 1.22, vec3(1.0, 0.98, 1.0), tipEdge * 0.68 + core * 0.36);
+    float a = headFade * (0.28 * edgeSoft + 0.72 * core) * uAlpha;
+    gl_FragColor = vec4(col, clamp(a, 0.0, 0.94));
+  }
+`;
+
+function _ensurePilotBladeRibbon(c) {
+  const vfxGroup = battleEngine.vfx?.group;
+  if (!vfxGroup) return null;
+  if (c._pilotBladeRibbon && c._pilotBladeRibbon.mesh.parent === vfxGroup) return c._pilotBladeRibbon;
+  const sub = 32;
+  const vertCount = (sub + 1) * 2;
+  const posArr = new Float32Array(vertCount * 3);
+  const uvArr = new Float32Array(vertCount * 2);
+  const idxArr = [];
+  for (let i = 0; i <= sub; i++) {
+    const u = i / sub;
+    uvArr[i * 4] = u; uvArr[i * 4 + 1] = 0;
+    uvArr[i * 4 + 2] = u; uvArr[i * 4 + 3] = 1;
+    if (i < sub) { const b = i * 2; idxArr.push(b, b + 1, b + 2, b + 1, b + 3, b + 2); }
+  }
+  const geo = new THREE.BufferGeometry();
+  geo.setAttribute('position', new THREE.BufferAttribute(posArr, 3));
+  geo.setAttribute('uv', new THREE.BufferAttribute(uvArr, 2));
+  geo.setIndex(idxArr);
+  const mat = new THREE.ShaderMaterial({
+    uniforms: { uColor: { value: new THREE.Color(0xff3d8b) }, uTime: { value: 0 }, uAlpha: { value: 0 } },
+    vertexShader: _PILOT_RIBBON_VERT,
+    fragmentShader: _PILOT_RIBBON_FRAG,
+    side: THREE.DoubleSide, transparent: true, blending: THREE.AdditiveBlending, depthWrite: false
+  });
+  const mesh = new THREE.Mesh(geo, mat);
+  mesh.frustumCulled = false;
+  mesh.visible = false;
+  vfxGroup.add(mesh);
+  c._pilotBladeRibbon = { mesh, geo, mat, posArr, sub, histBase: [], histTip: [], fade: 0 };
+  return c._pilotBladeRibbon;
+}
+
+function _samplePilotBladeWorldPoints(c, outBase, outTip) {
+  const rig = c?.unitCtx?.kinematicRig;
+  const hs = c?.unitCtx?.heightScale || 1.0;
+  const hand = rig?.handR || rig?.forearmR;
+  if (!hand) return false;
+  hand.updateWorldMatrix(true, false);
+  outBase.set(0, -6 * hs, 8 * hs).applyMatrix4(hand.matrixWorld);
+  outTip.set(0, -24 * hs, 114 * hs).applyMatrix4(hand.matrixWorld);
+  return true;
+}
+
+function _updatePilotBladeRibbon(c, dt, isActive, hexColor) {
+  const rb = _ensurePilotBladeRibbon(c);
+  if (!rb) return;
+  rb.mat.uniforms.uTime.value += dt;
+  if (hexColor !== undefined && isActive) rb.mat.uniforms.uColor.value.setHex(hexColor);
+  if (isActive && _samplePilotBladeWorldPoints(c, _SW_TMP_V1, _SW_TMP_V2)) {
+    rb.histBase.unshift(_SW_TMP_V1.clone());
+    rb.histTip.unshift(_SW_TMP_V2.clone());
+    if (rb.histBase.length > 18) { rb.histBase.pop(); rb.histTip.pop(); }
+    rb.fade = Math.min(1.0, rb.fade + dt * 18.0);
+  } else {
+    rb.fade = Math.max(0, rb.fade - dt * 5.2);
+    if (rb.fade <= 0.01) {
+      rb.histBase.length = 0; rb.histTip.length = 0;
+      rb.mesh.visible = false;
+      return;
+    }
+  }
+  if (rb.histBase.length < 2) { rb.mesh.visible = false; return; }
+  const cBase = new THREE.CatmullRomCurve3(rb.histBase);
+  const cTip = new THREE.CatmullRomCurve3(rb.histTip);
+  const pBase = cBase.getPoints(rb.sub);
+  const pTip = cTip.getPoints(rb.sub);
+  const arr = rb.posArr;
+  for (let i = 0; i <= rb.sub; i++) {
+    const o = i * 6;
+    arr[o] = pBase[i].x; arr[o + 1] = pBase[i].y; arr[o + 2] = pBase[i].z;
+    arr[o + 3] = pTip[i].x; arr[o + 4] = pTip[i].y; arr[o + 5] = pTip[i].z;
+  }
+  rb.geo.attributes.position.needsUpdate = true;
+  rb.mat.uniforms.uAlpha.value = rb.fade * 0.90;
+  rb.mesh.visible = true;
+}
 
 function _spawnPilotSlashArc(origin, yaw, pitch, tiltRad, radius, hexColor, opts = {}) {
   const vfxGroup = battleEngine.vfx?.group;
   if (!vfxGroup) return;
-  const rBase = Math.min(82, radius * 0.86);
-  const makeArc = (tRad, arcLen, rScale, isCone) => {
+  const rBase = Math.min(82, radius * 0.84);
+  const makeArc = (tRad, arcLen, rScale, isCone, yOff = 0) => {
     const grp = new THREE.Group();
     grp.position.copy(origin);
+    grp.position.y += yOff;
     grp.rotation.order = 'YXZ';
     grp.rotation.set(pitch * 0.42, yaw, 0);
     const geo = isCone
-      ? new THREE.ConeGeometry(rBase * 0.22, rBase * 1.95, 16, 1, true)
-      : new THREE.RingGeometry(rBase * 0.84 * rScale, rBase * 1.02 * rScale, 32, 1, -arcLen * 0.5, arcLen);
+      ? new THREE.ConeGeometry(rBase * 0.20, rBase * 2.0, 16, 1, true)
+      : new THREE.RingGeometry(rBase * 0.85 * rScale, rBase * 1.02 * rScale, 32, 1, -arcLen * 0.5, arcLen);
     const mat = new THREE.MeshBasicMaterial({
-      color: hexColor, transparent: true, opacity: 0.62,
+      color: hexColor, transparent: true, opacity: 0.58,
       side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false
     });
     const mesh = new THREE.Mesh(geo, mat);
-    if (isCone) {
-      mesh.rotation.x = Math.PI * 0.5;
-      mesh.position.z = rBase * 0.65;
-    } else {
-      mesh.rotation.x = Math.PI * 0.5;
-      mesh.rotation.y = tRad;
-    }
+    if (isCone) { mesh.rotation.x = Math.PI * 0.5; mesh.position.z = rBase * 0.68; }
+    else { mesh.rotation.x = Math.PI * 0.5; mesh.rotation.y = tRad; }
     grp.add(mesh);
     if (!isCone) {
       const coreGeo = new THREE.RingGeometry(rBase * 0.91 * rScale, rBase * 0.96 * rScale, 32, 1, -arcLen * 0.44, arcLen * 0.88);
       const coreMat = new THREE.MeshBasicMaterial({
-        color: 0xffffff, transparent: true, opacity: 0.58,
+        color: 0xffffff, transparent: true, opacity: 0.54,
         side: THREE.DoubleSide, blending: THREE.AdditiveBlending, depthWrite: false
       });
       const core = new THREE.Mesh(coreGeo, coreMat);
@@ -32700,15 +33211,26 @@ function _spawnPilotSlashArc(origin, yaw, pitch, tiltRad, radius, hexColor, opts
     const fwd = new THREE.Vector3(Math.sin(yaw), Math.sin(pitch) * 0.35, Math.cos(yaw)).normalize();
     _PILOT_SLASH_ARCS.push({ grp, mesh, mat, fwd, age: 0, maxAge: opts.dur || 0.22, spinDir: opts.spinDir || 1, isCone });
   };
-  if (opts.isCrossX) {
-    makeArc(-0.74, Math.PI * 0.95, 1.0, false);
-    makeArc(+0.74, Math.PI * 0.95, 1.0, false);
-  } else if (opts.isThrust) {
+  if (opts.vfxShape === 'cross') {
+    makeArc(-0.74, Math.PI * 0.96, 1.0, false);
+    makeArc(+0.74, Math.PI * 0.96, 1.0, false);
+  } else if (opts.vfxShape === 'triple') {
+    makeArc(-0.62, Math.PI * 0.88, 0.92, false, -10);
+    makeArc(0.0,   Math.PI * 1.04, 1.04, false, 0);
+    makeArc(+0.62, Math.PI * 0.88, 0.92, false, +10);
+  } else if (opts.vfxShape === 'zcut') {
+    makeArc(-0.55, Math.PI * 0.95, 0.98, false, +14);
+    makeArc(0.02,  Math.PI * 0.95, 1.02, false, 0);
+    makeArc(-0.55, Math.PI * 0.95, 0.98, false, -14);
+  } else if (opts.vfxShape === 'fig8') {
+    makeArc(-0.68, Math.PI * 1.15, 0.98, false, +6);
+    makeArc(+0.68, Math.PI * 1.15, 0.98, false, -6);
+  } else if (opts.vfxShape === 'thrust') {
     makeArc(0, Math.PI, 1.0, true);
-  } else if (opts.spin360) {
-    makeArc(0.06, Math.PI * 1.85, 1.12, false);
+  } else if (opts.spin360 || opts.spin720) {
+    makeArc(0.06, Math.PI * 1.90, 1.12, false);
   } else {
-    makeArc(tiltRad, Math.PI * 1.05, 1.0, false);
+    makeArc(tiltRad, Math.PI * 1.06, 1.0, false);
   }
 }
 
@@ -32719,10 +33241,10 @@ function _tickPilotSlashArcs(dt) {
     a.age += dt;
     const u = Math.min(1, a.age / a.maxAge);
     a.grp.position.addScaledVector(a.fwd, dt * (a.isCone ? 360 : 155));
-    const sc = 0.85 + u * (a.isCone ? 0.55 : 0.42);
+    const sc = 0.85 + u * (a.isCone ? 0.55 : 0.40);
     a.grp.scale.set(sc, sc, sc);
     if (!a.isCone) a.mesh.rotation.z += dt * 4.8 * a.spinDir;
-    const op = Math.max(0, (1 - u) * (1 - u) * 0.62);
+    const op = Math.max(0, (1 - u) * (1 - u) * 0.58);
     a.grp.traverse(n => { if (n.material) n.material.opacity = op; });
     if (a.age >= a.maxAge) {
       vfxGroup?.remove(a.grp);
@@ -32732,85 +33254,355 @@ function _tickPilotSlashArcs(dt) {
   }
 }
 
-// 15 Distinct Biomechanical Sword Arts (windup -> snap -> follow-through pose keyframes: [pelY, torY, torX, armX, armY, armZ, foreX, legCrouch])
-const _PILOT_SWORD_MOVES = {
-  kesa_giri:      { tag: '1 · KESA-GIRI CLEAVE',     mix: 'saber_combo', dur: 0.44, lunge: 240, hop: 0,   dmg: 325, reach: 215, ringR: 56, tilt: -0.68, spinDir: 1,
-    w: [-0.40, -0.44, -0.14, -2.55, -0.22, -0.62, -0.95, 0.22], s: [0.46, 0.52, 0.22, -0.32, 0.68, 0.72, -0.14, 0.34], f: [0.34, 0.36, 0.14, -0.48, 0.52, 0.55, -0.26, 0.18] },
-  gyaku_kesa:     { tag: '2 · GYAKU-KESA RISING',    mix: 'backhand',    dur: 0.44, lunge: 255, hop: 0,   dmg: 345, reach: 225, ringR: 60, tilt: 0.72,  spinDir: -1,
-    w: [0.44, 0.48, 0.18, -0.28, 0.72, 0.68, -0.82, 0.28],     s: [-0.46, -0.50, -0.18, -2.42, -0.34, -0.78, -0.16, 0.16], f: [-0.32, -0.36, -0.10, -2.05, -0.24, -0.56, -0.32, 0.12] },
-  flash_horiz:    { tag: '3 · HORIZONTAL FLASH-CUT', mix: 'backhand',    dur: 0.46, lunge: 270, hop: 0,   dmg: 365, reach: 240, ringR: 68, tilt: 0.04,  spinDir: 1,
-    w: [-0.52, -0.56, 0.08, -1.45, -0.92, -1.08, -0.78, 0.34], s: [0.54, 0.58, 0.14, -1.42, 0.96, 0.88, -0.12, 0.36], f: [0.38, 0.42, 0.08, -1.32, 0.74, 0.64, -0.28, 0.20] },
-  stinger_thrust: { tag: '4 · STINGER PIERCE!',      mix: 'thrust',      dur: 0.42, lunge: 440, hop: 0,   dmg: 395, reach: 265, ringR: 58, tilt: 0, isThrust: true,
-    w: [-0.46, -0.52, 0.16, -0.22, -0.36, -0.22, -1.68, 0.42], s: [0.36, 0.44, 0.28, -1.56, 0.16, -0.04, -0.06, 0.48], f: [0.24, 0.28, 0.18, -1.38, 0.12, -0.06, -0.18, 0.24] },
-  cross_x:        { tag: '5 · TWIN CROSS X-SLASH!',  mix: 'cross_slash', dur: 0.50, lunge: 290, hop: 25,  dmg: 430, reach: 245, ringR: 78, tilt: -0.78, isCrossX: true,
-    w: [-0.48, -0.52, -0.12, -2.48, -0.45, -0.82, -0.88, 0.26], s: [0.48, 0.52, 0.22, -0.38, 0.78, 0.84, -0.12, 0.32], f: [-0.28, -0.32, 0.10, -1.85, -0.42, -0.62, -0.32, 0.16] },
-  dragon_upper:   { tag: '6 · DRAGON SKY-UPPERCUT',  mix: 'uppercut',    dur: 0.52, lunge: 210, hop: 165, dmg: 410, reach: 230, ringR: 70, tilt: 1.35,  spinDir: -1,
-    w: [-0.36, -0.40, 0.34, 0.42, -0.18, -0.32, -1.15, 0.56],  s: [0.38, 0.44, -0.26, -2.82, 0.24, 0.28, -0.14, -0.08], f: [0.24, 0.28, -0.14, -2.35, 0.16, 0.18, -0.36, 0.04] },
-  cyclone_360:    { tag: '7 · CYCLONE 360° TORNADO', mix: 'heavy_chop',  dur: 0.58, lunge: 230, hop: 55,  dmg: 455, reach: 275, ringR: 94, tilt: 0.06,  spin360: true,
-    w: [-0.50, -0.54, 0.14, -1.52, -0.88, -1.18, -0.45, 0.32], s: [0.50, 0.54, 0.16, -1.54, 0.82, -1.24, -0.08, 0.28], f: [0.22, 0.24, 0.08, -1.18, 0.35, -0.52, -0.32, 0.16] },
-  valkyrie_slam:  { tag: '8 · VALKYRIE HELM-BREAKER!', mix: 'helm',      dur: 0.62, lunge: 340, hop: 215, dmg: 530, reach: 275, ringR: 102, tilt: 1.56, spinDir: 1,
-    w: [-0.18, -0.22, -0.32, -2.98, 0.08, -0.18, -1.02, 0.48], s: [0.24, 0.28, 0.38, -0.14, 0.22, 0.18, -0.10, 0.58], f: [0.16, 0.18, 0.26, -0.32, 0.16, 0.12, -0.24, 0.32] },
-  dash_iai:       { tag: '⚡ FLASH IAI PHANTOM-CUT!', mix: 'thrust',     dur: 0.42, lunge: 480, hop: 0,   dmg: 410, reach: 265, ringR: 76, tilt: -0.10, spinDir: 1,
-    w: [0.48, 0.54, 0.28, -0.42, 0.88, 0.74, -1.18, 0.46],     s: [-0.52, -0.56, 0.18, -1.48, -0.96, -1.04, -0.08, 0.38], f: [-0.36, -0.40, 0.12, -1.32, -0.68, -0.72, -0.24, 0.20] },
-  dash_slide:     { tag: '⚡ SLIDING LOW SWEEP!',     mix: 'low_sweep',  dur: 0.46, lunge: 440, hop: 0,   dmg: 385, reach: 250, ringR: 72, tilt: 0.44,  spinDir: -1,
-    w: [-0.44, -0.48, 0.36, 0.28, -0.42, -0.64, -0.92, 0.62],  s: [0.46, 0.52, 0.14, -1.86, 0.64, 0.72, -0.14, 0.42], f: [0.30, 0.34, 0.10, -1.58, 0.48, 0.52, -0.28, 0.24] },
-  side_crescent:  { tag: '🌀 ORBITAL SIDE-SLASH',     mix: 'backhand',   dur: 0.44, lunge: 260, hop: 35,  dmg: 370, reach: 245, ringR: 72, tilt: 0.34,  spinDir: 1, sideBoost: 340,
-    w: [-0.46, -0.52, 0.12, -1.62, -0.78, -0.96, -0.76, 0.28], s: [0.52, 0.56, 0.16, -1.18, 0.88, 0.84, -0.10, 0.24], f: [0.34, 0.38, 0.08, -1.08, 0.62, 0.58, -0.26, 0.14] },
-  backstep_fang:  { tag: '🌙 BACKSTEP MOON-FANG',     mix: 'uppercut',   dur: 0.46, lunge: -260, hop: 95, dmg: 365, reach: 235, ringR: 68, tilt: 0.92,  spinDir: -1,
-    w: [0.32, 0.36, 0.22, -0.18, 0.54, 0.42, -0.96, 0.38],     s: [-0.42, -0.46, -0.22, -2.52, -0.28, -0.62, -0.14, 0.12], f: [-0.26, -0.28, -0.10, -2.02, -0.18, -0.42, -0.30, 0.10] },
-  air_rave:       { tag: '☁️ SKY-CROSS AIR SLASH',    mix: 'cross_slash', dur: 0.44, lunge: 280, hop: 75, dmg: 390, reach: 245, ringR: 74, tilt: -0.54, isCrossX: true,
-    w: [-0.44, -0.48, -0.16, -2.44, -0.32, -0.76, -0.82, 0.14], s: [0.46, 0.52, 0.22, -0.46, 0.72, 0.78, -0.12, 0.22], f: [0.28, 0.32, 0.12, -0.78, 0.48, 0.54, -0.26, 0.16] },
-  air_plunge:     { tag: '☄️ METEOR PLUNGE DIVE!',    mix: 'helm',       dur: 0.58, lunge: 240, hop: -520, dmg: 520, reach: 280, ringR: 112, tilt: 1.56, plunge: true,
-    w: [-0.14, -0.18, -0.28, -3.02, 0.04, -0.14, -0.96, 0.26], s: [0.18, 0.22, 0.42, -0.12, 0.14, 0.10, -0.08, 0.52], f: [0.12, 0.14, 0.30, -0.26, 0.12, 0.08, -0.20, 0.36] },
-  shield_riposte: { tag: '🛡️ AEGIS SHIELD RIPOSTE',  mix: 'shield_slash', dur: 0.46, lunge: 295, hop: 0, dmg: 415, reach: 230, ringR: 72, tilt: -0.28, shieldBash: true,
-    w: [-0.42, -0.46, 0.14, -0.58, -0.48, -0.44, -1.12, 0.32], s: [0.44, 0.50, 0.22, -1.52, 0.42, 0.26, -0.08, 0.34], f: [0.28, 0.32, 0.14, -1.32, 0.28, 0.18, -0.22, 0.18] }
+// =========================================================================
+// 12 MULTI-WAYPOINT BIOMECHANICAL ARCHETYPES (Each Pose: [pelY, torY, torX, armX, armY, armZ, foreX, crouch])
+// Real Multi-Hit Choreography (Twin X-Pass, Figure-8 Loop, Triple Flurry, Flips, Rolls!)
+// =========================================================================
+const _SWORD_FORM_TEMPLATES = {
+  kesa: {
+    mix: 'saber_combo', vfxShape: 'single', tilt: -0.68, spinDir: 1,
+    pts: [[-0.42,-0.46,-0.14,-2.58,-0.22,-0.62,-0.98,0.24],[0.48,0.54,0.24,-0.30,0.72,0.74,-0.12,0.36],[0.32,0.36,0.14,-0.46,0.52,0.54,-0.26,0.18]]
+  },
+  gyaku: {
+    mix: 'backhand', vfxShape: 'single', tilt: 0.72, spinDir: -1,
+    pts: [[0.46,0.50,0.20,-0.26,0.74,0.68,-0.84,0.30],[-0.48,-0.52,-0.18,-2.48,-0.36,-0.80,-0.14,0.14],[-0.32,-0.36,-0.10,-2.05,-0.24,-0.54,-0.30,0.12]]
+  },
+  horiz: {
+    mix: 'backhand', vfxShape: 'single', tilt: 0.04, spinDir: 1,
+    pts: [[-0.54,-0.58,0.10,-1.44,-0.94,-1.10,-0.78,0.34],[0.56,0.60,0.14,-1.42,0.98,0.88,-0.10,0.36],[0.36,0.40,0.08,-1.28,0.72,0.62,-0.26,0.20]]
+  },
+  cross_x: {
+    mix: 'cross_slash', vfxShape: 'cross', tilt: -0.78, spinDir: 1,
+    // True 2-Hit Physical X: Windup R -> Cut L -> Whip Back Up L -> Reverse Cut R!
+    pts: [
+      [-0.44,-0.48,-0.12,-2.48,-0.35,-0.72,-0.88,0.26],
+      [0.48,0.52,0.22,-0.34,0.78,0.82,-0.12,0.34],
+      [0.52,0.56,-0.12,-2.38,0.48,0.78,-0.76,0.28],
+      [-0.50,-0.54,0.22,-0.38,-0.76,-0.86,-0.12,0.36],
+      [-0.30,-0.34,0.12,-0.62,-0.48,-0.56,-0.28,0.18]
+    ]
+  },
+  figure8: {
+    mix: 'saber_combo', vfxShape: 'fig8', tilt: 0.38, spinDir: -1,
+    // True Continuous Infinity Figure-8 Weave (6 biomechanical waypoints!)
+    pts: [
+      [-0.40,-0.44,-0.10,-2.35,-0.30,-0.65,-0.82,0.24],
+      [0.36,0.42,0.18,-0.48,0.76,0.76,-0.16,0.32],
+      [0.48,0.52,-0.08,-1.68,0.82,0.72,-0.42,0.24],
+      [-0.38,-0.42,0.20,-0.36,-0.72,-0.84,-0.14,0.34],
+      [-0.46,-0.50,-0.14,-2.44,-0.24,-0.56,-0.36,0.20],
+      [-0.22,-0.26,0.08,-1.35,-0.20,-0.26,-0.28,0.14]
+    ]
+  },
+  z_slash: {
+    mix: 'cross_slash', vfxShape: 'zcut', tilt: 0.14, spinDir: 1,
+    // True 3-Stroke Lightning Z-Cut: High Horizontal -> Diagonal Back-Cut -> Low Horizontal Finish!
+    pts: [
+      [-0.48,-0.52,-0.14,-2.12,-0.86,-0.96,-0.68,0.22],
+      [0.50,0.54,-0.06,-1.96,0.92,0.86,-0.14,0.24],
+      [-0.46,-0.50,0.24,-0.42,-0.72,-0.84,-0.16,0.42],
+      [0.54,0.58,0.20,-0.68,0.94,0.88,-0.10,0.46],
+      [0.32,0.36,0.12,-0.88,0.58,0.54,-0.28,0.22]
+    ]
+  },
+  triple_thrust: {
+    mix: 'thrust', vfxShape: 'thrust', tilt: 0.0, spinDir: 1,
+    // Rapid 3-Hit Fencing Stinger Flurry: Chamber -> Jab1 -> Retract -> Jab2 -> Deep Piercing Lunge3!
+    pts: [
+      [-0.44,-0.50,0.18,-0.22,-0.36,-0.22,-1.68,0.42],
+      [0.36,0.42,0.24,-1.54,0.18,-0.04,-0.06,0.46],
+      [-0.36,-0.42,0.20,-0.26,-0.28,-0.18,-1.62,0.42],
+      [0.40,0.46,0.28,-1.58,0.12,-0.06,-0.06,0.50],
+      [0.24,0.28,0.18,-1.36,0.10,-0.06,-0.22,0.24]
+    ]
+  },
+  iaijutsu: {
+    mix: 'thrust', vfxShape: 'single', tilt: -0.14, spinDir: -1,
+    // Low Coiled Hip-Sheath Crouch -> Blinding Exploding Draw Cut -> Reverse Follow-Up!
+    pts: [
+      [0.56,0.60,0.34,-0.16,0.96,0.78,-1.32,0.58],
+      [-0.58,-0.62,0.14,-1.58,-1.04,-1.14,-0.06,0.38],
+      [-0.42,-0.46,0.10,-1.44,-0.80,-0.82,-0.22,0.22]
+    ]
+  },
+  frontflip: {
+    mix: 'helm', vfxShape: 'triple', tilt: 1.56, spinDir: 1, frontFlip360: true,
+    // Full-Body 360° Frontflip into Crushing Overhead Helm-Breaker Slam!
+    pts: [
+      [-0.18,-0.22,-0.34,-3.02,0.06,-0.18,-1.02,0.48],
+      [0.20,0.24,0.38,-0.10,0.20,0.16,-0.08,0.60],
+      [0.14,0.16,0.26,-0.28,0.14,0.12,-0.24,0.32]
+    ]
+  },
+  backflip: {
+    mix: 'uppercut', vfxShape: 'cross', tilt: 0.96, spinDir: -1, backFlip360: true,
+    // Full-Body 360° Backflip Moon-Fang Crescent Slash!
+    pts: [
+      [0.34,0.38,0.28,-0.24,0.54,0.44,-1.04,0.44],
+      [-0.42,-0.46,-0.26,-2.66,-0.30,-0.64,-0.12,0.12],
+      [-0.24,-0.28,-0.10,-2.04,-0.18,-0.42,-0.30,0.12]
+    ]
+  },
+  corkscrew: {
+    mix: 'thrust', vfxShape: 'thrust', tilt: 0.0, spinDir: 1, barrelRoll360: true,
+    // Sideways 360° Corkscrew Barrel-Roll Spiral Lance!
+    pts: [
+      [-0.40,-0.44,0.26,-0.36,-0.28,-0.18,-1.64,0.40],
+      [0.36,0.42,0.30,-1.58,0.10,-0.04,-0.04,0.38],
+      [0.20,0.24,0.16,-1.32,0.08,-0.04,-0.20,0.20]
+    ]
+  },
+  cyclone: {
+    mix: 'heavy_chop', vfxShape: 'triple', tilt: 0.06, spinDir: 1, spin360: true,
+    // Wide-Arm 360° / 720° Tornado Cyclone Slash!
+    pts: [
+      [-0.50,-0.54,0.14,-1.52,-0.88,-1.18,-0.45,0.32],
+      [0.50,0.54,0.16,-1.54,0.82,-1.24,-0.08,0.28],
+      [0.22,0.24,0.08,-1.18,0.35,-0.52,-0.32,0.16]
+    ]
+  },
+  low_sweep: {
+    mix: 'low_sweep', vfxShape: 'fig8', tilt: 0.44, spinDir: -1,
+    // Deep Breakdance Crouch -> Sweeping Ground Crescent -> Rising Reverse Hook!
+    pts: [
+      [-0.46,-0.50,0.38,0.28,-0.44,-0.68,-0.92,0.64],
+      [0.52,0.56,0.16,-1.88,0.68,0.74,-0.12,0.44],
+      [0.36,0.40,-0.10,-2.28,0.24,0.32,-0.26,0.18]
+    ]
+  },
+  rising_dragon: {
+    mix: 'uppercut', vfxShape: 'single', tilt: 1.35, spinDir: -1,
+    // Coiled Squat -> Exploding Skyward Uppercut -> Diving Finisher Cut!
+    pts: [
+      [-0.36,-0.40,0.34,0.42,-0.18,-0.32,-1.15,0.56],
+      [0.40,0.46,-0.28,-2.84,0.26,0.30,-0.12,-0.08],
+      [-0.24,-0.28,0.22,-0.38,-0.54,-0.62,-0.24,0.32]
+    ]
+  },
+  shield_riposte: {
+    mix: 'shield_slash', vfxShape: 'cross', tilt: -0.28, spinDir: 1, shieldBash: true,
+    // Shield Slam Left Arm -> Twin Cross Saber Counter Right Arm!
+    pts: [
+      [-0.44,-0.48,0.16,-0.58,-0.48,-0.44,-1.12,0.34],
+      [0.46,0.52,0.24,-1.54,0.46,0.28,-0.06,0.36],
+      [-0.42,-0.46,0.20,-0.44,-0.72,-0.78,-0.14,0.32],
+      [-0.24,-0.28,0.12,-0.88,-0.32,-0.34,-0.24,0.18]
+    ]
+  }
 };
-const _GROUND_SWORD_CHAIN = ['kesa_giri', 'gyaku_kesa', 'flash_horiz', 'stinger_thrust', 'cross_x', 'dragon_upper', 'cyclone_360', 'valkyrie_slam'];
+
+// Build 72 Distinct Contextual Sword Arts!
+const _PILOT_SWORD_MOVES = {};
+const _GROUND_SWORD_CHAIN = [];
+const _DASH_SWORD_POOL = [];
+const _SIDE_SWORD_POOL = [];
+const _BACK_SWORD_POOL = [];
+const _AIR_SWORD_CHAIN = [];
+const _SHIELD_SWORD_POOL = [];
+
+(function _compile72PilotSwordArts() {
+  const specs = [
+    // --- A. 32 GROUND ALTERNATING-MOMENTUM MARTIAL ARTS (8 Schools x 4 Arts) ---
+    ['g01_kesa',         '1 · KESA-GIRI CLEAVE',          'kesa',          0.40, 235,   0, 325, 218, 58, {}],
+    ['g02_gyaku',        '2 · GYAKU-KESA RISING',         'gyaku',         0.40, 245,   0, 340, 224, 60, {}],
+    ['g03_cross_x',      '3 · TWIN CROSS X-SLASH!',       'cross_x',       0.50, 285,  25, 420, 248, 78, {}],
+    ['g04_flash_horiz',  '4 · HORIZONTAL FLASH-CUT',      'horiz',         0.42, 265,   0, 360, 240, 68, {}],
+    ['g05_triple_stab',  '5 · VIPER TRIPLE-THRUST!',      'triple_thrust', 0.48, 420,   0, 415, 270, 66, {}],
+    ['g06_fig8_weave',   '6 · INFINITY FIGURE-8 WEAVE!',  'figure8',       0.54, 275,   0, 435, 255, 82, {}],
+    ['g07_dragon_up',    '7 · DRAGON SKY-UPPERCUT',       'rising_dragon', 0.48, 220, 165, 410, 235, 72, {}],
+    ['g08_z_lightning',  '8 · LIGHTNING Z-TRIPLE CUT!',   'z_slash',       0.54, 305,  30, 455, 260, 84, {}],
+
+    ['g09_iai_draw',     '9 · THUNDER IAI QUICKDRAW!',    'iaijutsu',      0.40, 450,   0, 430, 268, 78, {}],
+    ['g10_low_crescent', '10 · CRIMSON LOW-SWEEP HOOK',   'low_sweep',     0.44, 280,   0, 385, 248, 74, {}],
+    ['g11_lotus_360',    '11 · LOTUS REVERSE 360°',       'cyclone',       0.52, 250,  35, 445, 272, 88, { spinDir: -1 }],
+    ['g12_frontflip',    '12 · FRONTFLIP HELM-SPLITTER!', 'frontflip',     0.60, 340, 235, 520, 275, 98, {}],
+    ['g13_rev_horiz',    '13 · ECLIPSE BACKHAND SLICE',   'horiz',         0.42, 270,   0, 370, 244, 70, { spinDir: -1 }],
+    ['g14_tempest_x',    '14 · TEMPEST DOUBLE-X STORM!',  'cross_x',       0.52, 310,  45, 465, 262, 86, { spinDir: -1 }],
+    ['g15_corkscrew',    '15 · SPIRAL CORKSCREW ROLL!',   'corkscrew',     0.50, 430,  75, 450, 276, 80, {}],
+    ['g16_valkyrie_720', '16 · VALKYRIE CYCLONE 720°!',   'cyclone',       0.64, 315,  90, 540, 282, 102, { spin720: true }],
+
+    ['g17_shadow_kesa',  '17 · SHADOW REVERSE CLEAVE',    'kesa',          0.40, 255,   0, 355, 226, 62, { spinDir: -1 }],
+    ['g18_phoenix_fig8', '18 · PHOENIX INFINITY ARC!',    'figure8',       0.54, 290,  40, 455, 258, 86, { spinDir: 1 }],
+    ['g19_needle_rush',  '19 · PHANTOM NEEDLE FLURRY!',   'triple_thrust', 0.46, 455,   0, 425, 272, 68, {}],
+    ['g20_reaper_z',     '20 · REAPER Z-DIMENSION CUT!',  'z_slash',       0.54, 315,  35, 470, 264, 88, { spinDir: -1 }],
+    ['g21_backflip_cut', '21 · MOONSAULT BACKFLIP CUT!',  'backflip',      0.56, -90, 195, 460, 255, 86, {}],
+    ['g22_break_sweep',  '22 · GROUND-SHRED ANKLE SWEEP', 'low_sweep',     0.44, 310,   0, 395, 254, 76, {}],
+    ['g23_twin_gyaku',   '23 · HEAVEN-EARTH RISING X',    'gyaku',         0.42, 260,  65, 390, 240, 72, {}],
+    ['g24_nova_tornado', '24 · SUPERNOVA TORNADO 360°!',  'cyclone',       0.54, 285,  60, 480, 280, 96, {}],
+
+    ['g25_kensei_iai',   '25 · KENSEI FLASH SHEATH-CUT!', 'iaijutsu',      0.38, 485,   0, 445, 272, 82, {}],
+    ['g26_serpent_8',    '26 · SERPENT COIL FIGURE-8!',   'figure8',       0.52, 300,  20, 460, 262, 88, {}],
+    ['g27_dragoon_up',   '27 · DRAGOON SKY-BREAKER!',     'rising_dragon', 0.50, 265, 210, 475, 252, 84, { spin360: true }],
+    ['g28_x_eclipse',    '28 · ECLIPSE TWIN-CROSS FINALE','cross_x',       0.52, 330,  40, 495, 268, 92, {}],
+    ['g29_comet_roll',   '29 · COMET BARREL-ROLL PIERCE', 'corkscrew',     0.50, 465,  85, 485, 280, 86, { spinDir: -1 }],
+    ['g30_storm_z',      '30 · GALE Z-FLASH OVERDRIVE!',  'z_slash',       0.52, 335,  45, 505, 268, 90, {}],
+    ['g31_omni_stinger', '31 · OMNI-THRUST BARRAGE!',     'triple_thrust', 0.46, 485,  25, 490, 278, 82, { spin360: true }],
+    ['g32_excalibur',    '32 · EXCALIBUR METEOR FLIP!',   'frontflip',     0.62, 375, 255, 585, 290, 110, {}],
+
+    // --- B. 12 HIGH-SPEED BOOST DASH ARTS (SHIFT / BOOST + SLASH) ---
+    ['d01_iai',          '⚡ DASH 1 · SONIC IAI-CUT!',     'iaijutsu',      0.38, 520,   0, 425, 270, 80, {}],
+    ['d02_slide',        '⚡ DASH 2 · SLIDING ANKLE-CUT',  'low_sweep',     0.42, 490,   0, 405, 260, 76, {}],
+    ['d03_drill',        '⚡ DASH 3 · CORKSCREW DRILL!',   'corkscrew',     0.46, 540,  45, 465, 282, 84, {}],
+    ['d04_blink_x',      '⚡ DASH 4 · BLINK CROSS-X!',     'cross_x',       0.46, 515,  25, 460, 272, 86, {}],
+    ['d05_flip_slam',    '⚡ DASH 5 · SOMERSAULT SLAM!',   'frontflip',     0.56, 500, 225, 535, 285, 104, {}],
+    ['d06_z_blitz',      '⚡ DASH 6 · BLITZ Z-SLASH!',     'z_slash',       0.48, 525,  30, 485, 275, 88, {}],
+    ['d07_triple_lance', '⚡ DASH 7 · JET TRIPLE LANCE!',  'triple_thrust', 0.44, 545,   0, 455, 282, 74, {}],
+    ['d08_fig8_rush',    '⚡ DASH 8 · FIGURE-8 RUSH WEAVE', 'figure8',       0.48, 500,  20, 470, 272, 88, {}],
+    ['d09_tornado',      '⚡ DASH 9 · CYCLONE BLITZ 360°', 'cyclone',       0.50, 490,  65, 495, 286, 98, {}],
+    ['d10_sky_launch',   '⚡ DASH 10 · RISING DRAGON DASH','rising_dragon', 0.48, 460, 195, 460, 262, 84, {}],
+    ['d11_mach_iai',     '⚡ DASH 11 · MACH FLASH DRAW!',  'iaijutsu',      0.38, 560,   0, 475, 278, 86, { spinDir: -1 }],
+    ['d12_vortex_roll',  '⚡ DASH 12 · TORNADO DRILL 720°','corkscrew',     0.52, 550,  80, 520, 288, 96, { spin720: true }],
+
+    // --- C. 10 DIRECTIONAL SIDE-STEP ORBITAL ARTS (A / D + SLASH) ---
+    ['s01_orbit',        '🌀 SIDE 1 · ORBITAL CRESCENT',   'horiz',         0.42, 270,  35, 385, 248, 74, { sideBoost: 360 }],
+    ['s02_whirl_360',    '🌀 SIDE 2 · VORTEX SPIN 360°',   'cyclone',       0.48, 255,  45, 445, 270, 88, { sideBoost: 380, spinDir: -1 }],
+    ['s03_cross',        '🌀 SIDE 3 · FLANK CROSS-X!',     'cross_x',       0.48, 285,  30, 440, 260, 82, { sideBoost: 355 }],
+    ['s04_barrel',       '🌀 SIDE 4 · EVASIVE BARREL ROLL','corkscrew',     0.46, 300,  70, 435, 265, 80, { sideBoost: 410 }],
+    ['s05_fig8',         '🌀 SIDE 5 · SIDEWING FIGURE-8!', 'figure8',       0.50, 275,  25, 445, 260, 84, { sideBoost: 345 }],
+    ['s06_hook_up',      '🌀 SIDE 6 · HOOKING UPPERCUT',   'rising_dragon', 0.46, 250, 140, 420, 250, 78, { sideBoost: 330 }],
+    ['s07_low_rip',      '🌀 SIDE 7 · SLIDE FLANK SWEEP',  'low_sweep',     0.44, 290,   0, 405, 255, 76, { sideBoost: 375 }],
+    ['s08_z_flank',      '🌀 SIDE 8 · FLANKING Z-CUT!',    'z_slash',       0.48, 295,  35, 460, 264, 86, { sideBoost: 365 }],
+    ['s09_iai_step',     '🌀 SIDE 9 · SIDESTEP IAI FLASH', 'iaijutsu',      0.40, 320,  20, 430, 262, 80, { sideBoost: 390 }],
+    ['s10_triple_flank', '🌀 SIDE 10 · FLANK TRIPLE STAB', 'triple_thrust', 0.46, 340,  15, 440, 270, 74, { sideBoost: 350 }],
+
+    // --- D. 6 RETREATING BACKSTEP COUNTER ARTS (S + SLASH) ---
+    ['b01_moon_backflip','🌙 BACK 1 · BACKFLIP MOON-FANG', 'backflip',      0.52, -265, 175, 435, 252, 82, {}],
+    ['b02_wide_reaper',  '🌙 BACK 2 · RETREATING REAPER',  'horiz',         0.44, -290,  40, 395, 258, 82, {}],
+    ['b03_fade_x',       '🌙 BACK 3 · FADE-AWAY CROSS X!', 'cross_x',       0.48, -270,  55, 445, 260, 84, {}],
+    ['b04_evade_fig8',   '🌙 BACK 4 · COUNTER FIGURE-8!',  'figure8',       0.50, -255,  45, 435, 256, 82, {}],
+    ['b05_counter_stab', '🌙 BACK 5 · RIPOSTE LUNGE STAB', 'triple_thrust', 0.44, +240,  20, 430, 272, 74, {}],
+    ['b06_vault_360',    '🌙 BACK 6 · BACKVAULT CYCLONE!', 'cyclone',       0.52, -245, 130, 470, 276, 92, { spinDir: -1 }],
+
+    // --- E. 8 AERIAL AIR-RAVE & PLUNGE DIVE ARTS (Mid-Air / SPACE + SLASH) ---
+    ['a01_sky_x',        '☁️ AIR 1 · SKY-CROSS X-RAVE!',   'cross_x',       0.44, 285,  75, 425, 254, 80, {}],
+    ['a02_strato_fig8',  '☁️ AIR 2 · STRATO FIGURE-8!',    'figure8',       0.50, 295,  65, 450, 264, 86, {}],
+    ['a03_zero_g_z',     '☁️ AIR 3 · ZERO-G LIGHTNING Z!', 'z_slash',       0.48, 305,  70, 465, 266, 88, {}],
+    ['a04_aero_spiral',  '☁️ AIR 4 · WING-DRILL BARREL!',  'corkscrew',     0.46, 360,  90, 460, 276, 84, {}],
+    ['a05_heli_720',     '☁️ AIR 5 · SKY-VORTEX 720°!',    'cyclone',       0.54, 270,  85, 505, 284, 98, { spin720: true }],
+    ['a06_rising_heavens','☁️ AIR 6 · HEAVENS BACKFLIP!',  'backflip',      0.50, 240, 185, 470, 262, 86, {}],
+    ['a07_aerial_flurry','☁️ AIR 7 · AERIAL TRIPLE THRUST','triple_thrust', 0.44, 355,  55, 455, 276, 78, {}],
+    ['a08_meteor_plunge','☄️ AIR 8 · METEOR PLUNGE DIVE!', 'frontflip',     0.60, 250, -540, 560, 290, 114, { plunge: true }],
+
+    // --- F. 4 SHIELD GUARD RIPOSTE ARTS (RMB / GUARD + SLASH) ---
+    ['sh01_aegis_x',     '🛡️ SHIELD 1 · AEGIS CROSS COUNTER',  'shield_riposte', 0.46, 295,   0, 435, 242, 78, {}],
+    ['sh02_bastion_flip','🛡️ SHIELD 2 · BASTION FLIP CLEAVE!',  'frontflip',      0.56, 320, 175, 495, 260, 92, { shieldBash: true }],
+    ['sh03_fortress_stab','🛡️ SHIELD 3 · FORTRESS TRIPLE STAB!', 'triple_thrust',  0.44, 365,   0, 445, 268, 76, { shieldBash: true }],
+    ['sh04_phalanx_360', '🛡️ SHIELD 4 · PHALANX CYCLONE 360°!',  'cyclone',        0.52, 285,  45, 480, 274, 92, { shieldBash: true }]
+  ];
+
+  for (const [id, tag, tplKey, dur, lunge, hop, dmg, reach, ringR, extra] of specs) {
+    const tpl = _SWORD_FORM_TEMPLATES[tplKey];
+    const obj = { id, tag, ...tpl, dur, lunge, hop, dmg, reach, ringR, ...extra };
+    _PILOT_SWORD_MOVES[id] = obj;
+    if (id.startsWith('sh')) _SHIELD_SWORD_POOL.push(id);
+    else if (id.startsWith('g')) _GROUND_SWORD_CHAIN.push(id);
+    else if (id.startsWith('d')) _DASH_SWORD_POOL.push(id);
+    else if (id.startsWith('s')) _SIDE_SWORD_POOL.push(id);
+    else if (id.startsWith('b')) _BACK_SWORD_POOL.push(id);
+    else if (id.startsWith('a')) _AIR_SWORD_CHAIN.push(id);
+  }
+})();
+
+const _SW_BONE_KEYS = ['pelvis', 'torso', 'head', 'armR', 'forearmR', 'armL', 'forearmL', 'legR', 'shinR', 'legL', 'shinL'];
+
+function _snapshotSwordBoneQuats(c) {
+  const rig = c?.unitCtx?.kinematicRig;
+  if (!rig) return;
+  if (!c._swordStartQuats) c._swordStartQuats = {};
+  for (const k of _SW_BONE_KEYS) {
+    if (rig[k]) {
+      if (!c._swordStartQuats[k]) c._swordStartQuats[k] = new THREE.Quaternion();
+      c._swordStartQuats[k].copy(rig[k].quaternion);
+    }
+  }
+}
+
+function _applyInertialBoneEuler(bone, startQ, blendIn, ex, ey, ez) {
+  if (!bone) return;
+  _SW_EULER.set(ex, ey, ez, 'XYZ');
+  _SW_TGT_Q.setFromEuler(_SW_EULER);
+  if (startQ && blendIn < 0.999) {
+    bone.quaternion.copy(startQ).slerp(_SW_TGT_Q, blendIn);
+  } else {
+    bone.quaternion.copy(_SW_TGT_Q);
+  }
+}
+
+function _sampleMultiWaypoints(pts, p, compIdx) {
+  const n = pts.length;
+  if (n <= 1) return pts[0] ? pts[0][compIdx] : 0;
+  const scaled = Math.max(0, Math.min(n - 1, p * (n - 1)));
+  const i0 = Math.min(n - 2, Math.floor(scaled));
+  const localT = scaled - i0;
+  // Smooth Cubic Bezier whip acceleration during strike segments, smooth settle on final follow-through
+  const eased = (i0 === n - 2)
+    ? _evalCubicBezier(localT, 0.22, 1.0, 0.36, 1.0)
+    : _evalCubicBezier(localT, 0.28, 0.92, 0.36, 1.0);
+  const v0 = pts[i0][compIdx];
+  const v1 = pts[i0 + 1][compIdx];
+  return v0 + (v1 - v0) * eased;
+}
 
 function _triggerPilotSwordStrike(c, camDir, hs) {
   const now = performance.now();
+  _snapshotSwordBoneQuats(c);
+  if (!c._swordSpring) c._swordSpring = { p: 0, v: 0, t: 0, k: 240, c: 16 };
+  c._swordSpring.v += 5.4;
+  c._swordRecoverTimer = 0;
+
   const supportY = Number.isFinite(c.supportGroundY) ? c.supportGroundY : 0;
   const isAirborne = !battleEngine.noFlyMode && (c.y > supportY + 26);
   const hSpd = Math.hypot(c.vx || 0, c.vz || 0);
   const keys = pilotEngine.keys || {};
   const codes = pilotEngine.codes || {};
-  const inFwd = ((codes.KeyW || codes.ArrowUp || keys.w || keys.arrowup) ? 1 : 0) - ((codes.KeyS || codes.ArrowDown || keys.s || keys.arrowdown) ? 1 : 0);
-  const inRight = ((codes.KeyD || codes.ArrowRight || keys.d || keys.arrowright) ? 1 : 0) - ((codes.KeyA || codes.ArrowLeft || keys.a || keys.arrowleft) ? 1 : 0);
-  const isSprint = Boolean(codes.ShiftLeft || codes.ShiftRight || keys.shift || pilotEngine.touchSprint) || hSpd > 255;
+  const inFwd = ((codes.KeyW || codes.ArrowUp || keys.w || keys.arrowup) ? 1 : 0)
+    - ((codes.KeyS || codes.ArrowDown || keys.s || keys.arrowdown) ? 1 : 0)
+    - (pilotEngine.stickY || 0);
+  const inRight = ((codes.KeyD || codes.ArrowRight || keys.d || keys.arrowright) ? 1 : 0)
+    - ((codes.KeyA || codes.ArrowLeft || keys.a || keys.arrowleft) ? 1 : 0)
+    + (pilotEngine.stickX || 0);
+  const isSprint = Boolean(codes.ShiftLeft || codes.ShiftRight || keys.shift || pilotEngine.touchSprint || pilotEngine.stickSprint) || hSpd > 265;
   const isShieldBash = Boolean((pilotEngine.mouseDownR || pilotEngine.touchAds) && c.hasShield);
-  const comboOpen = (now - (c.pilotMeleeLastAt || 0)) < 1550;
+  const comboOpen = (now - (c.pilotMeleeLastAt || 0)) < 1750;
 
-  let moveKey = 'kesa_giri';
+  let moveKey = _GROUND_SWORD_CHAIN[0];
   if (isShieldBash) {
-    moveKey = 'shield_riposte';
-    c.pilotMeleeCombo = 0;
+    const si = (c._shieldSlashIdx = ((c._shieldSlashIdx || 0) + 1) % _SHIELD_SWORD_POOL.length);
+    moveKey = _SHIELD_SWORD_POOL[si];
   } else if (isAirborne) {
-    const airStep = comboOpen ? ((c.pilotAirMeleeStep || 0) % 3) : 0;
-    moveKey = (inFwd < 0 || airStep === 2) ? 'air_plunge' : (airStep === 1 ? 'cyclone_360' : 'air_rave');
-    c.pilotAirMeleeStep = (airStep + 1) % 3;
-  } else if (isSprint && inFwd >= 0 && !comboOpen) {
-    moveKey = (c._dashSlashFlip = !c._dashSlashFlip) ? 'dash_iai' : 'dash_slide';
-    c.pilotMeleeCombo = 1;
-  } else if (Math.abs(inRight) > 0 && inFwd === 0 && !comboOpen) {
-    moveKey = 'side_crescent';
-    c.pilotMeleeSideDir = Math.sign(inRight);
-    c.pilotMeleeCombo = 1;
-  } else if (inFwd < 0 && !comboOpen) {
-    moveKey = 'backstep_fang';
-    c.pilotMeleeCombo = 1;
+    const airStep = comboOpen ? ((c.pilotAirMeleeStep || 0) % _AIR_SWORD_CHAIN.length) : 0;
+    moveKey = (inFwd < -0.35) ? 'a08_meteor_plunge' : _AIR_SWORD_CHAIN[airStep];
+    c.pilotAirMeleeStep = (airStep + 1) % _AIR_SWORD_CHAIN.length;
+  } else if (isSprint && inFwd >= -0.15 && !comboOpen) {
+    const di = (c._dashSlashIdx || 0) % _DASH_SWORD_POOL.length;
+    c._dashSlashIdx = (di + 1) % _DASH_SWORD_POOL.length;
+    moveKey = _DASH_SWORD_POOL[di];
+    c.pilotMeleeCombo = ((c.pilotMeleeCombo || 1) % _GROUND_SWORD_CHAIN.length);
+  } else if (Math.abs(inRight) > 0.35 && Math.abs(inFwd) < 0.35 && !comboOpen) {
+    const li = (c._sideSlashIdx || 0) % _SIDE_SWORD_POOL.length;
+    c._sideSlashIdx = (li + 1) % _SIDE_SWORD_POOL.length;
+    moveKey = _SIDE_SWORD_POOL[li];
+    c.pilotMeleeSideDir = Math.sign(inRight) || 1;
+    c.pilotMeleeCombo = ((c.pilotMeleeCombo || 1) % _GROUND_SWORD_CHAIN.length);
+  } else if (inFwd < -0.35 && !comboOpen) {
+    const bi = (c._backSlashIdx || 0) % _BACK_SWORD_POOL.length;
+    c._backSlashIdx = (bi + 1) % _BACK_SWORD_POOL.length;
+    moveKey = _BACK_SWORD_POOL[bi];
+    c.pilotMeleeCombo = ((c.pilotMeleeCombo || 1) % _GROUND_SWORD_CHAIN.length);
   } else {
-    const idx = comboOpen ? ((c.pilotMeleeCombo || 0) % _GROUND_SWORD_CHAIN.length) : 0;
+    // Advance smoothly across ALL 32 Ground Arts without ever looping the same opener!
+    const idx = (c.pilotMeleeCombo || 0) % _GROUND_SWORD_CHAIN.length;
     moveKey = _GROUND_SWORD_CHAIN[idx];
     c.pilotMeleeCombo = (idx + 1) % _GROUND_SWORD_CHAIN.length;
   }
 
-  const move = _PILOT_SWORD_MOVES[moveKey] || _PILOT_SWORD_MOVES.kesa_giri;
+  const move = _PILOT_SWORD_MOVES[moveKey] || _PILOT_SWORD_MOVES[_GROUND_SWORD_CHAIN[0]];
   c.pilotMeleeLastAt = now;
   c.pilotMeleeMoveKey = moveKey;
   c.pilotMeleeMove = move;
   c.pilotMeleeSwingDur = move.dur;
   c.pilotMeleeSwingTimer = move.dur;
-  c.pilotMeleeSpin360 = Boolean(move.spin360);
+  c.pilotMeleeSpin360 = Boolean(move.spin360 || move.spin720);
   c.pilotPlungeActive = Boolean(move.plunge);
   c.meleeTimer = move.dur;
 
@@ -32820,21 +33612,21 @@ function _triggerPilotSwordStrike(c, camDir, hs) {
   if (move.hop > 0 && !battleEngine.noFlyMode) c.vy = Math.max(c.vy || 0, move.hop);
   else if (move.hop < 0 && !battleEngine.noFlyMode) c.vy = move.hop;
 
-  // Drive real full-body Mixamo sword motion so legs/hips/shoulders engage with zero stiff idle bleed!
   if (c.animCtrl) {
     c.animCtrl._oneShotUntil = 0;
-    const mixOk = window.__mixamoCatalog?.playByStyle?.(c, 'melee_sword', move.mix, 0.06, { oneShot: true, fullBody: true, weight: 0.92 });
-    if (!mixOk) c.animCtrl.playOneShot?.('Sword_Light_Combo', 0.92);
+    const mixOk = window.__mixamoCatalog?.playByStyle?.(c, 'melee_sword', move.mix, 0.12, { oneShot: true, fullBody: true, weight: 0.90 });
+    if (!mixOk) c.animCtrl.playOneShot?.('Sword_Light_Combo', 0.90);
   }
   if (typeof battleAudio !== 'undefined') battleAudio?.playMeleeSlash?.();
   const trail = battleEngine.vfx?.swordTrails?.[c.idx];
-  if (trail) { trail.count = 0; trail.activeTimer = move.dur + 0.10; }
+  if (trail) { trail.count = 0; trail.activeTimer = move.dur + 0.08; }
 
   const slashPos = new THREE.Vector3(c.x + sy * 92 * hs, c.y + 114 * hs, c.z + cy * 92 * hs);
-  const isFinisher = Boolean(move.spin360 || move.plunge || move.isCrossX || moveKey === 'valkyrie_slam');
+  const isFinisher = Boolean(move.spin360 || move.spin720 || move.frontFlip360 || move.backFlip360 || move.plunge || move.vfxShape === 'triple' || move.vfxShape === 'zcut');
   const saberHex = isFinisher ? 0xffd166 : (move.shieldBash ? 0x38bdf8 : (c.id === 'enemy_sazabi' ? 0x10b981 : (c.id === 'enemy_gouf' ? 0x38bdf8 : 0xff3d8b)));
-  _spawnPilotSlashArc(slashPos, pilotEngine.aimYaw, pilotEngine.aimPitch, move.tilt || 0, move.ringR * 1.15 * hs, saberHex, {
-    dur: 0.26, isCrossX: move.isCrossX, isThrust: move.isThrust, spin360: move.spin360, spinDir: move.spinDir || 1
+  c._pilotSwordHex = saberHex;
+  _spawnPilotSlashArc(slashPos, pilotEngine.aimYaw, pilotEngine.aimPitch, move.tilt || 0, move.ringR * 1.06 * hs, saberHex, {
+    dur: 0.25, vfxShape: move.vfxShape, spin360: move.spin360, spin720: move.spin720, spinDir: move.spinDir || 1
   });
   _spawnShockRing?.(slashPos, move.ringR * hs, saberHex);
   _spawnSparks?.(slashPos, isFinisher ? 28 : 16, camDir, isFinisher ? 1.4 : 1.12);
@@ -32844,6 +33636,7 @@ function _triggerPilotSwordStrike(c, camDir, hs) {
   for (const opp of (battleEngine.combatants || [])) {
     if (!opp || !opp.alive || opp === c) continue;
     if (Math.hypot(opp.x - c.x, opp.z - c.z) <= move.reach && Math.abs(opp.y - c.y) <= 165) {
+      c._swordSpring.v -= 7.5;
       if (typeof _applyCombatHit === 'function') {
         _applyCombatHit(c, opp, move.dmg, 24 + (isFinisher ? 14 : 0), new THREE.Vector3(opp.x, opp.y + 96, opp.z), { explosionScale: isFinisher ? 1.5 : 1.12, isMelee: true });
       }
@@ -32855,96 +33648,111 @@ function _triggerPilotSwordStrike(c, camDir, hs) {
 function _updatePilotSwordPose(c, rig, dt) {
   _tickPilotSlashArcs(dt);
   const supportY = Number.isFinite(c.supportGroundY) ? c.supportGroundY : 0;
-  // Meteor Plunge Dive ground-impact crater shockwave!
   if (c.pilotPlungeActive && c.y <= supportY + 10) {
     c.pilotPlungeActive = false;
     const hs = c.unitCtx?.heightScale || 1.0;
     const imp = new THREE.Vector3(c.x, supportY + 8, c.z);
-    _spawnShockRing?.(imp, 128 * hs, 0xffd166);
-    _spawnShockRing?.(imp, 84 * hs, 0xff3d8b);
-    _spawnSparks?.(imp, 34, new THREE.Vector3(0, 1, 0), 1.6);
+    _spawnShockRing?.(imp, 134 * hs, 0xffd166);
+    _spawnShockRing?.(imp, 88 * hs, 0xff3d8b);
+    _spawnSparks?.(imp, 36, new THREE.Vector3(0, 1, 0), 1.65);
     _spawnSmoke?.(imp, 6, 1.8);
     for (const opp of (battleEngine.combatants || [])) {
       if (!opp || !opp.alive || opp === c) continue;
-      if (Math.hypot(opp.x - c.x, opp.z - c.z) <= 265 && Math.abs(opp.y - c.y) <= 130) {
-        _applyCombatHit?.(c, opp, 420, 36, new THREE.Vector3(opp.x, opp.y + 84, opp.z), { explosionScale: 1.65, isMelee: true });
+      if (Math.hypot(opp.x - c.x, opp.z - c.z) <= 275 && Math.abs(opp.y - c.y) <= 135) {
+        _applyCombatHit?.(c, opp, 430, 36, new THREE.Vector3(opp.x, opp.y + 84, opp.z), { explosionScale: 1.7, isMelee: true });
         _triggerPilotHitmarker?.();
       }
     }
   }
-  if (!rig || !c.pilotMeleeSwingTimer || c.pilotMeleeSwingTimer <= 0) return false;
+
+  const swinging = Boolean(rig && c.pilotMeleeSwingTimer && c.pilotMeleeSwingTimer > 0);
+  if (!swinging) {
+    _updatePilotBladeRibbon(c, dt, false, c._pilotSwordHex);
+    if (rig && c._swordRecoverTimer && c._swordRecoverTimer > 0 && c._swordEndQuats) {
+      c._swordRecoverTimer = Math.max(0, c._swordRecoverTimer - dt);
+      const u = 1.0 - (c._swordRecoverTimer / 0.24);
+      const ease = _evalCubicBezier(u, 0.25, 0.1, 0.25, 1.0);
+      for (const k of ['pelvis', 'torso', 'head', 'armR', 'forearmR', 'armL', 'forearmL']) {
+        if (rig[k] && c._swordEndQuats[k]) {
+          _SW_TGT_Q.copy(rig[k].quaternion);
+          rig[k].quaternion.copy(c._swordEndQuats[k]).slerp(_SW_TGT_Q, ease);
+        }
+      }
+    }
+    return false;
+  }
 
   c.pilotMeleeSwingTimer = Math.max(0, c.pilotMeleeSwingTimer - dt);
-  const move = c.pilotMeleeMove || _PILOT_SWORD_MOVES.kesa_giri;
-  const dur = c.pilotMeleeSwingDur || move.dur || 0.46;
+  const move = c.pilotMeleeMove || _PILOT_SWORD_MOVES[_GROUND_SWORD_CHAIN[0]];
+  const dur = c.pilotMeleeSwingDur || move.dur || 0.44;
   const p = 1.0 - (c.pilotMeleeSwingTimer / dur);
 
-  // Staggered 3-Phase Kinetic Chain: Anticipation Coil (0..0.22) -> Whip-Snap Slash (0.22..0.56) -> Follow-Through (0.56..1.0)
-  const evalChain = (phase, wV, sV, fV) => {
-    const q = Math.max(0, Math.min(1, phase));
-    if (q < 0.22) {
-      const u = q / 0.22;
-      const ease = u * u * (3 - 2 * u);
-      return wV * ease;
-    }
-    if (q < 0.56) {
-      const u = (q - 0.22) / 0.34;
-      const snap = 1.0 - Math.pow(1.0 - u, 3.3);
-      return wV + (sV - wV) * snap;
-    }
-    const u = (q - 0.56) / 0.44;
-    const settle = 1.0 - Math.pow(1.0 - u, 2.2);
-    return sV + (fV - sV) * settle;
-  };
+  const blendIn = p < 0.16 ? _evalCubicBezier(p / 0.16, 0.25, 0.1, 0.25, 1.0) : 1.0;
+  const springOff = c._swordSpring ? _stepPilotSpring(c._swordSpring, dt) * 0.055 : 0;
 
-  const w = move.w, s = move.s, f = move.f;
+  const pts = move.pts;
+  const sq = c._swordStartQuats || {};
   const rs = rig.rSign || -1;
-  // Pelvis leads (-0.04), Torso follows (0), Shoulder whips (+0.03), Forearm/Wrist snaps (+0.06)!
-  const pelYaw  = evalChain(p + 0.04, w[0], s[0], f[0]);
-  const torYaw  = evalChain(p + 0.01, w[1], s[1], f[1]);
-  const torPit  = evalChain(p,        w[2], s[2], f[2]);
-  const armX    = evalChain(p - 0.02, w[3], s[3], f[3]);
-  const armY    = evalChain(p - 0.03, w[4], s[4], f[4]);
-  const armZ    = evalChain(p - 0.03, w[5], s[5], f[5]);
-  const foreX   = evalChain(p - 0.05, w[6], s[6], f[6]);
-  const crouch  = evalChain(p + 0.02, w[7], s[7], f[7]);
+  // Staggered multi-waypoint kinetic chain across Pelvis -> Torso -> Shoulder -> Wrist
+  const pelYaw = _sampleMultiWaypoints(pts, Math.min(1, p + 0.03), 0);
+  const torYaw = _sampleMultiWaypoints(pts, Math.min(1, p + 0.01), 1);
+  const torPit = _sampleMultiWaypoints(pts, p, 2) + springOff * 0.35;
+  const armX   = _sampleMultiWaypoints(pts, Math.max(0, p - 0.02), 3) + springOff;
+  const armY   = _sampleMultiWaypoints(pts, Math.max(0, p - 0.03), 4);
+  const armZ   = _sampleMultiWaypoints(pts, Math.max(0, p - 0.03), 5);
+  const foreX  = _sampleMultiWaypoints(pts, Math.max(0, p - 0.05), 6) + springOff * 0.6;
+  const crouch = _sampleMultiWaypoints(pts, Math.min(1, p + 0.02), 7);
 
-  if (move.spin360) {
-    c.unitCtx.holder.rotation.y = c.yaw + (1.0 - Math.pow(1.0 - Math.min(1, p * 1.12), 2.4)) * Math.PI * 2.0;
+  // Full-body Acrobatic Spins, 360 Frontflips, 360 Backflips, & Corkscrew Barrel Rolls!
+  const acEase = _evalCubicBezier(Math.min(1, p * 1.12), 0.18, 0.94, 0.34, 1.0);
+  if (move.spin720) {
+    c.unitCtx.holder.rotation.y = c.yaw + (move.spinDir || 1) * acEase * Math.PI * 4.0;
+  } else if (move.spin360) {
+    c.unitCtx.holder.rotation.y = c.yaw + (move.spinDir || 1) * acEase * Math.PI * 2.0;
   }
-  if (rig.pelvis) {
-    rig.pelvis.rotation.set(torPit * 0.42, pelYaw, -pelYaw * 0.16);
+  if (move.frontFlip360) {
+    c.unitCtx.holder.rotation.x = acEase * Math.PI * 2.0;
+  } else if (move.backFlip360) {
+    c.unitCtx.holder.rotation.x = -acEase * Math.PI * 2.0;
+  } else if (move.barrelRoll360) {
+    c.unitCtx.holder.rotation.z = (move.spinDir || 1) * acEase * Math.PI * 2.0;
   }
-  if (rig.torso) {
-    rig.torso.rotation.set(torPit, torYaw, -torYaw * 0.14);
-  }
-  if (rig.head) {
-    rig.head.rotation.set(-torPit * 0.45, -(pelYaw + torYaw) * 0.45, 0);
-  }
-  if (rig.armR) {
-    rig.armR.rotation.set(armX, armY, armZ);
-  }
-  if (rig.forearmR) {
-    rig.forearmR.rotation.set(foreX, 0, 0);
-  }
+
+  _applyInertialBoneEuler(rig.pelvis,   sq.pelvis,   blendIn, torPit * 0.42, pelYaw, -pelYaw * 0.16);
+  _applyInertialBoneEuler(rig.torso,    sq.torso,    blendIn, torPit, torYaw, -torYaw * 0.14);
+  _applyInertialBoneEuler(rig.head,     sq.head,     blendIn, -torPit * 0.45, -(pelYaw + torYaw) * 0.45, 0);
+  _applyInertialBoneEuler(rig.armR,     sq.armR,     blendIn, armX, armY, armZ);
+  _applyInertialBoneEuler(rig.forearmR, sq.forearmR, blendIn, foreX, 0, 0);
   if (rig.armL) {
     if (move.shieldBash) {
-      const bashE = evalChain(p + 0.02, -0.35, -1.62, -1.05);
-      rig.armL.rotation.set(bashE, -0.38 * rs, 0.18 * rs);
-      if (rig.forearmL) rig.forearmL.rotation.set(-0.22, 0, 0);
+      const bashE = _evalCubicBezier(Math.min(1, p * 1.5), 0.18, 0.96, 0.32, 1.0) * -1.45 - 0.25;
+      _applyInertialBoneEuler(rig.armL, sq.armL, blendIn, bashE, -0.38 * rs, 0.18 * rs);
+      _applyInertialBoneEuler(rig.forearmL, sq.forearmL, blendIn, -0.22, 0, 0);
     } else {
-      // Dynamic athletic off-hand counterweight opposing torso whip!
-      rig.armL.rotation.set(-0.55 - torYaw * 0.65, -0.25 * rs - torYaw * 0.4, (0.28 + Math.abs(torYaw) * 0.45) * rs);
-      if (rig.forearmL) rig.forearmL.rotation.set(-0.68, 0, 0);
+      _applyInertialBoneEuler(rig.armL, sq.armL, blendIn, -0.55 - torYaw * 0.65, -0.25 * rs - torYaw * 0.4, (0.28 + Math.abs(torYaw) * 0.45) * rs);
+      _applyInertialBoneEuler(rig.forearmL, sq.forearmL, blendIn, -0.68, 0, 0);
     }
   }
   if (rig.legR && rig.shinR && rig.legL && rig.shinL) {
-    rig.legR.rotation.set(-crouch * 0.78 - pelYaw * 0.35, 0, -0.08);
-    rig.shinR.rotation.set(Math.max(0.18, crouch * 1.45), 0, 0);
-    rig.legL.rotation.set(crouch * 0.38 + pelYaw * 0.35, 0, 0.08);
-    rig.shinL.rotation.set(Math.max(0.18, crouch * 0.85), 0, 0);
+    _applyInertialBoneEuler(rig.legR,  sq.legR,  blendIn, -crouch * 0.78 - pelYaw * 0.35, 0, -0.08);
+    _applyInertialBoneEuler(rig.shinR, sq.shinR, blendIn, Math.max(0.18, crouch * 1.45), 0, 0);
+    _applyInertialBoneEuler(rig.legL,  sq.legL,  blendIn, crouch * 0.38 + pelYaw * 0.35, 0, 0.08);
+    _applyInertialBoneEuler(rig.shinL, sq.shinL, blendIn, Math.max(0.18, crouch * 0.85), 0, 0);
   }
   c.unitCtx.holder.updateMatrixWorld(true);
+  _updatePilotBladeRibbon(c, dt, p >= 0.10 && p <= 0.86, c._pilotSwordHex);
+
+  if (c.pilotMeleeSwingTimer <= 0.001) {
+    c._swordRecoverTimer = 0.24;
+    c.unitCtx.holder.rotation.set(c.bodyPitch || 0, c.yaw, 0, 'YXZ');
+    if (!c._swordEndQuats) c._swordEndQuats = {};
+    for (const k of ['pelvis', 'torso', 'head', 'armR', 'forearmR', 'armL', 'forearmL']) {
+      if (rig[k]) {
+        if (!c._swordEndQuats[k]) c._swordEndQuats[k] = new THREE.Quaternion();
+        c._swordEndQuats[k].copy(rig[k].quaternion);
+      }
+    }
+  }
   return true;
 }
 // =========================================================================
@@ -33157,7 +33965,7 @@ const pilotP2P = {
         const invBtn = document.getElementById('btn-pilot-hud-invite');
         if (invBtn) {
           invBtn.style.display = 'inline-block';
-          invBtn.textContent = `🌐 INVITE (${rc})`;
+          invBtn.textContent = window.innerWidth <= 960 ? '🌐 INV' : `🌐 INVITE (${rc})`;
         }
         break;
       } catch (_) { /* Try next adapter */ }
@@ -33525,8 +34333,11 @@ window.pilotP2P = pilotP2P;
           batBtn.textContent = isRecording ? `⏹ STOP (${elapsedStr})` : '⏺ REC MP4';
         }
         if (pilotBtn) {
+          const compact = window.innerWidth <= 960;
           pilotBtn.classList.toggle('recording', isRecording);
-          pilotBtn.textContent = isRecording ? `⏹ REC ${elapsedStr}` : '⏺ [R] REC MP4';
+          pilotBtn.textContent = isRecording
+            ? (compact ? `⏹ ${elapsedStr}` : `⏹ REC ${elapsedStr}`)
+            : (compact ? '⏺ REC' : '⏺ [R] REC MP4');
         }
         if (pill) pill.classList.toggle('visible', isRecording);
         if (timerEl) timerEl.textContent = `MP4 ${recMode === 'screen' ? 'FULL' : '3D'} ${elapsedStr}`;
@@ -34029,9 +34840,18 @@ async function captureFullscreenWallpaper() {
     const ts = `${now.getFullYear()}${pad2(now.getMonth() + 1)}${pad2(now.getDate())}_${pad2(now.getHours())}${pad2(now.getMinutes())}${pad2(now.getSeconds())}`;
     const fileName = `Mecha_Wallpaper_${safeUnit}_${targetW}x${targetH}_${ts}.png`;
 
-    // 4. Instant Download (or Native Share Sheet on Mobile for Direct "Use as Wallpaper")
+    // 4. Schedule HUD restoration immediately after frame capture (never blocked by OS Share sheet!)
+    const finishRestore = () => {
+      document.body.classList.remove('wallpaper-capture-clean');
+      if (!inBattle && !wasAllHidden && state.menus.allHidden) toggleAllMenus();
+      isCapturingWallpaper = false;
+    };
+    setTimeout(finishRestore, 700);
+
+    // 5. Instant Download (or Native Share Sheet on Mobile touch devices)
     let sharedOnMobile = false;
-    if (isMobileViewport() && navigator.share && navigator.canShare) {
+    const isRealMobileTouch = isMobileViewport() && /Android|iPhone|iPad|iPod|Mobile/i.test(navigator.userAgent) && !navigator.webdriver;
+    if (isRealMobileTouch && navigator.share && navigator.canShare) {
       try {
         const resp = await fetch(dataUrl);
         const blob = await resp.blob();
@@ -34060,17 +34880,14 @@ async function captureFullscreenWallpaper() {
       link.remove();
     }
 
-    // 5. Smoothly Restore HUD after Brief Full-Screen Preview Moment
     setTimeout(() => {
-      document.body.classList.remove('wallpaper-capture-clean');
-      if (!inBattle && !wasAllHidden && state.menus.allHidden) toggleAllMenus();
+      finishRestore();
       showToast(
         sharedOnMobile
           ? `📸 Wallpaper Ready (${targetW}×${targetH})!`
           : `📸 ${inBattle ? 'Battle ' : ''}Wallpaper Saved (${targetW}×${targetH})!`,
         true
       );
-      isCapturingWallpaper = false;
     }, 700);
   } catch (err) {
     console.error('Wallpaper capture failed:', err);
@@ -34084,6 +34901,10 @@ async function captureFullscreenWallpaper() {
 document.getElementById('btn-wallpaper-shot')?.addEventListener('click', captureFullscreenWallpaper);
 document.getElementById('btn-dock-wallpaper')?.addEventListener('click', captureFullscreenWallpaper);
 document.getElementById('btn-battle-wallpaper')?.addEventListener('click', captureFullscreenWallpaper);
+document.getElementById('btn-pilot-wallpaper')?.addEventListener('click', (e) => {
+  e.currentTarget?.blur?.();
+  captureFullscreenWallpaper();
+});
 window.addEventListener('keydown', (e) => {
   if (state.pilotMode) return;
   if (document.activeElement && ['INPUT', 'SELECT', 'TEXTAREA'].includes(document.activeElement.tagName)) return;
@@ -34886,6 +35707,7 @@ function animate() {
   if (!state.pilotMode || window.pilotEngine?._spectatingAfterKo) controls.update();
   if (state.showCallouts && !state.battleMode) updateCalloutLeaders(false);
   if (typeof updateLineupLabelPositions === 'function') updateLineupLabelPositions();
+  if (typeof _updatePilotEnemyBars === 'function') _updatePilotEnemyBars();
   if (typeof applyBattleCameraShakeBeforeRender === 'function') applyBattleCameraShakeBeforeRender();
   renderActiveFrame();
   if (typeof restoreBattleCameraShakeAfterRender === 'function') restoreBattleCameraShakeAfterRender();
