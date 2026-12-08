@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Algorithms with predictions",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261208_110215_algorithms_with_predictions",
+    "source_file": "main",
+    "timestamp": "2026-12-08T11:02:40.919232+00:00",
+    "dir_name": "20261208_110215_algorithms_with_predictions"
+  },
+  {
+    "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261208_090111_stratumengine__evolution_of_de",
+    "source_file": "main",
+    "timestamp": "2026-12-08T09:01:28.460394+00:00",
+    "dir_name": "20261208_090111_stratumengine__evolution_of_de"
+  },
+  {
     "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
     "language": "Python",
     "folder": "python",
@@ -64,17 +86,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T23:02:51.468806+00:00",
     "dir_name": "20261207_230230_sprint__scalable_private_retri"
-  },
-  {
-    "topic": "Algorithms with predictions",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261207_200218_algorithms_with_predictions",
-    "source_file": "main",
-    "timestamp": "2026-12-07T20:02:34.539585+00:00",
-    "dir_name": "20261207_200218_algorithms_with_predictions"
   },
   {
     "topic": "A Dynamic Adaptive Framework for Practical Byzantine Fault Tolerance Consensus Protocol",
@@ -724,17 +735,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T02:02:58.802489+00:00",
     "dir_name": "20261202_020235_a_novel_edge_cache-based_priva"
-  },
-  {
-    "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261201_230248_stratumengine__evolution_of_de",
-    "source_file": "main",
-    "timestamp": "2026-12-01T23:03:23.353920+00:00",
-    "dir_name": "20261201_230248_stratumengine__evolution_of_de"
   },
   {
     "topic": "Edge-Colored Clustering with Soft-Penalized Node Deletions",
