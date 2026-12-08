@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261208_200254_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-08T20:03:32.436252+00:00",
+    "dir_name": "20261208_200254_distributed_snapshots__determi"
+  },
+  {
     "topic": "Adaptive Radix Tree (ART) Prefix-Compressed In-Memory Index",
     "language": "Zig",
     "folder": "zig",
@@ -97,17 +108,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T02:02:50.096628+00:00",
     "dir_name": "20261208_020215_efficient_cache_attacks_on_aes"
-  },
-  {
-    "topic": "Distributed snapshots: determining global states of distributed systems",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261208_010137_distributed_snapshots__determi",
-    "source_file": "main",
-    "timestamp": "2026-12-08T01:01:57.734195+00:00",
-    "dir_name": "20261208_010137_distributed_snapshots__determi"
   },
   {
     "topic": "SPRINT: Scalable Private Retrieval with Indexed Neighbor Trees",
