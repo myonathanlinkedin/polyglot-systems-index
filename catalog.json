@@ -1,5 +1,27 @@
 [
   {
+    "topic": "HEALPix: A Framework for High\u2010Resolution Discretization and Fast Analysis of Data Distributed",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261209_010143_healpix__a_framework_for_highr",
+    "source_file": "main",
+    "timestamp": "2026-12-09T01:02:00.780908+00:00",
+    "dir_name": "20261209_010143_healpix__a_framework_for_highr"
+  },
+  {
+    "topic": "Better reporting of interventions: template for intervention description and replication",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261208_230237_better_reporting_of_interventi",
+    "source_file": "main",
+    "timestamp": "2026-12-08T23:02:57.818635+00:00",
+    "dir_name": "20261208_230237_better_reporting_of_interventi"
+  },
+  {
     "topic": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
     "language": "PHP",
     "folder": "php",
@@ -451,17 +473,6 @@
     "dir_name": "20261205_090124_federated_database_systems_for"
   },
   {
-    "topic": "HEALPix: A Framework for High\u2010Resolution Discretization and Fast Analysis of Data Distributed",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261205_080410_healpix__a_framework_for_highr",
-    "source_file": "main",
-    "timestamp": "2026-12-05T08:04:46.997961+00:00",
-    "dir_name": "20261205_080410_healpix__a_framework_for_highr"
-  },
-  {
     "topic": "Concurrent updates to pages with fixed-size rows using lock-free algorithms",
     "language": "Zig",
     "folder": "zig",
@@ -746,17 +757,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T05:02:33.949986+00:00",
     "dir_name": "20261202_050218_rrr-smr__reduce__reuse__recycl"
-  },
-  {
-    "topic": "Better reporting of interventions: template for intervention description and replication",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261202_050123_better_reporting_of_interventi",
-    "source_file": "main",
-    "timestamp": "2026-12-02T05:01:38.494230+00:00",
-    "dir_name": "20261202_050123_better_reporting_of_interventi"
   },
   {
     "topic": "A Novel Edge Cache-Based Private Set Intersection Protocol via Lightweight Oblivious PRF",
