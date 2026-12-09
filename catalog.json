@@ -1,5 +1,16 @@
 [
   {
+    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261209_090128_jiujitsu__removing_gadgets_wit",
+    "source_file": "main",
+    "timestamp": "2026-12-09T09:01:49.685585+00:00",
+    "dir_name": "20261209_090128_jiujitsu__removing_gadgets_wit"
+  },
+  {
     "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
     "language": "PHP",
     "folder": "php",
@@ -229,17 +240,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T14:02:48.175516+00:00",
     "dir_name": "20261207_140232_diffusion_probabilistic_model"
-  },
-  {
-    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261207_130123_jiujitsu__removing_gadgets_wit",
-    "source_file": "main",
-    "timestamp": "2026-12-07T13:01:44.706037+00:00",
-    "dir_name": "20261207_130123_jiujitsu__removing_gadgets_wit"
   },
   {
     "topic": "The solution of shortest path and critical path in directed graph",
