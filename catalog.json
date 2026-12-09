@@ -1,5 +1,16 @@
 [
   {
+    "topic": "TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261209_050121_tt-et__complexity_of_jointly_s",
+    "source_file": "main",
+    "timestamp": "2026-12-09T05:01:40.853336+00:00",
+    "dir_name": "20261209_050121_tt-et__complexity_of_jointly_s"
+  },
+  {
     "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
     "language": "Zig",
     "folder": "zig",
