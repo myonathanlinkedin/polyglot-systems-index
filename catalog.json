@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Rearchitecting the KV Cache for On-CPU LLM Serving",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261209_170128_rearchitecting_the_kv_cache_fo",
+    "source_file": "main",
+    "timestamp": "2026-12-09T17:02:02.041691+00:00",
+    "dir_name": "20261209_170128_rearchitecting_the_kv_cache_fo"
+  },
+  {
     "topic": "Sampling-based algorithms for optimal motion planning",
     "language": "Haskell",
     "folder": "haskell",
