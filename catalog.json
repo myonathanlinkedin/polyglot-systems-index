@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261209_080251_a_class_of_in-place_linear_tra",
+    "source_file": "main",
+    "timestamp": "2026-12-09T08:03:08.301926+00:00",
+    "dir_name": "20261209_080251_a_class_of_in-place_linear_tra"
+  },
+  {
     "topic": "The ethics of algorithms: Mapping the debate",
     "language": "PHP",
     "folder": "php",
