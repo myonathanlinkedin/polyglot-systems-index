@@ -1,5 +1,16 @@
 [
   {
+    "topic": "The ethics of algorithms: Mapping the debate",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261209_050239_the_ethics_of_algorithms__mapp",
+    "source_file": "main",
+    "timestamp": "2026-12-09T05:02:55.476879+00:00",
+    "dir_name": "20261209_050239_the_ethics_of_algorithms__mapp"
+  },
+  {
     "topic": "TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single",
     "language": "PHP",
     "folder": "php",
