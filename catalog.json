@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Metall: A persistent memory allocator for data-centric analytics",
-    "language": "C",
-    "folder": "c",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261209_130135_metall__a_persistent_memory_al",
-    "source_file": "main",
-    "timestamp": "2026-12-09T13:01:54.597654+00:00",
-    "dir_name": "20261209_130135_metall__a_persistent_memory_al"
-  },
-  {
     "topic": "XnYGZip: GPU-Native Spatial Coding for Error-Bounded Point Cloud Compression",
     "language": "C++",
     "folder": "cpp",
