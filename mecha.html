@@ -1771,14 +1771,112 @@ margin-bottom: 12px;
 flex-shrink: 0;
 }
 
+.loadout-scope-row {
+display: grid;
+grid-template-columns: 1fr 1fr;
+gap: 6px;
+flex: 1 1 100%;
+width: 100%;
+}
+
+.loadout-scope-btn {
+display: flex;
+align-items: center;
+justify-content: center;
+gap: 6px;
+flex-wrap: wrap;
+padding: 6px 10px;
+border-radius: 7px;
+border: 1px solid rgba(148, 163, 184, 0.28);
+background: rgba(15, 23, 42, 0.78);
+color: #cbd5e1;
+font-family: var(--font-display);
+font-size: 9.2px;
+font-weight: 800;
+letter-spacing: 0.6px;
+cursor: pointer;
+transition: all 0.16s ease;
+}
+
+.loadout-scope-btn .scope-sub {
+font-family: var(--font-mono);
+font-size: 8.2px;
+font-weight: 700;
+opacity: 0.85;
+}
+
+.loadout-scope-btn.active {
+border-color: var(--accent-cyan);
+background: linear-gradient(135deg, rgba(0, 229, 255, 0.24), rgba(14, 165, 233, 0.14));
+color: #ffffff;
+box-shadow: 0 0 12px rgba(0, 229, 255, 0.28);
+}
+
+.loadout-scope-btn.scope-fleet.active {
+border-color: #c084fc;
+background: linear-gradient(135deg, rgba(168, 85, 247, 0.34), rgba(245, 158, 11, 0.22));
+color: #fef3c7;
+box-shadow: 0 0 14px rgba(168, 85, 247, 0.36);
+}
+
+.loadout-scope-hint {
+flex: 1 1 100%;
+width: 100%;
+font-family: var(--font-mono);
+font-size: 8.8px;
+color: #7dd3fc;
+padding: 4px 8px;
+border-radius: 6px;
+background: rgba(14, 165, 233, 0.10);
+border: 1px solid rgba(56, 189, 248, 0.24);
+}
+
+.loadout-scope-hint.fleet {
+color: #e9d5ff;
+background: rgba(168, 85, 247, 0.14);
+border-color: rgba(192, 132, 252, 0.35);
+}
+
+.filter-chip.chip-fleet.active {
+border-color: #c084fc;
+background: rgba(168, 85, 247, 0.26);
+color: #f3e8ff;
+}
+
+.preset-card.scope-all {
+border-color: rgba(192, 132, 252, 0.45);
+background: linear-gradient(155deg, rgba(46, 16, 101, 0.36), rgba(15, 23, 42, 0.88));
+}
+
+.preset-unit-badge.fleet {
+background: linear-gradient(135deg, rgba(168, 85, 247, 0.34), rgba(245, 158, 11, 0.26));
+border-color: rgba(192, 132, 252, 0.68);
+color: #fef08a;
+}
+
+.btn-equip-preset.fleet {
+background: linear-gradient(135deg, rgba(168, 85, 247, 0.34), rgba(234, 179, 8, 0.26));
+border-color: #c084fc;
+color: #fefce8;
+}
+
+.btn-equip-preset.fleet:hover {
+background: linear-gradient(135deg, rgba(168, 85, 247, 0.55), rgba(234, 179, 8, 0.42));
+box-shadow: 0 0 12px rgba(192, 132, 252, 0.45);
+}
+
 .loadout-save-box {
 display: flex;
+flex-wrap: wrap;
 gap: 8px;
 flex: 1 1 320px;
+min-width: 0;
+max-width: 100%;
 }
 
 .loadout-save-box input {
-flex: 1 1 auto;
+flex: 1 1 160px;
+min-width: 0;
 background: rgba(0, 0, 0, 0.45);
 border: 1px solid rgba(0, 229, 255, 0.3);
 border-radius: 6px;
@@ -2731,7 +2829,7 @@ max-width: none;
 .unit-type-tab.fam-gouf.active { background: rgba(59, 130, 246, 0.22); border-color: #60a5fa; color: #93c5fd; }
 .unit-type-tab.fam-sazabi.active { background: rgba(239, 68, 68, 0.20); border-color: #f87171; color: #fca5a5; }
 #unit-drawer .unit-roster {
-  max-height: 192px; overflow-y: auto; overflow-x: hidden; padding-right: 4px;
+  flex: 0 0 auto; min-height: 136px; max-height: 196px; overflow-y: auto; overflow-x: hidden; padding-right: 4px;
   scrollbar-width: thin; scrollbar-color: rgba(0, 229, 255, 0.58) rgba(15, 23, 42, 0.55);
 }
 #unit-drawer .unit-roster::-webkit-scrollbar { width: 6px; }
@@ -2746,14 +2844,14 @@ max-width: none;
   #unit-drawer {
     display: flex;
     flex-direction: column;
-    overflow: hidden;
+    overflow-y: auto;
   }
   #unit-drawer .unit-filter-bar {
     flex-shrink: 0;
   }
   #unit-drawer .unit-roster {
-    flex: 1 1 auto;
-    max-height: calc(100vh - 340px);
+    flex: 0 0 auto;
+    max-height: 175px;
     min-height: 140px;
     overflow-y: auto;
     -webkit-overflow-scrolling: touch;
@@ -2807,6 +2905,241 @@ overflow-y: auto;
 .lineup-battle-menu.visible {
 display: block;
 animation: battleMenuPop 0.22s ease-out;
+}
+
+body.battle-setup-mode #btn-lineup {
+display: none !important;
+}
+
+.battle-selected-card {
+padding: 8px 9px;
+margin-bottom: 7px;
+border-radius: 8px;
+border: 1px solid rgba(52, 211, 153, 0.62);
+background: linear-gradient(135deg, rgba(6, 78, 59, 0.42), rgba(15, 23, 42, 0.88));
+box-shadow: 0 0 14px rgba(16, 185, 129, 0.22);
+transition: box-shadow 0.22s ease, border-color 0.22s ease;
+}
+
+.battle-selected-card.pulse {
+border-color: #34d399;
+box-shadow: 0 0 22px rgba(52, 211, 153, 0.62);
+}
+
+.bsel-top {
+display: flex;
+align-items: flex-start;
+justify-content: space-between;
+gap: 6px;
+}
+
+.bsel-meta {
+display: flex;
+flex-direction: column;
+gap: 2px;
+min-width: 0;
+}
+
+.bsel-kicker {
+font-family: var(--font-display);
+font-size: 7.6px;
+font-weight: 800;
+letter-spacing: 0.9px;
+color: #6ee7b7;
+text-transform: uppercase;
+}
+
+.bsel-name {
+font-family: var(--font-display);
+font-size: 11px;
+font-weight: 800;
+letter-spacing: 0.45px;
+color: #ffffff;
+white-space: nowrap;
+overflow: hidden;
+text-overflow: ellipsis;
+}
+
+.bsel-parts {
+font-family: var(--font-mono);
+font-size: 8.4px;
+color: #a7f3d0;
+}
+
+.bsel-close-btn {
+flex: 0 0 auto;
+width: 22px;
+height: 22px;
+border-radius: 6px;
+border: 1px solid rgba(255, 255, 255, 0.22);
+background: rgba(15, 23, 42, 0.72);
+color: #cbd5e1;
+font-size: 10px;
+font-weight: 800;
+cursor: pointer;
+display: flex;
+align-items: center;
+justify-content: center;
+}
+
+.bsel-close-btn:hover {
+border-color: #fb7185;
+color: #ffffff;
+background: rgba(244, 63, 94, 0.28);
+}
+
+.bsel-actions {
+display: grid;
+grid-template-columns: 1.25fr 1fr;
+gap: 5px;
+margin-top: 6px;
+}
+
+.bsel-btn {
+font-family: var(--font-display);
+font-size: 8.4px;
+font-weight: 800;
+letter-spacing: 0.5px;
+padding: 6px 7px;
+border-radius: 6px;
+cursor: pointer;
+transition: all 0.16s ease;
+white-space: nowrap;
+}
+
+.bsel-btn.customize {
+border: 1px solid rgba(250, 204, 21, 0.68);
+background: linear-gradient(135deg, rgba(234, 179, 8, 0.26), rgba(16, 185, 129, 0.22));
+color: #fef08a;
+}
+
+.bsel-btn.customize:hover {
+border-color: #fde047;
+background: linear-gradient(135deg, rgba(234, 179, 8, 0.42), rgba(16, 185, 129, 0.34));
+color: #ffffff;
+box-shadow: 0 0 12px rgba(250, 204, 21, 0.35);
+}
+
+.bsel-btn.change {
+border: 1px solid rgba(56, 189, 248, 0.52);
+background: rgba(14, 165, 233, 0.16);
+color: #bae6fd;
+}
+
+.bsel-btn.change:hover {
+border-color: #38bdf8;
+background: rgba(14, 165, 233, 0.30);
+color: #ffffff;
+}
+
+#unit-roster.roster-pick-pulse {
+outline: 1.5px solid #38bdf8;
+box-shadow: 0 0 18px rgba(56, 189, 248, 0.45);
+border-radius: 7px;
+}
+
+#unit-roster .unit-btn.battle-selected {
+border-color: #34d399 !important;
+background: linear-gradient(135deg, rgba(6, 78, 59, 0.56), rgba(14, 116, 144, 0.42)) !important;
+box-shadow: 0 0 14px rgba(52, 211, 153, 0.42) !important;
+position: relative;
+}
+
+#unit-roster .unit-btn.battle-selected::after {
+content: '✓ SELECTED';
+position: absolute;
+top: 4px;
+right: 6px;
+font-family: var(--font-mono);
+font-size: 7.2px;
+font-weight: 800;
+letter-spacing: 0.5px;
+padding: 1px 5px;
+border-radius: 4px;
+background: rgba(16, 185, 129, 0.92);
+color: #022c22;
+}
+
+.ffa-slot-wrap.is-player-slot .ffa-slot-idx {
+background: rgba(16, 185, 129, 0.26);
+border-color: rgba(52, 211, 153, 0.65);
+color: #6ee7b7;
+}
+
+.battle-return-pill {
+border-color: #fbbf24 !important;
+background: linear-gradient(135deg, rgba(6, 78, 59, 0.96), rgba(180, 83, 9, 0.94)) !important;
+color: #fefce8 !important;
+box-shadow: 0 8px 28px rgba(245, 158, 11, 0.42) !important;
+}
+
+.pl-selected-banner {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 8px;
+flex-wrap: wrap;
+padding: 6px 10px;
+border-radius: 6px;
+border: 1px solid rgba(52, 211, 153, 0.62);
+background: linear-gradient(135deg, rgba(6, 78, 59, 0.46), rgba(14, 116, 144, 0.28));
+box-shadow: 0 0 12px rgba(16, 185, 129, 0.20);
+flex: 0 0 auto;
+transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.pl-selected-banner.pulse {
+border-color: #34d399;
+box-shadow: 0 0 20px rgba(52, 211, 153, 0.62);
+}
+
+.pl-sel-name {
+font-family: var(--font-display);
+font-size: 10.5px;
+font-weight: 800;
+letter-spacing: 0.45px;
+color: #ecfdf5;
+}
+
+.pl-sel-parts {
+font-family: var(--font-mono);
+font-size: 9px;
+font-weight: 700;
+color: #6ee7b7;
+}
+
+.pl-unit-btn.selected {
+position: relative;
+border-color: #34d399 !important;
+background: linear-gradient(135deg, rgba(6, 78, 59, 0.62), rgba(14, 116, 144, 0.45)) !important;
+box-shadow: 0 0 12px rgba(52, 211, 153, 0.36);
+}
+
+.pl-unit-btn.selected::after {
+content: '✓ SELECTED';
+position: absolute;
+top: 3px;
+right: 5px;
+font-family: var(--font-mono);
+font-size: 7px;
+font-weight: 800;
+padding: 1px 4px;
+border-radius: 3px;
+background: rgba(16, 185, 129, 0.94);
+color: #022c22;
+}
+
+@media (max-width: 960px) {
+.pilot-return-room-pill {
+top: 100px !important;
+max-width: calc(100vw - 16px) !important;
+padding: 6px 12px !important;
+font-size: 9px !important;
+letter-spacing: 0.45px !important;
+white-space: nowrap !important;
+overflow: hidden !important;
+text-overflow: ellipsis !important;
+}
 }
 
 .battle-mode-tabs {
@@ -5083,8 +5416,10 @@ max-height: calc(100dvh - 268px) !important;
 #unit-drawer #unit-roster {
 grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
 gap: 5px !important;
-max-height: 150px;
-overflow-y: auto;
+flex: 0 0 auto !important;
+min-height: 140px !important;
+max-height: 170px !important;
+overflow-y: auto !important;
 padding-right: 2px;
 }
 .lineup-carousel-bar {
@@ -5272,6 +5607,7 @@ grid-template-columns: 1fr;
     <button id="btn-hide-top" class="panel-close-x" title="Close Top Navigation Bar">✕</button>
   </header>
   <button type="button" id="btn-pilot-return-room" class="pilot-return-room-pill">✅ DONE CUSTOMIZING · BACK TO ROOM <span id="lbl-return-room-code"></span></button>
+  <button type="button" id="btn-battle-return-setup" class="pilot-return-room-pill battle-return-pill">✅ DONE CUSTOMIZING <span id="lbl-battle-return-unit"></span> · BACK TO BATTLE ARENA</button>
 
   <!-- Engineering Case Study & Interactive Hangar Guide Modal -->
   <div id="guide-backdrop" role="dialog" aria-modal="true" aria-label="3D Mecha Systems Architecture and Guide">
@@ -5402,12 +5738,22 @@ grid-template-columns: 1fr;
 
       <!-- Quick Action Toolbar -->
       <div class="loadout-toolbar">
+        <div id="loadout-scope-bar" class="loadout-scope-row" role="tablist" aria-label="Config Save Scope">
+          <button type="button" id="btn-scope-single" class="loadout-scope-btn active" data-save-scope="single" role="tab" aria-selected="true"
+            title="Save 8-zone build for ONLY the active single Mobile Suit">
+            🤖 SINGLE UNIT <span id="lbl-scope-single-unit" class="scope-sub"></span>
+          </button>
+          <button type="button" id="btn-scope-all-units" class="loadout-scope-btn scope-fleet" data-save-scope="all_units" role="tab" aria-selected="false"
+            title="Save build for ALL Mobile Suits (preserves Random All Unique per-unit builds or Random All Same shared build)">
+            🌐 ALL UNITS FLEET <span id="lbl-scope-fleet-mode" class="scope-sub"></span>
+          </button>
+        </div>
         <div class="loadout-save-box">
           <input type="text" id="input-preset-name" placeholder="Enter Custom Kit Name (e.g. VX-01 Full Armor Kai)..."
             maxlength="48" />
           <button id="btn-save-new-preset" class="btn-equip-preset" style="flex:0 0 auto;padding:6px 12px;"
-            title="Save current suit &amp; equipped parts as a new preset">
-            💾 Save Current Build
+            title="Save current suit or all-units fleet as a new preset">
+            💾 Save Single Unit
           </button>
         </div>
         <div class="loadout-tool-pills">
@@ -5421,16 +5767,19 @@ grid-template-columns: 1fr;
           <button id="btn-reset-starter-presets" class="tool-pill" title="Reset starter default builds">↺ Reset
             Starters</button>
         </div>
+        <div id="lbl-loadout-scope-hint" class="loadout-scope-hint"></div>
       </div>
 
       <!-- Filter & Search Bar -->
       <div class="loadout-filter-bar">
         <div class="filter-unit-chips" id="filter-unit-chips">
-          <button class="filter-chip active" data-unit="all">All Suits (<span id="count-all-units">0</span>)</button>
-          <button class="filter-chip" data-unit="vanguard_rx">⚔️ VX-01</button>
-          <button class="filter-chip" data-unit="enemy_zaku">👁️ Ironclad</button>
-          <button class="filter-chip" data-unit="enemy_gouf">⚡ Stormblade</button>
-          <button class="filter-chip" data-unit="enemy_sazabi">🔥 Sovereign</button>
+          <button class="filter-chip active" data-unit="all">All (<span id="count-all-units">0</span>)</button>
+          <button class="filter-chip" data-unit="scope_single">🤖 Single Unit (<span id="count-single-presets">0</span>)</button>
+          <button class="filter-chip chip-fleet" data-unit="scope_all_units">🌐 All Units (<span id="count-fleet-presets">0</span>)</button>
+          <button class="filter-chip" data-unit="vanguard_rx">⚔️ Vanguard</button>
+          <button class="filter-chip" data-unit="enemy_zaku">👁️ Zaku</button>
+          <button class="filter-chip" data-unit="enemy_gouf">⚡ Gouf</button>
+          <button class="filter-chip" data-unit="enemy_sazabi">🔥 Sazabi</button>
         </div>
         <input type="search" id="input-search-presets" class="loadout-search" placeholder="🔍 Search saved builds..." />
       </div>
@@ -5504,6 +5853,20 @@ grid-template-columns: 1fr;
 
     <!-- Dedicated Battle Mode Launch Menu (Appears ONLY AFTER All Mecha Units Is Active!) -->
     <div id="lineup-battle-menu" class="lineup-battle-menu" aria-label="Battle Mode Launch Menu">
+      <div id="battle-selected-unit-card" class="battle-selected-card" aria-live="polite">
+        <div class="bsel-top">
+          <div class="bsel-meta">
+            <span class="bsel-kicker">✓ YOUR SELECTED UNIT (SLOT #1)</span>
+            <span id="lbl-battle-selected-name" class="bsel-name">⚔️ VX-01 VANGUARD</span>
+            <span id="lbl-battle-selected-parts" class="bsel-parts">0/8 Custom Parts Equipped</span>
+          </div>
+          <button type="button" id="btn-battle-close-setup" class="bsel-close-btn" title="Close Battle Arena Setup &amp; Return to Hangar">✕</button>
+        </div>
+        <div class="bsel-actions">
+          <button type="button" id="btn-battle-customize-unit" class="bsel-btn customize" title="Open 8-Zone Parts Catalog to customize this unit before battle">🛠️ CUSTOMIZE PARTS</button>
+          <button type="button" id="btn-battle-change-unit" class="bsel-btn change" title="Pick a different Mobile Suit from the unit list above">🔄 CHANGE UNIT</button>
+        </div>
+      </div>
       <div class="battle-mode-tabs" role="tablist" aria-label="Battle Match Format">
         <button type="button" class="bmode-tab active" data-bmode="ffa" title="Unlimited Free-For-All Battle Royale (choose any unit count)">⚔️ BATTLE ROYALE</button>
         <button type="button" class="bmode-tab" data-bmode="1v1" title="1 vs 1 Head-to-Head Duel">🥊 1 VS 1</button>
@@ -5640,8 +6003,8 @@ grid-template-columns: 1fr;
     <div class="custom-vault-row" style="display:grid;grid-template-columns:1fr 1fr;gap:6px;margin:6px 0 8px;">
       <button id="btn-drawer-save-build" class="loadout-btn"
         style="background:rgba(0, 229, 255, 0.16);border-color:var(--accent-cyan);color:#fff;font-weight:700;"
-        title="Save current Mecha build to local browser storage">
-        💾 SAVE CONFIG
+        title="Save Single-Unit or All-Units Fleet config to browser vault">
+        <span id="lbl-drawer-save-scope">💾 SAVE UNIT CONFIG</span>
       </button>
       <button id="btn-drawer-open-vault" class="loadout-btn"
         style="background:rgba(168, 85, 247, 0.18);border-color:#a855f7;color:#fff;font-weight:700;"
@@ -6029,6 +6392,10 @@ grid-template-columns: 1fr;
         </label>
         <button type="button" id="btn-pilot-customize-hangar" class="pl-btn-secondary" style="white-space:nowrap;" title="Open 8-Zone Assembly Lab in Hangar to customize your unit's parts, then return to this room">🛠️ CUSTOMIZE UNIT PARTS</button>
       </div>
+      <div id="pilot-selected-unit-banner" class="pl-selected-banner" aria-live="polite">
+        <span id="lbl-pilot-selected-name" class="pl-sel-name">✓ You selected "VX-01 VANGUARD"</span>
+        <span id="lbl-pilot-selected-parts" class="pl-sel-parts">0/8 Custom Parts</span>
+      </div>
       <div id="pilot-roster-grid" class="pl-roster-grid"></div>
       <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:8px;width:100%;align-items:start;flex:0 0 auto;">
         <label style="display:flex;flex-direction:column;gap:3px;min-width:0;font-size:9.5px;font-weight:800;letter-spacing:0.6px;color:#7dd3fc;">
@@ -6363,6 +6730,8 @@ grid-template-columns: 1fr;
       weaponDrawAnim: null,
       unitCustomLoadouts: new Map(), // unitId -> Map<slotGroup, partObject> (unique loadouts across ALL units)
       lineupUniqueLoadouts: false,
+      battleSetupMode: false,
+      battleCustomizing: false,
       agenticSynthNonce: 1,
       renderMode: 'standard',
       activeEnv: 'hangar',
@@ -8880,11 +9249,13 @@ function buildProceduralKinematicRig(model, spec, opts = null) {
   // Manifest-first detachable weapon / hold / backpack / chest-vent lookup sets.
   // Ensures ANY pure-Python procedural unit (greatsword, halberd, bazooka, sniper, railgun, etc.)
   // automatically parents weapons to handR/forearmL and populates native* arrays with 0 per-unit JS edits!
-  const dg = manifest?.detach_groups || null;
-  const manifestRightWepSet = new Set((dg?.native_right_weapon || []).map(s => String(s).toLowerCase()));
-  const manifestLeftHoldSet = new Set((dg?.native_left_hold || []).map(s => String(s).toLowerCase()));
-  const manifestBackpackSet = new Set((dg?.native_backpack || []).map(s => String(s).toLowerCase()));
+  const dg = manifest?.detach_groups || manifest?.detachGroups || null;
+  const manifestRightWepSet = new Set([...(dg?.native_right_weapon || []), ...(dg?.native_weapon_right || [])].map(s => String(s).toLowerCase()));
+  const manifestLeftHoldSet = new Set([...(dg?.native_left_hold || []), ...(dg?.native_hold_left || [])].map(s => String(s).toLowerCase()));
+  const manifestBackpackSet = new Set([...(dg?.native_backpack || []), ...(dg?.dorsal_backpack || [])].map(s => String(s).toLowerCase()));
   const manifestChestVentSet = new Set((dg?.native_chest_vents || []).map(s => String(s).toLowerCase()));
+  const manifestLowerPropSet = new Set((dg?.native_lower_propellant || []).map(s => String(s).toLowerCase()));
+  const manifestShoulderShieldSet = new Set((dg?.native_shoulder_shield || []).map(s => String(s).toLowerCase()));
 
   meshes.forEach(mesh => {
     const n = (mesh.name || '').toLowerCase();
@@ -8903,6 +9274,8 @@ function buildProceduralKinematicRig(model, spec, opts = null) {
       n.includes('rx78_stock_shield') ||
       n.includes('vx02_stock_shield') ||
       n.includes('vx_stock_shield') ||
+      n.includes('zk_stock_shield') ||
+      n.includes('gf_stock_shield') ||
       n.includes('gouf_knight_shield') ||
       n.includes('gouf_shield_') ||
       n.includes('sazabi_shield_')
@@ -8976,6 +9349,12 @@ function buildProceduralKinematicRig(model, spec, opts = null) {
       n.includes('vx_stock_greatsword_') ||
       n.includes('vx_stock_halberd_') ||
       n.includes('vx_stock_bazooka_') ||
+      n.includes('zk_stock_rifle_') ||
+      n.includes('zk_stock_bazooka_') ||
+      n.includes('gf_stock_rifle_') ||
+      n.includes('gf_stock_saber_') ||
+      n.includes('sazabi_stock_rifle_') ||
+      n.includes('sazabi_stock_halberd_') ||
       n.includes('zaku_mg_') ||
       n.includes('gouf_saber_') ||
       n.includes('gouf_heat_saber') ||
@@ -8993,6 +9372,7 @@ function buildProceduralKinematicRig(model, spec, opts = null) {
       n.includes('rx78_stock_shield_') ||
       n.includes('vx02_stock_shield_') ||
       n.includes('vx_stock_shield_') ||
+      n.includes('zk_stock_shield_') ||
       n.includes('gf_stock_shield_') ||
       n.includes('zaku_hawk_') ||
       n.includes('gouf_knight_shield') ||
@@ -9021,6 +9401,7 @@ function buildProceduralKinematicRig(model, spec, opts = null) {
     // automatically hidden when EITHER dorsal_pack OR waist_ordnance is equipped so Sovereign's stock
     // rear rocket tanks/cones never overlap with waist_ordnance pods or dorsal packs!
     if (
+      manifestLowerPropSet.has(n) ||
       n.includes('sazabi_tank_') ||
       (n.includes('sazabi_thruster_') && !n.includes('shoulder'))
     ) {
@@ -9030,7 +9411,7 @@ function buildProceduralKinematicRig(model, spec, opts = null) {
     // automatically hidden when equipping shoulder_pods (restored immediately on unequip!).
     // Zaku-II's iconic default right olive shoulder shield (`zaku_shoulder_shield_olive_r` + hinge)
     // and ALL default head & shoulder horns/spikes remain 100% preserved!
-    if (n.includes('right_curved_tower_shield') || (isZakuRig && n.includes('shoulder_shield'))) {
+    if (manifestShoulderShieldSet.has(n) || n.includes('right_curved_tower_shield') || (isZakuRig && n.includes('shoulder_shield'))) {
       rig.nativeShoulderShieldMeshes.push(mesh);
     }
     // Vanguard-ONLY stock chest intake vents (`chest_vent_duct_r/l` & `chest_vent_louvers_r/l`):
@@ -10733,6 +11114,10 @@ function setIsolatedZone(zoneKey) {
         btn.innerHTML = `<span class="lb-name">${labelName}</span><span class="lb-meta">${hM} m • ${mT} t</span><span class="lb-battle-bars"><span class="lb-hp-track"><span class="lb-hp-fill"></span></span><span class="lb-sp-track"><span class="lb-sp-fill"></span></span></span>`;
         btn.addEventListener('click', () => {
           if (state.battleMode) return;
+          if (state.battleSetupMode && typeof window.selectBattleArenaUnit === 'function') {
+            window.selectBattleArenaUnit(u.id, { notify: true });
+            return;
+          }
           if (u.id === state.activeUnitId) exitLineup(true);
           else loadUnit(u.id);
         });
@@ -11134,6 +11519,7 @@ function setIsolatedZone(zoneKey) {
       if (lineupRandRow) lineupRandRow.classList.toggle('visible', state.lineupMode);
       // Dedicated Battle Royale menu lives strictly inside the Units drawer (desktop & mobile) once All Mecha Units is active!
       if (lineupBattleMenu) lineupBattleMenu.classList.toggle('visible', state.lineupMode && !state.battleMode);
+      window._syncVaultSaveScopeUi?.();
       const unitsHdr = document.getElementById('lbl-mecha-units-header');
       if (unitsHdr) {
         const totalFrames = getAllLineupUnitIds().length;
@@ -11141,7 +11527,9 @@ function setIsolatedZone(zoneKey) {
       }
       syncLineupCarouselUi();
       document.querySelectorAll('#unit-roster .unit-btn').forEach(b => {
-        b.classList.toggle('active', !state.lineupMode && b.dataset.unit === state.activeUnitId);
+        const isSel = b.dataset.unit === state.activeUnitId;
+        b.classList.toggle('active', (!state.lineupMode || state.battleSetupMode) && isSel);
+        b.classList.toggle('battle-selected', Boolean(state.battleSetupMode && isSel));
       });
     }
 
@@ -11289,6 +11677,8 @@ function setIsolatedZone(zoneKey) {
       if (!state.lineupMode && !lineupRoot.visible) return;
       state.lineupToken++;
       state.lineupMode = false;
+      state.battleSetupMode = false;
+      document.body.classList.remove('battle-setup-mode');
       state.lineupBounds = null;
       lineupRoot.visible = false;
       if (lineupLabelsLayer) lineupLabelsLayer.classList.remove('visible');
@@ -14475,6 +14865,10 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
     // =========================================================================
     document.querySelectorAll('#unit-roster .unit-btn').forEach(btn => {
       btn.addEventListener('click', () => {
+        if (state.battleSetupMode && typeof window.selectBattleArenaUnit === 'function') {
+          window.selectBattleArenaUnit(btn.dataset.unit, { notify: true });
+          return;
+        }
         if (state.lineupMode) {
           if (btn.dataset.unit === state.activeUnitId) {
             exitLineup(true);
@@ -14488,6 +14882,8 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
     });
 
     const toggleLineupMode = () => {
+      state.battleSetupMode = false;
+      document.body.classList.remove('battle-setup-mode');
       if (state.lineupMode) exitLineup(true);
       else enterLineup();
     };
@@ -14495,6 +14891,10 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
     document.getElementById('btn-nav-lineup')?.addEventListener('click', toggleLineupMode);
     document.getElementById('btn-nav-battle')?.addEventListener('click', async () => {
       if (state.battleMode || state._enteringBattle || state.pilotMode) return;
+      state.battleCustomizing = false;
+      state.battleSetupMode = true;
+      document.body.classList.add('battle-setup-mode');
+      document.getElementById('btn-battle-return-setup')?.classList.remove('show');
       if (!state.lineupMode && typeof enterLineup === 'function') {
         await enterLineup();
       }
@@ -14506,10 +14906,77 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
         state.menus.scene = false;
       }
       if (typeof syncMenuVisibility === 'function') syncMenuVisibility();
+      if (typeof syncLineupButtons === 'function') syncLineupButtons();
+      if (typeof window.selectBattleArenaUnit === 'function') {
+        window.selectBattleArenaUnit(state.activeUnitId || 'vanguard_rx', { notify: true });
+      }
       setTimeout(() => {
-        const bm = document.getElementById('lineup-battle-menu');
+        const bm = document.getElementById('battle-selected-unit-card') || document.getElementById('lineup-battle-menu');
         if (bm) bm.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
       }, 60);
+    });
+
+    const _battleReturnBtn = document.getElementById('btn-battle-return-setup');
+    document.getElementById('btn-battle-customize-unit')?.addEventListener('click', async () => {
+      const uid = state.activeUnitId || battleEngine?.ffaRoster?.[0] || battleEngine?.duelP1 || 'vanguard_rx';
+      const spec = UNIT_REGISTRY[uid] || UNIT_REGISTRY.vanguard_rx;
+      state.battleCustomizing = true;
+      state.battleSetupMode = false;
+      document.body.classList.remove('battle-setup-mode');
+      document.getElementById('btn-pilot-return-room')?.classList.remove('show');
+      const retLbl = document.getElementById('lbl-battle-return-unit');
+      if (retLbl) retLbl.textContent = spec ? `(${spec.shortName || spec.name})` : '';
+      _battleReturnBtn?.classList.add('show');
+      if (typeof loadUnit === 'function') await loadUnit(uid);
+      if (state.menus) {
+        state.menus.allHidden = false;
+        state.menus.left = true;
+        state.menus.units = false;
+        if (window.innerWidth <= 960) { state.menus.right = false; state.menus.scene = false; }
+        if (typeof syncMenuVisibility === 'function') syncMenuVisibility();
+      }
+      showToast(`🛠️ Customizing "${spec.name}" — Snap on 8-Zone parts, then click DONE CUSTOMIZING above!`, true);
+    });
+    _battleReturnBtn?.addEventListener('click', async () => {
+      _battleReturnBtn.classList.remove('show');
+      state.battleCustomizing = false;
+      state.battleSetupMode = true;
+      document.body.classList.add('battle-setup-mode');
+      if (!state.lineupMode && typeof enterLineup === 'function') await enterLineup();
+      if (state.menus) {
+        state.menus.allHidden = false;
+        state.menus.units = true;
+        if (window.innerWidth <= 960) { state.menus.left = false; state.menus.right = false; state.menus.scene = false; }
+        if (typeof syncMenuVisibility === 'function') syncMenuVisibility();
+      }
+      const uid = state.activeUnitId || 'vanguard_rx';
+      window.selectBattleArenaUnit?.(uid, { notify: false });
+      const spec = UNIT_REGISTRY[uid];
+      const cnt = window._countBattleUnitCustomParts?.(uid) ?? (state.equippedPacks?.size || 0);
+      if (spec) showToast(`✅ "${spec.name}" ready (${cnt}/8 custom parts) — Click START BATTLE!`, true);
+      setTimeout(() => document.getElementById('battle-selected-unit-card')?.scrollIntoView({ behavior: 'smooth', block: 'nearest' }), 60);
+    });
+    document.getElementById('btn-battle-change-unit')?.addEventListener('click', () => {
+      state.battleSetupMode = true;
+      document.body.classList.add('battle-setup-mode');
+      window.selectBattleArenaUnit?.(state.activeUnitId || 'vanguard_rx', { notify: false });
+      const drw = document.getElementById('unit-drawer');
+      if (drw) drw.scrollTo({ top: 0, behavior: 'smooth' });
+      const rosterEl = document.getElementById('unit-roster');
+      if (rosterEl) {
+        rosterEl.classList.remove('roster-pick-pulse');
+        void rosterEl.offsetWidth;
+        rosterEl.classList.add('roster-pick-pulse');
+        setTimeout(() => rosterEl.classList.remove('roster-pick-pulse'), 1400);
+      }
+      const inp = document.getElementById('unit-search-input');
+      if (inp) { inp.focus(); inp.select?.(); }
+      showToast('🔎 Pick any Mobile Suit from the list above — Battle Arena stays open!', true);
+    });
+    document.getElementById('btn-battle-close-setup')?.addEventListener('click', () => {
+      state.battleSetupMode = false;
+      document.body.classList.remove('battle-setup-mode');
+      if (typeof exitLineup === 'function') exitLineup(true);
     });
 
     window.addEventListener('keydown', (e) => {
@@ -15381,14 +15848,93 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
       updateVaultBadges(presets);
     }
 
-    function updateVaultBadges(presets = null) {
-      const list = presets || getSavedPresets();
-      if (vaultCountBadge) vaultCountBadge.textContent = list.length;
-      if (countAllUnits) countAllUnits.textContent = list.length;
+    const SLOT_KEYS_8 = ['head_sensor', 'chest_armor', 'shoulder_pods', 'dorsal_pack', 'aux_weapon', 'aux_shield', 'waist_ordnance', 'leg_thrusters'];
+    let activeSaveScope = 'single';
+
+    function _readCurrentSingleSlots() {
+      const slots = {};
+      const uPlan = (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.get?.(state.activeUnitId)) || null;
+      SLOT_KEYS_8.forEach(k => {
+        slots[k] = state.slotOccupancy[k] || uPlan?.get?.(k)?.part_id || null;
+      });
+      return slots;
     }
 
-    function openLoadoutModal() {
+    function _buildAllUnitsPayload() {
+      const isUnique = Boolean(state.lineupUniqueLoadouts && state.unitCustomLoadouts && state.unitCustomLoadouts.size > 0);
+      const previewSlots = _readCurrentSingleSlots();
+      if (isUnique) {
+        const unitLoadouts = {};
+        for (const [uid, pMap] of state.unitCustomLoadouts.entries()) {
+          const uSlots = {};
+          SLOT_KEYS_8.forEach(k => { uSlots[k] = pMap?.get?.(k)?.part_id || null; });
+          unitLoadouts[uid] = uSlots;
+        }
+        return {
+          scope: 'all_units',
+          allUnitsMode: 'unique',
+          unitCount: Object.keys(unitLoadouts).length,
+          unitLoadouts,
+          slots: previewSlots,
+        };
+      }
+      return {
+        scope: 'all_units',
+        allUnitsMode: 'same',
+        unitCount: Object.keys(UNIT_REGISTRY).length,
+        unitLoadouts: null,
+        slots: previewSlots,
+      };
+    }
+
+    function syncVaultSaveScopeUi() {
+      const drawerLbl = document.getElementById('lbl-drawer-save-scope');
+      if (drawerLbl) drawerLbl.textContent = state.lineupMode ? '💾 SAVE ALL-UNITS' : '💾 SAVE UNIT CONFIG';
+      const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
+      const singleSub = document.getElementById('lbl-scope-single-unit');
+      const fleetSub = document.getElementById('lbl-scope-fleet-mode');
+      const hintEl = document.getElementById('lbl-loadout-scope-hint');
+      const isUnique = Boolean(state.lineupUniqueLoadouts && state.unitCustomLoadouts && state.unitCustomLoadouts.size > 0);
+      if (singleSub) singleSub.textContent = `(${unitSpec.shortName || unitSpec.name})`;
+      if (fleetSub) fleetSub.textContent = isUnique ? `(UNIQUE · ${state.unitCustomLoadouts.size}U)` : '(ALL SAME)';
+      document.getElementById('btn-scope-single')?.classList.toggle('active', activeSaveScope === 'single');
+      document.getElementById('btn-scope-single')?.setAttribute('aria-selected', activeSaveScope === 'single' ? 'true' : 'false');
+      document.getElementById('btn-scope-all-units')?.classList.toggle('active', activeSaveScope === 'all_units');
+      document.getElementById('btn-scope-all-units')?.setAttribute('aria-selected', activeSaveScope === 'all_units' ? 'true' : 'false');
+      if (btnSaveNewPreset) {
+        btnSaveNewPreset.textContent = activeSaveScope === 'all_units' ? '🌐 Save All-Units Fleet' : '💾 Save Single Unit';
+        btnSaveNewPreset.classList.toggle('fleet', activeSaveScope === 'all_units');
+      }
+      if (hintEl) {
+        hintEl.classList.toggle('fleet', activeSaveScope === 'all_units');
+        const eqCnt = Object.values(_readCurrentSingleSlots()).filter(Boolean).length;
+        if (activeSaveScope === 'all_units') {
+          hintEl.textContent = isUnique
+            ? `🌐 Scope: ALL UNITS (UNIQUE) — Saves distinct builds for ${state.unitCustomLoadouts.size} Mobile Suits (restores every unit's unique loadout in All Mecha Units & Battle Arena).`
+            : `🌐 Scope: ALL UNITS (ALL SAME) — Saves shared ${eqCnt}/8 parts to apply identically across ALL Mobile Suits.`;
+        } else {
+          hintEl.textContent = `🤖 Scope: SINGLE UNIT — Saves ${eqCnt}/8 parts ONLY for "${unitSpec.name}" (loading switches to this single suit).`;
+        }
+      }
+    }
+    window._syncVaultSaveScopeUi = syncVaultSaveScopeUi;
+
+    function updateVaultBadges(presets = null) {
+      const list = presets || getSavedPresets();
+      const singleCnt = list.filter(p => p.scope !== 'all_units').length;
+      const fleetCnt = list.filter(p => p.scope === 'all_units').length;
+      if (vaultCountBadge) vaultCountBadge.textContent = list.length;
+      if (countAllUnits) countAllUnits.textContent = list.length;
+      const sEl = document.getElementById('count-single-presets');
+      const fEl = document.getElementById('count-fleet-presets');
+      if (sEl) sEl.textContent = singleCnt;
+      if (fEl) fEl.textContent = fleetCnt;
+    }
+
+    function openLoadoutModal(preferredScope = null) {
+      activeSaveScope = preferredScope || ((state.lineupMode || (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.size > 0)) ? 'all_units' : 'single');
       loadoutBackdrop?.classList.add('open');
+      syncVaultSaveScopeUi();
       renderPresetsList();
     }
 
@@ -15396,35 +15942,57 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
       loadoutBackdrop?.classList.remove('open');
     }
 
-    function saveCurrentBuildAsPreset(customName = '') {
+    function saveCurrentBuildAsPreset(customName = '', forcedScope = null) {
+      const scope = forcedScope || activeSaveScope || 'single';
       const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
       const presets = getSavedPresets();
-      const defaultName = customName.trim() || `${unitSpec.name} Custom Loadout #${presets.length + 1}`;
-
-      const slots = {};
-      const slotKeys = ['head_sensor', 'chest_armor', 'shoulder_pods', 'dorsal_pack', 'aux_weapon', 'aux_shield', 'waist_ordnance', 'leg_thrusters'];
-      slotKeys.forEach(k => {
-        slots[k] = state.slotOccupancy[k] || null;
-      });
-
-      const newPreset = {
-        id: 'preset_' + Date.now() + '_' + Math.random().toString(36).substring(2, 6),
-        name: defaultName,
-        unitId: state.activeUnitId,
-        unitName: unitSpec.name,
-        stance: state.activeStance,
-        renderMode: state.renderMode,
-        env: state.activeEnv,
-        slots,
-        createdAt: Date.now(),
-        updatedAt: Date.now()
-      };
+      let newPreset;
+      if (scope === 'all_units') {
+        const fleet = _buildAllUnitsPayload();
+        const modeTag = fleet.allUnitsMode === 'unique' ? `All-Units Unique (${fleet.unitCount} Suits)` : 'All-Units Shared Fleet';
+        const defaultName = customName.trim() || `${modeTag} #${presets.filter(p => p.scope === 'all_units').length + 1}`;
+        newPreset = {
+          id: 'preset_' + Date.now() + '_' + Math.random().toString(36).substring(2, 6),
+          name: defaultName,
+          scope: 'all_units',
+          allUnitsMode: fleet.allUnitsMode,
+          unitCount: fleet.unitCount,
+          unitId: 'all_units',
+          unitName: fleet.allUnitsMode === 'unique' ? `ALL UNITS · UNIQUE (${fleet.unitCount})` : 'ALL UNITS · ALL SAME',
+          stance: state.activeStance,
+          renderMode: state.renderMode,
+          env: state.activeEnv,
+          slots: fleet.slots,
+          unitLoadouts: fleet.unitLoadouts,
+          createdAt: Date.now(),
+          updatedAt: Date.now()
+        };
+      } else {
+        const defaultName = customName.trim() || `${unitSpec.name} Custom #${presets.filter(p => p.scope !== 'all_units').length + 1}`;
+        newPreset = {
+          id: 'preset_' + Date.now() + '_' + Math.random().toString(36).substring(2, 6),
+          name: defaultName,
+          scope: 'single',
+          unitId: state.activeUnitId,
+          unitName: unitSpec.name,
+          stance: state.activeStance,
+          renderMode: state.renderMode,
+          env: state.activeEnv,
+          slots: _readCurrentSingleSlots(),
+          createdAt: Date.now(),
+          updatedAt: Date.now()
+        };
+      }
 
       presets.unshift(newPreset);
       savePresetsToStorage(presets);
       if (inputPresetName) inputPresetName.value = '';
+      syncVaultSaveScopeUi();
       renderPresetsList();
-      showToast(`💾 SAVED TO VAULT: "${newPreset.name}"`, true);
+      const scopeToast = newPreset.scope === 'all_units'
+        ? `🌐 SAVED ALL-UNITS CONFIG (${newPreset.allUnitsMode === 'unique' ? `UNIQUE ×${newPreset.unitCount}` : 'ALL SAME'}): "${newPreset.name}"`
+        : `💾 SAVED SINGLE-UNIT CONFIG (${unitSpec.name}): "${newPreset.name}"`;
+      showToast(scopeToast, true);
       battleAudio?.playGunplaSnapClick();
       return newPreset;
     }
@@ -15435,30 +16003,108 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
       if (!preset) return;
 
       closeLoadoutModal();
-      showToast(`⚡ Hot-swapping to "${preset.name}"...`);
+      const isFleet = preset.scope === 'all_units';
+      showToast(isFleet ? `🌐 Loading All-Units Fleet "${preset.name}"...` : `⚡ Loading Single-Unit "${preset.name}"...`);
 
-      // 1. Switch suit if different
+      const allParts = state.catalog?.modular_parts || [];
+      const partLookup = new Map();
+      allParts.forEach(p => {
+        if (p?.part_id) partLookup.set(p.part_id, p);
+        if (p?.concept_slug && !partLookup.has(p.concept_slug)) partLookup.set(p.concept_slug, p);
+      });
+
+      if (isFleet) {
+        clearAllEquippedParts();
+        const myBatchToken = ++state.batchLoadToken;
+        state.weaponDrawAnim = null;
+        try {
+          if (preset.allUnitsMode === 'unique' && preset.unitLoadouts && typeof preset.unitLoadouts === 'object') {
+            state.lineupUniqueLoadouts = false;
+            const rebuiltMap = new Map();
+            let restoredSuits = 0;
+            for (const [uid, uSlots] of Object.entries(preset.unitLoadouts)) {
+              const planMap = new Map();
+              for (const [zone, pid] of Object.entries(uSlots || {})) {
+                const cand = pid ? partLookup.get(pid) : null;
+                if (cand) planMap.set(zone, cand);
+              }
+              rebuiltMap.set(uid, planMap);
+              if (planMap.size > 0) restoredSuits++;
+            }
+            const activePlan = rebuiltMap.get(state.activeUnitId);
+            if (activePlan) {
+              for (const [, cand] of activePlan.entries()) {
+                if (state.batchLoadToken !== myBatchToken) return;
+                if (!state.equippedPacks.has(cand.part_id)) await mountPartOnAdapter(cand, true);
+              }
+            }
+            if (state.batchLoadToken !== myBatchToken) return;
+            state.unitCustomLoadouts.clear();
+            rebuiltMap.forEach((pMap, uid) => state.unitCustomLoadouts.set(uid, pMap));
+            state.lineupUniqueLoadouts = true;
+            if (preset.stance) playAnimation(preset.stance);
+            if (preset.env) applyEnvironment(preset.env);
+            if (preset.renderMode) applyRenderMode(preset.renderMode);
+            if (!state.lineupMode && typeof enterLineup === 'function') await enterLineup();
+            if (typeof syncEquippedPartsToLineup === 'function') await syncEquippedPartsToLineup();
+            if (state.batchLoadToken !== myBatchToken) return;
+            syncVaultSaveScopeUi();
+            battleAudio?.playGunplaSnapClick();
+            triggerStagePulse(0xa855f7);
+            showToast(`🌐 [ALL UNITS · UNIQUE] LOADED "${preset.name}" (${restoredSuits} suits restored!)`, true);
+          } else {
+            state.lineupUniqueLoadouts = false;
+            state.unitCustomLoadouts?.clear?.();
+            for (const [, pid] of Object.entries(preset.slots || {})) {
+              if (!pid) continue;
+              if (state.batchLoadToken !== myBatchToken) return;
+              const cand = partLookup.get(pid);
+              if (cand && !state.equippedPacks.has(cand.part_id)) await mountPartOnAdapter(cand, true);
+            }
+            if (preset.stance) playAnimation(preset.stance);
+            if (preset.env) applyEnvironment(preset.env);
+            if (preset.renderMode) applyRenderMode(preset.renderMode);
+            if (!state.lineupMode && typeof enterLineup === 'function') await enterLineup();
+            if (typeof syncEquippedPartsToLineup === 'function') await syncEquippedPartsToLineup();
+            if (state.batchLoadToken !== myBatchToken) return;
+            syncVaultSaveScopeUi();
+            battleAudio?.playGunplaSnapClick();
+            triggerStagePulse(0xa855f7);
+            showToast(`🌐 [ALL UNITS · ALL SAME] LOADED "${preset.name}" across ALL Mobile Suits!`, true);
+          }
+        } catch (err) {
+          console.error('All-units preset load partial error:', err);
+        } finally {
+          enforceSinglePartPerSlotInvariant();
+          renderInventory();
+          updateTelemetry();
+          applyRenderMode(state.renderMode);
+          applyExplodedDisplacement(state.explodedFactor);
+        }
+        return;
+      }
+
+      // SINGLE-UNIT PRESET LOAD (exits lineup cleanly & applies ONLY to target single suit!)
+      state.lineupUniqueLoadouts = false;
+      state.unitCustomLoadouts?.clear?.();
       if (state.activeUnitId !== preset.unitId) {
         await loadUnit(preset.unitId);
       } else {
+        if (state.lineupMode && typeof exitLineup === 'function') exitLineup(true);
         clearAllEquippedParts();
       }
 
-      // 2. Apply Stance, Environment, and Render Mode
       if (preset.stance) playAnimation(preset.stance);
       if (preset.env) applyEnvironment(preset.env);
       if (preset.renderMode) applyRenderMode(preset.renderMode);
 
-      // 3. Mount all saved parts with invariant guarantee
       const myBatchToken = ++state.batchLoadToken;
       state.weaponDrawAnim = null;
-      const allParts = state.catalog?.modular_parts || [];
-
       try {
-        for (const [zone, partId] of Object.entries(preset.slots || {})) {
+        for (const [, partId] of Object.entries(preset.slots || {})) {
           if (!partId) continue;
           if (state.batchLoadToken !== myBatchToken) return;
-          const candidate = allParts.find(p => p.part_id === partId || p.concept_slug === partId);
+          const candidate = partLookup.get(partId);
           if (candidate && !state.equippedPacks.has(candidate.part_id)) {
             await mountPartOnAdapter(candidate, true);
           }
@@ -15466,7 +16112,7 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
         if (state.batchLoadToken !== myBatchToken) return;
         battleAudio?.playGunplaSnapClick();
         triggerStagePulse(0x00e5ff);
-        showToast(`⚡ [CLICK!] LOADED CONFIG: "${preset.name}"`, true);
+        showToast(`⚡ [SINGLE UNIT] LOADED "${preset.name}" on ${preset.unitName || preset.unitId}`, true);
       } catch (err) {
         console.error('Preset equip partial error:', err);
       } finally {
@@ -15568,8 +16214,16 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
       updateVaultBadges(presets);
 
       let filtered = presets;
-      if (activeFilterUnit !== 'all') {
-        filtered = filtered.filter(p => p.unitId === activeFilterUnit);
+      if (activeFilterUnit === 'scope_single') {
+        filtered = filtered.filter(p => p.scope !== 'all_units');
+      } else if (activeFilterUnit === 'scope_all_units') {
+        filtered = filtered.filter(p => p.scope === 'all_units');
+      } else if (activeFilterUnit !== 'all') {
+        filtered = filtered.filter(p => {
+          if (p.scope === 'all_units') return false;
+          const fam = UNIT_REGISTRY[p.unitId]?.baseFamily || p.unitId;
+          return p.unitId === activeFilterUnit || fam === activeFilterUnit;
+        });
       }
       if (activePresetSearch.trim()) {
         const q = activePresetSearch.toLowerCase();
@@ -15600,11 +16254,18 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
 
       loadoutPresetsList.innerHTML = filtered.map(p => {
         const dateStr = new Date(p.createdAt || Date.now()).toLocaleDateString(undefined, { month: 'short', day: 'numeric', hour: '2-digit', minute: '2-digit' });
-        const unitClass = p.unitId === 'vanguard_rx' ? 'hero' : p.unitId === 'enemy_zaku' ? 'zaku' : p.unitId === 'enemy_gouf' ? 'gouf' : 'sazabi';
-        const unitName = p.unitName || (p.unitId === 'vanguard_rx' ? 'VX-01 VANGUARD' : p.unitId === 'enemy_zaku' ? 'KR-06 IRONCLAD' : p.unitId === 'enemy_gouf' ? 'TR-07 STORMBLADE' : 'NX-04 SOVEREIGN');
+        const isFleet = p.scope === 'all_units';
+        const fam = UNIT_REGISTRY[p.unitId]?.baseFamily || p.unitId;
+        const unitClass = isFleet ? 'fleet' : (fam === 'vanguard_rx' ? 'hero' : fam === 'enemy_zaku' ? 'zaku' : fam === 'enemy_gouf' ? 'gouf' : 'sazabi');
+        const unitName = isFleet
+          ? (p.allUnitsMode === 'unique' ? `🌐 ALL UNITS · UNIQUE (${p.unitCount || Object.keys(p.unitLoadouts || {}).length} SUITS)` : '🌐 ALL UNITS · ALL SAME')
+          : `🤖 SINGLE · ${p.unitName || p.unitId}`;
 
         const slots = p.slots || {};
         const equippedCount = Object.values(slots).filter(Boolean).length;
+        const slotMetaLabel = isFleet
+          ? (p.allUnitsMode === 'unique' ? `🔀 ${p.unitCount || Object.keys(p.unitLoadouts || {}).length} Unique Suits` : `🎲 ${equippedCount}/8 Shared Slots`)
+          : `⚡ ${equippedCount}/8 Slots`;
 
         const slotPills = Object.entries(slotIconMap).map(([slotKey, label]) => {
           const isEquipped = !!slots[slotKey];
@@ -15613,7 +16274,7 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
         }).join('');
 
         return `
-          <div class="preset-card" data-preset-id="${escapePresetHtml(p.id)}">
+          <div class="preset-card ${isFleet ? 'scope-all' : 'scope-single'}" data-preset-id="${escapePresetHtml(p.id)}" data-preset-scope="${isFleet ? 'all_units' : 'single'}">
             <div class="preset-card-top">
               <span class="preset-unit-badge ${unitClass}">${escapePresetHtml(unitName)}</span>
               <span class="preset-date">${escapePresetHtml(dateStr)}</span>
@@ -15626,16 +16287,16 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
             </div>
             <div class="preset-meta-row">
               <span class="preset-tag">🤺 ${escapePresetHtml(p.stance || 'Sentinel')}</span>
-              <span class="preset-tag" style="color:var(--accent-gold);border-color:rgba(251,191,36,0.3);">⚡ ${equippedCount}/8 Slots</span>
+              <span class="preset-tag" style="color:var(--accent-gold);border-color:rgba(251,191,36,0.3);">${slotMetaLabel}</span>
             </div>
             <div class="preset-slots-grid">
               ${slotPills}
             </div>
             <div class="preset-card-actions">
-              <button class="btn-equip-preset" onclick="window.__mechaEquipPreset('${escapePresetHtml(p.id)}')" title="Equip this custom kit in the 3D scene">
-                ⚡ EQUIP BUILD
+              <button class="btn-equip-preset ${isFleet ? 'fleet' : ''}" onclick="window.__mechaEquipPreset('${escapePresetHtml(p.id)}')" title="${isFleet ? 'Load this All-Units fleet build across All Mecha Units' : 'Load this build onto its Single Unit'}">
+                ${isFleet ? '🌐 LOAD ALL UNITS' : '⚡ LOAD SINGLE UNIT'}
               </button>
-              <button class="btn-preset-icon" onclick="window.__mechaOverwritePreset('${escapePresetHtml(p.id)}')" title="Update this preset with your current 3D kit">
+              <button class="btn-preset-icon" onclick="window.__mechaOverwritePreset('${escapePresetHtml(p.id)}')" title="Overwrite with current ${isFleet ? 'All-Units' : 'Single-Unit'} build">
                 🔄
               </button>
               <button class="btn-preset-icon" onclick="window.__mechaStartInlineRename('${escapePresetHtml(p.id)}')" title="Rename preset">
@@ -15657,22 +16318,28 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
       const presets = getSavedPresets();
       const target = presets.find(x => x.id === presetId);
       if (!target) return;
-      const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
-      const slots = {};
-      ['head_sensor', 'chest_armor', 'shoulder_pods', 'dorsal_pack', 'aux_weapon', 'aux_shield', 'waist_ordnance', 'leg_thrusters'].forEach(k => {
-        slots[k] = state.slotOccupancy[k] || null;
-      });
-      target.unitId = state.activeUnitId;
-      target.unitName = unitSpec.name;
+      if (target.scope === 'all_units') {
+        const fleet = _buildAllUnitsPayload();
+        target.allUnitsMode = fleet.allUnitsMode;
+        target.unitCount = fleet.unitCount;
+        target.unitLoadouts = fleet.unitLoadouts;
+        target.slots = fleet.slots;
+        target.unitName = fleet.allUnitsMode === 'unique' ? `ALL UNITS · UNIQUE (${fleet.unitCount})` : 'ALL UNITS · ALL SAME';
+      } else {
+        const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
+        target.scope = 'single';
+        target.unitId = state.activeUnitId;
+        target.unitName = unitSpec.name;
+        target.slots = _readCurrentSingleSlots();
+      }
       target.stance = state.activeStance;
       target.renderMode = state.renderMode;
       target.env = state.activeEnv;
-      target.slots = slots;
       target.updatedAt = Date.now();
       savePresetsToStorage(presets);
       renderPresetsList();
       battleAudio?.playGunplaSnapClick();
-      showToast(`🔄 UPDATED CONFIG: "${target.name}"`, true);
+      showToast(`🔄 UPDATED ${target.scope === 'all_units' ? 'ALL-UNITS' : 'SINGLE-UNIT'} CONFIG: "${target.name}"`, true);
     }
 
     // Window globals for inline onclick handlers in generated preset cards
@@ -15710,14 +16377,32 @@ function _runUniversalCollisionSolver(slotGroup, mountedModels, part) {
     window.__mechaCancelInlineRename = () => renderPresetsList();
 
     // Bind Loadout UI controls
-    document.getElementById('btn-open-loadouts')?.addEventListener('click', openLoadoutModal);
+    document.getElementById('btn-open-loadouts')?.addEventListener('click', () => openLoadoutModal());
     document.getElementById('btn-close-loadouts')?.addEventListener('click', closeLoadoutModal);
-    document.getElementById('btn-drawer-open-vault')?.addEventListener('click', openLoadoutModal);
+    document.getElementById('btn-drawer-open-vault')?.addEventListener('click', () => openLoadoutModal());
+    document.getElementById('loadout-scope-bar')?.addEventListener('click', (e) => {
+      const b = e.target.closest('.loadout-scope-btn');
+      if (!b) return;
+      activeSaveScope = b.dataset.saveScope === 'all_units' ? 'all_units' : 'single';
+      syncVaultSaveScopeUi();
+      if (inputPresetName) {
+        const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
+        const isUniq = Boolean(state.lineupUniqueLoadouts && state.unitCustomLoadouts?.size > 0);
+        inputPresetName.placeholder = activeSaveScope === 'all_units'
+          ? (isUniq ? 'Enter All-Units Unique Fleet Name...' : 'Enter All-Units Shared Fleet Name...')
+          : `Enter Single-Unit Name for ${unitSpec.name}...`;
+      }
+    });
     document.getElementById('btn-drawer-save-build')?.addEventListener('click', () => {
-      openLoadoutModal();
+      const prefScope = (state.lineupMode || (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.size > 0)) ? 'all_units' : 'single';
+      openLoadoutModal(prefScope);
       const unitSpec = UNIT_REGISTRY[state.activeUnitId] || UNIT_REGISTRY.vanguard_rx;
       if (inputPresetName) {
-        inputPresetName.value = `${unitSpec.name} Custom #${getSavedPresets().length + 1}`;
+        const presets = getSavedPresets();
+        const isUniq = Boolean(state.lineupUniqueLoadouts && state.unitCustomLoadouts?.size > 0);
+        inputPresetName.value = prefScope === 'all_units'
+          ? `${isUniq ? 'All-Units Unique' : 'All-Units Shared'} #${presets.filter(p => p.scope === 'all_units').length + 1}`
+          : `${unitSpec.name} Custom #${presets.filter(p => p.scope !== 'all_units').length + 1}`;
         inputPresetName.focus();
         inputPresetName.select();
       }
@@ -30552,7 +31237,19 @@ window.__mixamoCatalog = {
       const battlePool = [];
       const showProgress = desiredIds.length > 6;
       if (showProgress && typeof loadingOverlay !== 'undefined' && loadingOverlay) {
-        loadingLabel.innerText = `DEPLOYING ${desiredIds.length} COMBATANTS TO ORBITAL ARENA...`;
+        const stgName = (battleEngine.stagePreset || 'futuristic_city') === 'futuristic_city' ? 'NEO-RIPTON ARENA' : 'ORBITAL ARENA';
+        const pm = battleEngine.pilotDeployMeta;
+        if (pm) {
+          if (pm.allHumans) {
+            loadingLabel.innerText = `DEPLOYING 1 PILOT + ${pm.openSlots} OPEN P2P SLOTS TO ${stgName}...`;
+          } else if (pm.openDropIn && pm.openSlots > 0) {
+            loadingLabel.innerText = `DEPLOYING ${pm.activeCount} COMBATANTS (1 YOU + ${pm.aiCount} AI · ${pm.openSlots} OPEN SLOTS) TO ${stgName}...`;
+          } else {
+            loadingLabel.innerText = `DEPLOYING ${pm.activeCount} COMBATANTS (1 YOU + ${pm.aiCount} AI) TO ${stgName}...`;
+          }
+        } else {
+          loadingLabel.innerText = `DEPLOYING ${desiredIds.length} COMBATANTS TO ${stgName}...`;
+        }
         loadingOverlay.style.display = 'flex';
         loadingOverlay.style.opacity = '1';
       }
@@ -30616,6 +31313,10 @@ window.__mixamoCatalog = {
           return;
         }
         // Guarantee single-unit hangar chassis is hidden & clean runway layout before snapshotting lineup coordinates
+        state.battleSetupMode = false;
+        state.battleCustomizing = false;
+        document.body.classList.remove('battle-setup-mode');
+        document.getElementById('btn-battle-return-setup')?.classList.remove('show');
         if (typeof mechaRoot !== 'undefined' && mechaRoot) mechaRoot.visible = false;
         if (typeof layoutLineup === 'function') layoutLineup(state.lineupUnits);
 
@@ -31142,19 +31843,25 @@ window.__mixamoCatalog = {
       }
 
       if (!listEl) return;
+      const pmNow = battleEngine.playMode || 'all_ai';
+      const isPilotPlay = pmNow !== 'all_ai';
       listEl.innerHTML = '';
       for (let i = 0; i < targetN; i++) {
         const wrap = document.createElement('div');
-        wrap.className = 'ffa-slot-wrap';
+        wrap.className = 'ffa-slot-wrap' + (i === 0 ? ' is-player-slot' : '');
         const idxSpan = document.createElement('span');
         idxSpan.className = 'ffa-slot-idx';
-        idxSpan.textContent = `#${i + 1}`;
+        idxSpan.textContent = (i === 0 && isPilotPlay) ? 'YOU' : `#${i + 1}`;
         const sel = document.createElement('select');
         sel.className = 'bmatch-select full';
         sel.setAttribute('aria-label', `Battle Royale Fighter ${i + 1}`);
         _populateBattleSelect(sel, allIds, battleEngine.ffaRoster[i]);
         sel.addEventListener('change', (e) => {
           const nextId = e.target.value;
+          if (i === 0 && typeof window.selectBattleArenaUnit === 'function') {
+            window.selectBattleArenaUnit(nextId, { notify: true });
+            return;
+          }
           const prevId = battleEngine.ffaRoster[i];
           const dupIdx = battleEngine.ffaRoster.indexOf(nextId);
           if (dupIdx >= 0 && dupIdx !== i) {
@@ -31304,6 +32011,10 @@ window.__mixamoCatalog = {
           bCapHint.textContent = '';
         }
       }
+      const bMode = battleEngine.matchMode || 'ffa';
+      if (typeof syncBattleSelectedUnitCard === 'function') syncBattleSelectedUnitCard();
+      const firstFfaIdx = document.querySelector('#ffa-roster-list .ffa-slot-wrap.is-player-slot .ffa-slot-idx');
+      if (firstFfaIdx) firstFfaIdx.textContent = (pm !== 'all_ai') ? 'YOU' : '#1';
       if (titleEl) {
         if (pm === 'pilot_human_only' || (pm === 'pilot_mp' && aiCount === 0)) {
           titleEl.textContent = '👥 START ONLINE MULTIPLAYER — ALL HUMANS (0 AI)';
@@ -31350,9 +32061,87 @@ window.__mixamoCatalog = {
       });
     });
 
+    const _countBattleUnitCustomParts = (uid) => {
+      if (state.lineupUniqueLoadouts && state.unitCustomLoadouts?.has?.(uid)) {
+        return state.unitCustomLoadouts.get(uid).size || 0;
+      }
+      return (uid === state.activeUnitId && state.equippedPacks) ? (state.equippedPacks.size || 0) : 0;
+    };
+
+    function syncBattleSelectedUnitCard() {
+      const m = battleEngine.matchMode || 'ffa';
+      const uid = state.activeUnitId
+        || (m === '1v1' ? battleEngine.duelP1 : (m === '2v2' ? battleEngine.teamA?.[0] : battleEngine.ffaRoster?.[0]))
+        || 'vanguard_rx';
+      const nameEl = document.getElementById('lbl-battle-selected-name');
+      const partsEl = document.getElementById('lbl-battle-selected-parts');
+      const sp = UNIT_REGISTRY[uid];
+      if (nameEl) nameEl.textContent = sp ? `You selected "${sp.name}"` : _unitOptionLabel(uid);
+      if (partsEl) {
+        const cnt = _countBattleUnitCustomParts(uid);
+        partsEl.textContent = cnt > 0
+          ? `${cnt}/8 Custom Parts Equipped`
+          : '0/8 Custom Parts (Stock Loadout)';
+      }
+      document.querySelectorAll('#unit-roster .unit-btn').forEach(b => {
+        const isSel = b.dataset.unit === uid;
+        if (state.battleSetupMode) {
+          b.classList.toggle('active', isSel);
+          b.classList.toggle('battle-selected', isSel);
+        } else {
+          b.classList.remove('battle-selected');
+        }
+      });
+    }
+
+    window.selectBattleArenaUnit = function selectBattleArenaUnit(unitId, opts = {}) {
+      const allIds = typeof getAllLineupUnitIds === 'function' ? getAllLineupUnitIds() : Object.keys(UNIT_REGISTRY);
+      const spec = UNIT_REGISTRY[unitId];
+      if (!spec) return;
+      const prevId = state.activeUnitId;
+      state.activeUnitId = unitId;
+      if (typeof pilotEngine !== 'undefined' && pilotEngine) pilotEngine.selectedUnitId = unitId;
+
+      // Sync selected unit into Slot #1 across ALL 3 match formats (swap-dedup, zero clones!)
+      const ffa = Array.isArray(battleEngine.ffaRoster) ? [...battleEngine.ffaRoster] : [];
+      const fDup = ffa.indexOf(unitId);
+      if (fDup > 0) { ffa[fDup] = ffa[0] || prevId; ffa[0] = unitId; }
+      else if (fDup < 0) { ffa[0] = unitId; }
+      battleEngine.ffaRoster = _ensureDistinctIds(ffa, Math.max(2, battleEngine.ffaCount || 4), allIds);
+
+      if (battleEngine.duelP2 === unitId) battleEngine.duelP2 = battleEngine.duelP1 || prevId || allIds.find(x => x !== unitId);
+      battleEngine.duelP1 = unitId;
+
+      const tFlat = [battleEngine.teamA?.[0], battleEngine.teamA?.[1], battleEngine.teamB?.[0], battleEngine.teamB?.[1]];
+      const tDup = tFlat.indexOf(unitId);
+      if (tDup > 0) { tFlat[tDup] = tFlat[0] || prevId; }
+      tFlat[0] = unitId;
+      const tNorm = _ensureDistinctIds(tFlat, Math.min(4, allIds.length), allIds);
+      battleEngine.teamA = [tNorm[0], tNorm[1]].filter(Boolean);
+      battleEngine.teamB = [tNorm[2], tNorm[3]].filter(Boolean);
+
+      refreshDynamicBattleSelectors();
+      syncBattleSelectedUnitCard();
+      const card = document.getElementById('battle-selected-unit-card');
+      if (card) {
+        card.classList.remove('pulse');
+        void card.offsetWidth;
+        card.classList.add('pulse');
+        setTimeout(() => card.classList.remove('pulse'), 520);
+      }
+      if (opts.notify !== false && typeof showToast === 'function') {
+        showToast(`✅ You selected "${spec.name}" — Customize parts or click START BATTLE`, true);
+      }
+    };
+    window._countBattleUnitCustomParts = _countBattleUnitCustomParts;
+
     const _sel1v1P1 = document.getElementById('sel-1v1-p1');
     const _sel1v1P2 = document.getElementById('sel-1v1-p2');
     _sel1v1P1?.addEventListener('change', () => {
+      if (typeof window.selectBattleArenaUnit === 'function') {
+        window.selectBattleArenaUnit(_sel1v1P1.value, { notify: true });
+        return;
+      }
       const prev = battleEngine.duelP1;
       battleEngine.duelP1 = _sel1v1P1.value;
       if (battleEngine.duelP1 === battleEngine.duelP2) {
@@ -31400,6 +32189,10 @@ window.__mixamoCatalog = {
     ];
     _2v2Slots.forEach((slotCfg, sPos) => {
       document.getElementById(slotCfg.elId)?.addEventListener('change', (e) => {
+        if (sPos === 0 && typeof window.selectBattleArenaUnit === 'function') {
+          window.selectBattleArenaUnit(e.target.value, { notify: true });
+          return;
+        }
         const flat = [battleEngine.teamA[0], battleEngine.teamA[1], battleEngine.teamB[0], battleEngine.teamB[1]];
         const prevId = flat[sPos];
         const nextId = e.target.value;
@@ -31498,6 +32291,7 @@ window.__mixamoCatalog = {
     document.getElementById('btn-start-battle')?.addEventListener('click', () => {
       const pm = battleEngine.playMode || 'all_ai';
       if (pm === 'all_ai') {
+        battleEngine.pilotDeployMeta = null;
         enterBattleRoyale();
       } else if (typeof window.enterPilotMode === 'function') {
         const m = battleEngine.matchMode || 'ffa';
@@ -32626,6 +33420,9 @@ async function enterPilotMode(unitId, opts = {}) {
   battleEngine.rosterMode = count === 2 ? '1v1' : (count >= 16 ? '20p_royale' : '4ffa');
   battleEngine.desiredUnitCount = count;
   battleEngine.pilotFocusUnitId = chosenId;
+  const activeCombatants = allHumans ? 1 : Math.min(20, 1 + aiCount);
+  const openReserveSlots = openDropIn ? Math.max(0, count - activeCombatants) : 0;
+  battleEngine.pilotDeployMeta = { activeCount: activeCombatants, aiCount: allHumans ? 0 : aiCount, openSlots: openReserveSlots, allHumans, openDropIn };
 
   pilotEngine.savedCam = { near: camera.near, far: camera.far, fov: camera.fov };
   if (typeof gtaoPass !== 'undefined' && gtaoPass) pilotEngine.savedGtao = gtaoPass.enabled;
@@ -32740,6 +33537,7 @@ function exitPilotMode(restoreCamera = true) {
   battleEngine.pilotAllHumans = false;
   battleEngine.pilotFocusUnitId = null;
   battleEngine.desiredUnitCount = null;
+  battleEngine.pilotDeployMeta = null;
   battleEngine._exitingFromPilot = true;
   if (typeof exitBattleRoyale === 'function') exitBattleRoyale(restoreCamera);
   battleEngine._exitingFromPilot = false;
@@ -32795,6 +33593,22 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
   const modeSel = document.getElementById('sel-pilot-mode');
   const aiInp = document.getElementById('input-pilot-ai-count');
 
+  const syncPilotSelectedBanner = (pulse = false) => {
+    const uid = pilotEngine.selectedUnitId || state.activeUnitId || 'vanguard_rx';
+    const sp = (typeof UNIT_REGISTRY !== 'undefined' && UNIT_REGISTRY[uid]) || { name: uid };
+    const nameEl = document.getElementById('lbl-pilot-selected-name');
+    const partsEl = document.getElementById('lbl-pilot-selected-parts');
+    if (nameEl) nameEl.textContent = `✓ You selected "${sp.name || uid}"`;
+    if (partsEl) {
+      const cnt = window._countBattleUnitCustomParts?.(uid) ?? (uid === state.activeUnitId ? (state.equippedPacks?.size || 0) : 0);
+      partsEl.textContent = cnt > 0 ? `${cnt}/8 Custom Parts Equipped` : '0/8 Custom Parts (Stock)';
+    }
+    if (pulse) {
+      const bn = document.getElementById('pilot-selected-unit-banner');
+      if (bn) { bn.classList.remove('pulse'); void bn.offsetWidth; bn.classList.add('pulse'); setTimeout(() => bn.classList.remove('pulse'), 520); }
+    }
+  };
+
   const renderRoster = () => {
     if (!grid || typeof UNIT_REGISTRY === 'undefined') return;
     const q = (searchEl?.value || '').trim().toLowerCase();
@@ -32811,14 +33625,19 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
     grid.innerHTML = specs.map(sp => (
       `<button type="button" class="pl-unit-btn ${sp.id === pilotEngine.selectedUnitId ? 'selected' : ''}" data-puid="${sp.id}">${sp.name || sp.id}</button>`
     )).join('');
+    syncPilotSelectedBanner(false);
   };
   window._renderPilotLobbyRoster = renderRoster;
 
   grid?.addEventListener('click', (e) => {
     const btn = e.target?.closest?.('.pl-unit-btn');
     if (!btn) return;
-    pilotEngine.selectedUnitId = btn.dataset.puid;
+    const uid = btn.dataset.puid;
+    pilotEngine.selectedUnitId = uid;
     renderRoster();
+    syncPilotSelectedBanner(true);
+    const sp = typeof UNIT_REGISTRY !== 'undefined' ? UNIT_REGISTRY[uid] : null;
+    if (typeof showToast === 'function') showToast(`✅ You selected "${sp?.name || uid}"`, true);
     if (window.pilotP2P?.roomHandle) window.pilotP2P.broadcastCallsignUpdate?.();
   });
   searchEl?.addEventListener('keydown', (e) => e.stopPropagation());
@@ -33044,6 +33863,7 @@ window.switchPilotWeaponSlot = switchPilotWeaponSlot;
       battleEngine.matchMode = 'ffa';
       battleEngine.ffaCount = Math.max(2, Math.min(20, aiCount + 1));
       battleEngine.desiredUnitCount = battleEngine.ffaCount;
+      battleEngine.pilotDeployMeta = null;
       battleEngine.pilotFocusUnitId = null;
       if (typeof enterBattleRoyale === 'function') enterBattleRoyale();
       return;
@@ -37512,6 +38332,10 @@ async function loadLocalExperimentUnits() {
           btn.innerHTML = `<span>${icon} ${u.name}${badgeHtml}</span>` +
             `<span class="u-sub">${famLabel} • ${u.heightStr?.split(' ')[0] || '18.6'}m</span>`;
           btn.addEventListener('click', () => {
+            if (state.battleSetupMode && typeof window.selectBattleArenaUnit === 'function') {
+              window.selectBattleArenaUnit(btn.dataset.unit, { notify: true });
+              return;
+            }
             if (state.lineupMode) {
               if (btn.dataset.unit === state.activeUnitId) exitLineup(true);
               else loadUnit(btn.dataset.unit);
