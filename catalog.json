@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Sampling-based algorithms for optimal motion planning",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261209_140252_sampling-based_algorithms_for",
+    "source_file": "main",
+    "timestamp": "2026-12-09T14:03:11.346733+00:00",
+    "dir_name": "20261209_140252_sampling-based_algorithms_for"
+  },
+  {
+    "topic": "Metall: A persistent memory allocator for data-centric analytics",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261209_130135_metall__a_persistent_memory_al",
+    "source_file": "main",
+    "timestamp": "2026-12-09T13:01:54.597654+00:00",
+    "dir_name": "20261209_130135_metall__a_persistent_memory_al"
+  },
+  {
     "topic": "XnYGZip: GPU-Native Spatial Coding for Error-Bounded Point Cloud Compression",
     "language": "C++",
     "folder": "cpp",
@@ -141,17 +163,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T14:02:44.926965+00:00",
     "dir_name": "20261208_140226_wards_hierarchical_agglomerati"
-  },
-  {
-    "topic": "Sampling-based algorithms for optimal motion planning",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261208_130127_sampling-based_algorithms_for",
-    "source_file": "main",
-    "timestamp": "2026-12-08T13:01:45.156516+00:00",
-    "dir_name": "20261208_130127_sampling-based_algorithms_for"
   },
   {
     "topic": "Algorithms with predictions",
