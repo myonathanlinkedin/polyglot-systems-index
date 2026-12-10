@@ -1,5 +1,27 @@
 [
   {
+    "topic": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261210_230215_pdg__a_power-decoupled_graph_i",
+    "source_file": "main",
+    "timestamp": "2026-12-10T23:02:33.590639+00:00",
+    "dir_name": "20261210_230215_pdg__a_power-decoupled_graph_i"
+  },
+  {
+    "topic": "A 5/6-Approximation Algorithm for General Weighted MAX-SAT",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261210_210136_a_5_6-approximation_algorithm",
+    "source_file": "main",
+    "timestamp": "2026-12-10T21:01:52.569509+00:00",
+    "dir_name": "20261210_210136_a_5_6-approximation_algorithm"
+  },
+  {
     "topic": "Algorithms with predictions",
     "language": "Haskell",
     "folder": "haskell",
