@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Ubiquitous B-Tree",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261210_080252_ubiquitous_b-tree",
+    "source_file": "main",
+    "timestamp": "2026-12-10T08:03:12.823942+00:00",
+    "dir_name": "20261210_080252_ubiquitous_b-tree"
+  },
+  {
+    "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261210_050228_a_fast__lock-free_approach_for",
+    "source_file": "main",
+    "timestamp": "2026-12-10T05:02:41.680709+00:00",
+    "dir_name": "20261210_050228_a_fast__lock-free_approach_for"
+  },
+  {
+    "topic": "Efficiently computing static single assignment form and the control dependence graph",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261210_050127_efficiently_computing_static_s",
+    "source_file": "main",
+    "timestamp": "2026-12-10T05:01:42.604924+00:00",
+    "dir_name": "20261210_050127_efficiently_computing_static_s"
+  },
+  {
     "topic": "scp DS /scp \u2010 scp LSM /scp \u2010Tree: scp SSTable /scp \u2010Decoupled scp LSM /scp \u2010Tree",
     "language": "Go",
     "folder": "go",
@@ -495,17 +528,6 @@
     "dir_name": "20261206_050248_a_hybrid_parallel_algorithm_fo"
   },
   {
-    "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261206_050112_a_fast__lock-free_approach_for",
-    "source_file": "main",
-    "timestamp": "2026-12-06T05:01:29.659711+00:00",
-    "dir_name": "20261206_050112_a_fast__lock-free_approach_for"
-  },
-  {
     "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
     "language": "TypeScript",
     "folder": "typescript",
@@ -834,17 +856,6 @@
     "source_file": "main",
     "timestamp": "2026-12-02T17:01:46.959408+00:00",
     "dir_name": "20261202_170128_weighted_steiner_tree_in_subex"
-  },
-  {
-    "topic": "Ubiquitous B-Tree",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261202_140250_ubiquitous_b-tree",
-    "source_file": "main",
-    "timestamp": "2026-12-02T14:03:05.000283+00:00",
-    "dir_name": "20261202_140250_ubiquitous_b-tree"
   },
   {
     "topic": "Graph neural networks: A review of methods and applications",
