@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Efficiently computing static single assignment form and the control dependence graph",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261210_050127_efficiently_computing_static_s",
+    "source_file": "main",
+    "timestamp": "2026-12-10T05:01:42.604924+00:00",
+    "dir_name": "20261210_050127_efficiently_computing_static_s"
+  },
+  {
     "topic": "scp DS /scp \u2010 scp LSM /scp \u2010Tree: scp SSTable /scp \u2010Decoupled scp LSM /scp \u2010Tree",
     "language": "Go",
     "folder": "go",
