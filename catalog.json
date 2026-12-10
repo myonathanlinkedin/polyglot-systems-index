@@ -1,5 +1,16 @@
 [
   {
+    "topic": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261210_170138_maxsim_is_not_one_function__li",
+    "source_file": "main",
+    "timestamp": "2026-12-10T17:02:03.964030+00:00",
+    "dir_name": "20261210_170138_maxsim_is_not_one_function__li"
+  },
+  {
     "topic": "HEALPix: A Framework for High\u2010Resolution Discretization and Fast Analysis of Data Distributed",
     "language": "Rust",
     "folder": "rust",
