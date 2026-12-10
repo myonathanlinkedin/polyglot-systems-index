@@ -2275,6 +2275,97 @@ text-overflow: ellipsis;
 box-shadow: 0 8px 26px rgba(0, 0, 0, 0.6), 0 0 18px rgba(0, 229, 255, 0.22);
 }
 
+.auto-gfx-notice {
+position: fixed;
+bottom: 90px;
+left: 50%;
+transform: translateX(-50%);
+z-index: 165;
+display: none;
+flex-direction: column;
+gap: 7px;
+width: min(92vw, 420px);
+padding: 12px 14px;
+border-radius: 12px;
+background: rgba(8, 14, 28, 0.96);
+border: 1px solid rgba(56, 189, 248, 0.55);
+box-shadow: 0 14px 36px rgba(0, 0, 0, 0.68), 0 0 22px rgba(0, 229, 255, 0.16);
+backdrop-filter: blur(12px);
+pointer-events: auto;
+}
+
+.auto-gfx-notice.visible {
+display: flex;
+}
+
+.auto-gfx-head {
+display: flex;
+align-items: center;
+justify-content: space-between;
+gap: 8px;
+flex-wrap: wrap;
+}
+
+.auto-gfx-title {
+font-family: var(--font-display);
+font-size: 11px;
+font-weight: 800;
+color: #38bdf8;
+letter-spacing: 0.6px;
+}
+
+.auto-gfx-pill {
+font-family: var(--font-mono);
+font-size: 9.2px;
+font-weight: 700;
+color: #e0f2fe;
+background: rgba(14, 165, 233, 0.2);
+border: 1px solid rgba(56, 189, 248, 0.45);
+border-radius: 99px;
+padding: 2px 8px;
+}
+
+.auto-gfx-msg {
+margin: 0;
+font-family: var(--font-ui);
+font-size: 11.4px;
+line-height: 1.45;
+color: #cbd5e1;
+}
+
+.auto-gfx-actions {
+display: flex;
+justify-content: flex-end;
+gap: 8px;
+margin-top: 2px;
+}
+
+.auto-gfx-btn {
+font-family: var(--font-mono);
+font-size: 10px;
+font-weight: 700;
+border-radius: 7px;
+padding: 6px 12px;
+cursor: pointer;
+transition: filter 0.15s ease, transform 0.1s ease;
+}
+
+.auto-gfx-btn:hover {
+filter: brightness(1.12);
+}
+
+.auto-gfx-btn.secondary {
+background: rgba(255, 255, 255, 0.06);
+border: 1px solid rgba(148, 163, 184, 0.35);
+color: #e2e8f0;
+}
+
+.auto-gfx-btn.primary {
+background: linear-gradient(120deg, #0284c7, #0ea5e9);
+border: 1px solid rgba(56, 189, 248, 0.8);
+color: #ffffff;
+}
+
 /* Teardown 3D Engineering Callout Leaders Overlay */
 #callout-layer {
 position: fixed;
@@ -2497,6 +2588,7 @@ body.wallpaper-capture-clean #callout-layer,
 body.wallpaper-capture-clean #lineup-labels-layer,
 body.wallpaper-capture-clean #battle-hud-layer,
 body.wallpaper-capture-clean #pilot-hud-layer,
+body.wallpaper-capture-clean #auto-gfx-notice,
 body.wallpaper-capture-clean #btn-restore-top {
 opacity: 0 !important;
 pointer-events: none !important;
@@ -2814,6 +2906,18 @@ max-width: none;
 
 .mecha-toast {
 bottom: 132px;
+white-space: normal;
+text-align: center;
+border-radius: 14px;
+line-height: 1.38;
+max-width: min(92vw, 440px);
+width: max-content;
+}
+
+.auto-gfx-notice {
+bottom: 136px;
+width: calc(100vw - 24px);
+max-width: 390px;
 }
 
 .guide-grid {
@@ -5725,8 +5829,8 @@ grid-template-columns: 1fr;
       <p style="font-size:11.4px;color:#e2e8f0;line-height:1.6;">
         Explore a <strong>browser-native WebGL 3D customization and real-time combat arena</strong> with
         <strong>zero installation</strong> on Desktop and Mobile. Assemble custom loadouts from an ever-growing
-        roster of <strong>60+ tactical mecha frames</strong> and <strong>1,174+ modular 8-zone snap-fit parts</strong>
-        powered by agentic synthesis, then drop straight into <strong>20-player real-time multiplayer</strong>,
+        roster of <strong><span id="guide-unit-count">60</span> tactical mecha frames</strong> and <strong><span id="guide-part-count">1,264</span> modular <span id="guide-zone-count">8</span>-zone snap-fit parts</strong>
+        powered by agentic synthesis, then drop straight into <strong><span class="guide-max-players">20</span>-player real-time multiplayer</strong>,
         <strong>Solo vs AI</strong>, or <strong>All-AI Spectator Battle Royale</strong> across playable 3rd-Person (TPP)
         and 1st-Person (FPP) cameras.
       </p>
@@ -5735,7 +5839,7 @@ grid-template-columns: 1fr;
         <h4>🚀 KEY CAPABILITIES &amp; MULTIPLAYER FEATURES</h4>
         <ul style="margin:4px 0 0 16px;padding:0;font-size:10.5px;color:#dbe4f0;line-height:1.54;">
           <li style="margin-bottom:4px;">
-            <strong>20-Player Real-Time Multiplayer &amp; Flexible Lobbies:</strong> Launch straight into <strong>20P</strong>
+            <strong><span class="guide-max-players">20</span>-Player Real-Time Multiplayer &amp; Flexible Lobbies:</strong> Launch straight into <strong><span class="guide-max-players">20</span>P</strong>
             matches via 1-click invite links and room codes with optional AI backfill (<strong>Online MP + AI</strong>),
             pure <strong>All-Humans PvP</strong>, <strong>Solo vs AI</strong>, <strong>1v1</strong>, <strong>2v2</strong>,
             or <strong>All-AI Spectator Royale</strong>.
@@ -5747,18 +5851,18 @@ grid-template-columns: 1fr;
               shield bars</strong>.
           </li>
           <li style="margin-bottom:4px;">
-            <strong>Dynamic Combat, 72 Sword Forms &amp; Varied KOs:</strong> Unleash chained 72-style sword combos with
+            <strong>Dynamic Combat, <span class="guide-melee-count">106</span> Melee Forms &amp; Varied KOs:</strong> Unleash chained <span class="guide-melee-count">106</span>-form multi-class melee combos with
             luminous blade trails, reticle-accurate ballistic and rocket weapons, aerial booster flight, active shield guard,
             Overdrive finishers, and multi-angle KO takedown poses.
           </li>
           <li style="margin-bottom:4px;">
-            <strong>Two Playable 3D Arenas:</strong> Battle across the 2.1 km <strong>Neo-Ripton Daylight Metropolis</strong>
+            <strong><span id="guide-arena-count">2</span> Playable 3D Arenas:</strong> Battle across the 2.1 km <strong>Neo-Ripton Daylight Metropolis</strong>
             (multi-level rooftops, expressways, and launch apron) or the classic <strong>Orbital Containment Disc</strong>.
           </li>
           <li>
-            <strong>Cross-Device Parity &amp; Zero-HUD Media Capture:</strong> Full touch cockpit HUD for Mobile and
+            <strong>Cross-Device Adaptive Quality &amp; Zero-HUD Media Capture:</strong> Hardware-aware auto-scaling (including ultra-light <strong>ECO Flat</strong> fallback for constrained devices), full touch cockpit HUD for Mobile and
             keyboard/mouse controls for Desktop, plus 1-click <strong>MP4 + audio video recording</strong> and
-            <strong>Zero-HUD HD Wallpaper capture</strong> directly mid-battle or in the hangar.
+            <strong>Zero-HUD HD Wallpaper capture</strong>.
           </li>
         </ul>
       </div>
@@ -5779,9 +5883,9 @@ grid-template-columns: 1fr;
             <strong>ALL UNIQUE</strong>, and <strong>Loadout Vault</strong> saved presets + JSON backup.</p>
         </div>
         <div class="guide-card">
-          <h4>⚔️ BATTLE ARENA &amp; 20P DROP-IN MULTIPLAYER</h4>
+          <h4>⚔️ BATTLE ARENA &amp; <span class="guide-max-players">20</span>P DROP-IN MULTIPLAYER</h4>
           <p>Choose your location (<strong>Neo-Ripton City</strong> or <strong>Orbital Disc</strong>), unit roster, and
-            total combatants up to <strong>20 players</strong>. Share your room invite link so friends join into
+            total combatants up to <strong><span class="guide-max-players">20</span> players</strong>. Share your room invite link so friends join into
             open human slots alongside protected AI bots on either Desktop or Mobile.</p>
         </div>
         <div class="guide-card">
@@ -5804,7 +5908,7 @@ grid-template-columns: 1fr;
       <div
         style="display:flex;justify-content:space-between;align-items:center;gap:10px;border-top:1px solid rgba(255,255,255,0.08);padding-top:12px;flex-wrap:wrap;">
         <span style="font-family:var(--font-mono);font-size:9.3px;color:var(--accent-green);">● ZERO-INSTALL WEBGL •
-          20P REAL-TIME MULTIPLAYER • DESKTOP &amp; MOBILE</span>
+          <span class="guide-max-players">20</span>P REAL-TIME MULTIPLAYER • DESKTOP &amp; MOBILE</span>
         <button id="btn-dismiss-guide" class="action-btn active" style="padding:7px 16px;font-size:10.5px;">Enter
           Hangar</button>
       </div>
@@ -5886,6 +5990,17 @@ grid-template-columns: 1fr;
     </div>
   </div>
   <div id="mecha-toast" class="mecha-toast"></div>
+  <div id="auto-gfx-notice" class="auto-gfx-notice" role="status" aria-live="polite" aria-hidden="true">
+    <div class="auto-gfx-head">
+      <span class="auto-gfx-title">⚡ Adaptive Performance Active</span>
+      <span id="auto-gfx-tier-pill" class="auto-gfx-pill">ECO • FLAT 60FPS</span>
+    </div>
+    <p id="auto-gfx-msg" class="auto-gfx-msg"></p>
+    <div class="auto-gfx-actions">
+      <button type="button" id="btn-auto-gfx-settings" class="auto-gfx-btn secondary">GFX Settings</button>
+      <button type="button" id="btn-auto-gfx-ok" class="auto-gfx-btn primary">OK, Got It</button>
+    </div>
+  </div>
 
   <!-- Persistent Application Menu Visibility Bar (Show/Hide & Show/Hide All) -->
   <nav id="hud-vis-bar" aria-label="Menu Visibility Controls">
@@ -6306,16 +6421,17 @@ grid-template-columns: 1fr;
       <span>GRAPHICS QUALITY PRESET</span>
       <div class="title-actions">
         <button id="gpu-tier-badge" type="button"
-          title="Active WebGL Quality Tier (Click to cycle LOW / MEDIUM / HIGH / ULTRA)"
+          title="Active WebGL Quality Tier (Click to cycle ECO / LOW / MEDIUM / HIGH / ULTRA)"
           style="background: rgba(0,229,255,0.12); border: 1px solid rgba(0,229,255,0.35); border-radius: 4px; padding: 1px 6px; cursor: pointer; font-family: var(--font-mono); font-size: 8.5px; color: var(--accent-cyan); font-weight: 700;">HIGH</button>
         <button id="btn-hide-gfx" class="panel-close-x" title="Close Graphics Quality Panel">✕</button>
       </div>
     </div>
-    <div id="gfx-quality-grid" style="display:grid;grid-template-columns:repeat(4,1fr);gap:5px;margin-top:4px;">
-      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="LOW" title="LOW: 1.0x DPR • No Shadows • No Bloom • Max 60FPS Mobile" style="padding:6px 4px;font-size:9px;">LOW</button>
-      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="MEDIUM" title="MEDIUM: 1.25x DPR • 1K PCF Shadows • Balanced" style="padding:6px 4px;font-size:9px;">MED</button>
-      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="HIGH" title="HIGH: 1.6x DPR • 2K Soft Shadows • Selective HDR Bloom • Reflections" style="padding:6px 4px;font-size:9px;">HIGH</button>
-      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="ULTRA" title="ULTRA: 2.0x DPR • 4K Soft Shadows • Real-Time GTAO • HDR Bloom • Reflections" style="padding:6px 4px;font-size:9px;">ULTRA</button>
+    <div id="gfx-quality-grid" style="display:grid;grid-template-columns:repeat(5,1fr);gap:4px;margin-top:4px;">
+      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="ECO" title="ECO (FLAT): 0.72x DPR • Flat Direct Lighting • No IBL/Shadows/Bloom • Max Battery &amp; Low-End Hardware Smoothness" style="padding:6px 2px;font-size:8.5px;">ECO</button>
+      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="LOW" title="LOW: 1.0x DPR • No Shadows • No Bloom • Max 60FPS Mobile" style="padding:6px 2px;font-size:8.5px;">LOW</button>
+      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="MEDIUM" title="MEDIUM: 1.25x DPR • 1K PCF Shadows • Balanced" style="padding:6px 2px;font-size:8.5px;">MED</button>
+      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="HIGH" title="HIGH: 1.6x DPR • 2K Soft Shadows • Selective HDR Bloom • Reflections" style="padding:6px 2px;font-size:8.5px;">HIGH</button>
+      <button type="button" class="mode-btn gfx-q-btn" data-gfx-tier="ULTRA" title="ULTRA: 2.0x DPR • 4K Soft Shadows • Real-Time GTAO • HDR Bloom • Reflections" style="padding:6px 2px;font-size:8.5px;">ULTRA</button>
     </div>
     <div id="gfx-tier-desc" style="font-family:var(--font-mono);font-size:8.3px;color:var(--text-muted);line-height:1.35;"></div>
   </aside>
@@ -7126,19 +7242,20 @@ grid-template-columns: 1fr;
       envScene.traverse((o) => { if (o.geometry) o.geometry.dispose(); if (o.material) o.material.dispose(); });
       return tex;
     }
-    scene.environment = createCinemaSoftboxEnvMap(renderer);
-    scene.environmentIntensity = 0.86;
-
-    // Async load RTX-Forged Float32 Studio Softbox HDRI (zero frame-0 stall; instant upgrade once ready)
-    (function loadForgedStudioHDRI() {
+    let _studioEnvTex = null;
+    let _hdriFetchStarted = false;
+    function loadForgedStudioHDRI() {
       const rgbeLoader = new RGBELoader();
       const applyHdr = (hdrTex) => {
         try {
           const pmrem = new THREE.PMREMGenerator(renderer);
           pmrem.compileEquirectangularShader();
-          const prevEnv = scene.environment;
+          const prevEnv = _studioEnvTex;
           const envRT = pmrem.fromEquirectangular(hdrTex);
-          scene.environment = envRT.texture;
+          _studioEnvTex = envRT.texture;
+          if (!state.gpuFlatMode) {
+            scene.environment = _studioEnvTex;
+          }
           hdrTex.dispose();
           pmrem.dispose();
           if (prevEnv && prevEnv.dispose) prevEnv.dispose();
@@ -7152,7 +7269,21 @@ grid-template-columns: 1fr;
           rgbeLoader.load('assets/mecha/textures/studio_mecha_softbox_1k.hdr', applyHdr, undefined, () => { });
         }
       );
-    })();
+    }
+    function ensureStudioEnvTex() {
+      if (!_studioEnvTex) {
+        _studioEnvTex = createCinemaSoftboxEnvMap(renderer);
+      }
+      if (!_hdriFetchStarted) {
+        _hdriFetchStarted = true;
+        if (isCoarseMobile && !state.gpuManualOverride) {
+          setTimeout(() => { if (!state.gpuFlatMode) loadForgedStudioHDRI(); }, 2200);
+        } else {
+          loadForgedStudioHDRI();
+        }
+      }
+      return _studioEnvTex;
+    }
 
     const camera = new THREE.PerspectiveCamera(38, window.innerWidth / window.innerHeight, 1.0, 2200.0);
     camera.position.set(115, 110, 240);
@@ -7254,53 +7385,73 @@ grid-template-columns: 1fr;
       }
     }
 
-    // Researched 4-Tier Three.js WebGL Graphics Quality Presets (LOW / MEDIUM / HIGH / ULTRA)
+    // Researched 5-Tier Adaptive Three.js WebGL Graphics Quality Presets (ECO/FLAT / LOW / MEDIUM / HIGH / ULTRA)
     const GPU_TIERS = {
+      ECO: {
+        dpr: 0.72, label: 'ECO • FLAT 60FPS', shadows: false, shadowType: THREE.BasicShadowMap,
+        shadowSize: 256, gtao: false, bloom: false, reflector: false, aniso: 1, vfxScale: 0.25, flatMode: true
+      },
       LOW: {
         dpr: 1.0, label: 'LOW • 60FPS', shadows: false, shadowType: THREE.BasicShadowMap,
-        shadowSize: 512, gtao: false, bloom: false, reflector: false, aniso: 1, vfxScale: 0.55
+        shadowSize: 512, gtao: false, bloom: false, reflector: false, aniso: 1, vfxScale: 0.55, flatMode: false
       },
       MEDIUM: {
         dpr: Math.min(window.devicePixelRatio || 1, 1.25), label: 'MEDIUM • 1K', shadows: true, shadowType: THREE.PCFShadowMap,
-        shadowSize: 1024, gtao: false, bloom: false, reflector: false, aniso: 4, vfxScale: 0.80
+        shadowSize: 1024, gtao: false, bloom: false, reflector: false, aniso: 4, vfxScale: 0.80, flatMode: false
       },
       HIGH: {
         dpr: Math.min(window.devicePixelRatio || 1, 1.6), label: 'HIGH • 2K BLOOM', shadows: true, shadowType: THREE.PCFSoftShadowMap,
-        shadowSize: 2048, gtao: false, bloom: true, reflector: true, aniso: 8, vfxScale: 1.0
+        shadowSize: 2048, gtao: false, bloom: true, reflector: true, aniso: 8, vfxScale: 1.0, flatMode: false
       },
       ULTRA: {
         dpr: Math.min(window.devicePixelRatio || 1, 2.0), label: 'ULTRA • 4K GTAO', shadows: true, shadowType: THREE.PCFSoftShadowMap,
-        shadowSize: 4096, gtao: true, bloom: true, reflector: true, aniso: 16, vfxScale: 1.25
+        shadowSize: 4096, gtao: true, bloom: true, reflector: true, aniso: 16, vfxScale: 1.25, flatMode: false
       }
     };
     const detectInitialGpuTier = () => {
       try {
         const saved = localStorage.getItem('mecha_gfx_quality');
-        if (saved && GPU_TIERS[saved]) return saved;
-        if (isCoarseMobile) return 'LOW';
+        if (saved && GPU_TIERS[saved]) {
+          state.gpuManualOverride = true;
+          return saved;
+        }
         const gl = renderer.getContext();
         const dbg = gl.getExtension('WEBGL_debug_renderer_info');
         const ren = dbg ? String(gl.getParameter(dbg.UNMASKED_RENDERER_WEBGL) || '') : '';
-        if (/swiftshader|llvmpipe|software|mesa/i.test(ren)) return 'LOW';
+        const cores = Number(navigator.hardwareConcurrency || 4);
+        const memGb = Number(navigator.deviceMemory || 8);
+        const maxTex = Number(renderer.capabilities?.maxTextureSize || 4096);
+        if (/swiftshader|llvmpipe|software|mesa|microsoft basic|virgl/i.test(ren) || maxTex < 4096) return 'ECO';
+        if (isCoarseMobile) {
+          if (cores <= 4 || memGb <= 3 || /mali-g5|adreno.*(50|61)|powervr/i.test(ren)) return 'ECO';
+          return 'LOW';
+        }
+        if (cores <= 2 || memGb <= 2) return 'ECO';
         if (/intel|uhd|iris|mali|adreno/i.test(ren) && !/rtx|gtx|radeon|apple/i.test(ren)) return 'MEDIUM';
-        if (/rtx|4090|4080|4070|3090|3080|apple m[234]/i.test(ren)) return 'ULTRA';
+        if (/rtx|4090|4080|4070|3090|3080|apple m[2345]/i.test(ren)) return 'ULTRA';
       } catch (_) { }
       return 'HIGH';
     };
+    state.gpuAutoNoticeShown = false;
+    state.gpuBootTs = performance.now();
     state.gpuTier = detectInitialGpuTier();
 
     let turntableReflector = null;
     let turntableGlossVeil = null;
 
     const gpuTierBadge = document.getElementById('gpu-tier-badge');
-    function applyGpuQualityTier(tierName, persist = false) {
-      const aliasMap = { MED: 'MEDIUM' };
+    function applyGpuQualityTier(tierName, persist = false, autoReason = null) {
+      const aliasMap = { MED: 'MEDIUM', FLAT: 'ECO' };
       const normKey = aliasMap[tierName] || tierName;
       const tKey = GPU_TIERS[normKey] ? normKey : 'MEDIUM';
       const tCfg = GPU_TIERS[tKey];
       state.gpuTier = tKey;
+      state.gpuFlatMode = Boolean(tCfg.flatMode);
       state.vfxQualityScale = tCfg.vfxScale;
-      if (persist) { try { localStorage.setItem('mecha_gfx_quality', tKey); } catch (_) { } }
+      if (persist) {
+        state.gpuManualOverride = true;
+        try { localStorage.setItem('mecha_gfx_quality', tKey); } catch (_) { }
+      }
       renderer.setPixelRatio(tCfg.dpr);
       renderer.shadowMap.enabled = tCfg.shadows;
       if (renderer.shadowMap.type !== tCfg.shadowType) {
@@ -7311,6 +7462,17 @@ grid-template-columns: 1fr;
       if (tCfg.shadows && keyLight.shadow.mapSize.width !== tCfg.shadowSize) {
         keyLight.shadow.mapSize.set(tCfg.shadowSize, tCfg.shadowSize);
         if (keyLight.shadow.map) { keyLight.shadow.map.dispose(); keyLight.shadow.map = null; }
+      }
+      if (tCfg.flatMode) {
+        scene.environment = null;
+        scene.environmentIntensity = 0.0;
+        if (scene.fog) scene.fog.density = 0.0;
+        hemiLight.intensity = 1.24;
+      } else {
+        scene.environment = ensureStudioEnvTex();
+        scene.environmentIntensity = 0.86;
+        if (scene.fog) scene.fog.density = 0.00062;
+        hemiLight.intensity = isCoarseMobile ? 0.82 : 0.68;
       }
       if (tCfg.gtao || tCfg.bloom) {
         initCinemaPostProcessing();
@@ -7328,21 +7490,68 @@ grid-template-columns: 1fr;
       const gfxTierDesc = document.getElementById('gfx-tier-desc');
       if (gfxTierDesc) {
         const descByTier = {
+          ECO: '0.72x DPR • Flat Direct Lighting • No IBL/Shadows/Bloom • Max Battery & Weak Hardware Smoothness',
           LOW: '1.0x DPR • No Shadows • No Bloom • Max 60FPS Mobile',
           MEDIUM: '1.25x DPR • 1K PCF Shadows • Balanced GPU Load',
           HIGH: '1.6x DPR • 2K Soft Shadows • HDR Bloom • Floor Reflections',
           ULTRA: '2.0x DPR • 4K Soft Shadows • GTAO • HDR Bloom • Reflections'
         };
-        gfxTierDesc.textContent = descByTier[tKey] || '';
+        const autoNote = autoReason ? ` (Auto-optimized: ${autoReason})` : '';
+        gfxTierDesc.textContent = (descByTier[tKey] || '') + autoNote;
       }
       document.querySelectorAll('.gfx-q-btn').forEach(btn => {
         btn.classList.toggle('active', btn.dataset.gfxTier === tKey);
       });
     }
 
+    function dismissAutoGfxNotice() {
+      const box = document.getElementById('auto-gfx-notice');
+      if (!box) return;
+      box.classList.remove('visible');
+      box.setAttribute('aria-hidden', 'true');
+    }
+    function showAutoGfxNotice(tierKey, reasonText, delayMs = 0) {
+      const label = GPU_TIERS[tierKey]?.label || tierKey;
+      const emit = () => {
+        const box = document.getElementById('auto-gfx-notice');
+        const pill = document.getElementById('auto-gfx-tier-pill');
+        const msgEl = document.getElementById('auto-gfx-msg');
+        if (box && msgEl) {
+          if (pill) pill.textContent = label;
+          msgEl.textContent = `Visual preset was automatically adjusted${reasonText ? ' (' + reasonText + ')' : ''} to keep 3D frame rates smooth on this device. You can switch quality anytime in GFX.`;
+          box.classList.add('visible');
+          box.setAttribute('aria-hidden', 'false');
+        } else if (typeof showToast === 'function') {
+          showToast(`⚡ Smooth Performance Mode: Visual settings adjusted to ${label}.`, true);
+        }
+      };
+      if (delayMs > 0) {
+        setTimeout(emit, delayMs);
+      } else {
+        emit();
+      }
+    }
+    document.getElementById('btn-auto-gfx-ok')?.addEventListener('click', dismissAutoGfxNotice);
+    document.getElementById('btn-auto-gfx-settings')?.addEventListener('click', () => {
+      dismissAutoGfxNotice();
+      if (state.menus) {
+        state.menus.allHidden = false;
+        state.menus.gfx = true;
+        if (window.innerWidth <= 960) {
+          state.menus.units = false;
+          state.menus.left = false;
+          state.menus.right = false;
+          state.menus.scene = false;
+        }
+        if (typeof syncMenuVisibility === 'function') syncMenuVisibility();
+      }
+    });
+    window.__mechaApplyGpuTier = applyGpuQualityTier;
+
     if (gpuTierBadge) {
       gpuTierBadge.addEventListener('click', () => {
-        const order = ['LOW', 'MEDIUM', 'HIGH', 'ULTRA'];
+        dismissAutoGfxNotice();
+        const order = ['ECO', 'LOW', 'MEDIUM', 'HIGH', 'ULTRA'];
         const nxt = order[(order.indexOf(state.gpuTier) + 1) % order.length];
         applyGpuQualityTier(nxt, true);
         showToast(`🖥️ Graphics Quality: ${GPU_TIERS[nxt].label}`, true);
@@ -7350,6 +7559,7 @@ grid-template-columns: 1fr;
     }
     document.querySelectorAll('.gfx-q-btn').forEach(btn => {
       btn.addEventListener('click', () => {
+        dismissAutoGfxNotice();
         const t = btn.dataset.gfxTier;
         if (!GPU_TIERS[t]) return;
         applyGpuQualityTier(t, true);
@@ -7357,6 +7567,10 @@ grid-template-columns: 1fr;
       });
     });
     applyGpuQualityTier(state.gpuTier, false);
+    if (state.gpuTier === 'ECO' && !state.gpuManualOverride) {
+      state.gpuAutoNoticeShown = true;
+      showAutoGfxNotice('ECO', 'lightweight hardware profile', 1200);
+    }
 
     function syncPostPassForMode() {
       const tCfg = GPU_TIERS[state.gpuTier] || GPU_TIERS.LOW;
@@ -7598,7 +7812,8 @@ grid-template-columns: 1fr;
     }
 
     // Async upgrade turntable with RTX-forged radial spun-steel albedo & roughness maps
-    (function loadForgedTurntableMaps() {
+    // Deferred on coarse mobile / ECO so the hero chassis GLB never competes for mobile bandwidth.
+    function loadForgedTurntableMaps() {
       const tl = new THREE.TextureLoader();
       const loadWithFallback = (fileName, isSRGB, onDone) => {
         const cfg = (t) => {
@@ -7627,7 +7842,12 @@ grid-template-columns: 1fr;
           turntableGlossVeil.material.needsUpdate = true;
         }
       });
-    })();
+    }
+    if (isCoarseMobile || state.gpuFlatMode) {
+      setTimeout(loadForgedTurntableMaps, 1800);
+    } else {
+      loadForgedTurntableMaps();
+    }
 
     const padTrim = new THREE.Mesh(
       new THREE.TorusGeometry(85.2, 1.35, 10, 56),
@@ -8101,8 +8321,8 @@ function applyEnvironment(envKey) {
   rimLight.color.setHex(cfg.rim); rimLight.intensity = cfg.rimI;
   if (cfg.hemiSky) hemiLight.color.setHex(cfg.hemiSky);
   if (cfg.hemiGnd) hemiLight.groundColor.setHex(cfg.hemiGnd);
-  hemiLight.intensity = isCoarseMobile ? cfg.hemiI * 1.12 : cfg.hemiI;
-  scene.environmentIntensity = cfg.envI * RENDER_ENHANCEMENT_CONFIG.envReflectionIntensity;
+  hemiLight.intensity = state.gpuFlatMode ? Math.max(1.18, cfg.hemiI * 1.45) : (isCoarseMobile ? cfg.hemiI * 1.12 : cfg.hemiI);
+  scene.environmentIntensity = state.gpuFlatMode ? 0.0 : cfg.envI * RENDER_ENHANCEMENT_CONFIG.envReflectionIntensity;
   starField.material.opacity = cfg.stars;
   starField.visible = cfg.stars > 0.01;
   cyberGroup.visible = cfg.cyber;
@@ -10832,7 +11052,7 @@ function setIsolatedZone(zoneKey) {
       return new Promise((resolve, reject) => {
         const vTag = _isLocalMechaHost
           ? String(Date.now())
-          : encodeURIComponent((state.catalog?.last_synthesized_utc || Date.now()) + '_v20261201_r99');
+          : encodeURIComponent((state.catalog?.last_synthesized_utc || '20261210_stable') + '_v20261201_r99');
         const bustUrl = spec.glbUrl.includes('?')
           ? (_isLocalMechaHost ? `${spec.glbUrl}&t=${vTag}` : spec.glbUrl)
           : `${spec.glbUrl}?v=${vTag}`;
@@ -11338,10 +11558,11 @@ function setIsolatedZone(zoneKey) {
     }
 
     state.glbBufferCache = state.glbBufferCache || {};
+    state.glbInFlight = state.glbInFlight || {};
     function fetchLineupGltf(spec) {
       const vTag = _isLocalMechaHost
         ? String(Date.now())
-        : encodeURIComponent((state.catalog?.last_synthesized_utc || Date.now()) + '_v20261201_r99');
+        : encodeURIComponent((state.catalog?.last_synthesized_utc || '20261210_stable') + '_v20261201_r99');
       const url = spec.glbUrl.includes('?')
         ? (_isLocalMechaHost ? `${spec.glbUrl}&t=${vTag}` : spec.glbUrl)
         : `${spec.glbUrl}?v=${vTag}`;
@@ -11351,15 +11572,18 @@ function setIsolatedZone(zoneKey) {
           gltfLoader.parse(cachedBuf.slice(0), '', resolve, reject);
         });
       }
-      return new Promise((resolve, reject) => {
-        fetch(url, { cache: 'no-store' })
+      if (!state.glbInFlight[spec.id]) {
+        state.glbInFlight[spec.id] = fetch(url, { cache: _isLocalMechaHost ? 'no-store' : 'default' })
           .then(r => { if (!r.ok) throw new Error(`HTTP ${r.status}`); return r.arrayBuffer(); })
           .then(buf => {
             state.glbBufferCache[spec.id] = buf;
-            gltfLoader.parse(buf.slice(0), '', resolve, reject);
+            return buf;
           })
-          .catch(() => gltfLoader.load(url, resolve, undefined, reject));
-      });
+          .finally(() => { delete state.glbInFlight[spec.id]; });
+      }
+      return state.glbInFlight[spec.id].then(buf => new Promise((resolve, reject) => {
+        gltfLoader.parse(buf.slice(0), '', resolve, reject);
+      })).catch(() => new Promise((resolve, reject) => gltfLoader.load(url, resolve, undefined, reject)));
     }
 
     async function buildLineupUnit(spec, opts = {}) {
@@ -15857,19 +16081,38 @@ function applyExplodedDisplacement(factor) {
     // 14. INFO GUIDE MODAL + Tactical Mecha BATTLE BGM + TACTILE Modular Frame "CLICK!" SFX
     // =========================================================================
     const guideBackdrop = document.getElementById('guide-backdrop');
-    const toastEl = document.getElementById('mecha-toast');
-    let toastTimer = null;
 
     function showToast(msg, isClick = false) {
-      if (!toastEl) return;
-      toastEl.textContent = msg;
-      toastEl.classList.toggle('click', !!isClick);
-      toastEl.classList.add('visible');
-      if (toastTimer) clearTimeout(toastTimer);
-      toastTimer = setTimeout(() => toastEl.classList.remove('visible'), 2800);
+      const el = document.getElementById('mecha-toast');
+      if (!el) return;
+      el.textContent = msg;
+      el.classList.toggle('click', !!isClick);
+      el.classList.add('visible');
+      if (window.__mechaToastTimer) clearTimeout(window.__mechaToastTimer);
+      window.__mechaToastTimer = setTimeout(() => el.classList.remove('visible'), String(msg || '').length > 75 ? 4400 : 2800);
     }
 
-    function openGuide() { guideBackdrop?.classList.add('open'); }
+    function syncGuideDynamicStats() {
+      const unitCount = Object.keys(typeof UNIT_REGISTRY !== 'undefined' ? UNIT_REGISTRY : {}).length || 0;
+      const partCount = Array.isArray(state.catalog?.modular_parts) ? state.catalog.modular_parts.length : 0;
+      const zoneCount = document.querySelectorAll('#category-chips .cat-chip[data-zone]').length || 8;
+      const maxP = typeof BATTLE_ROYALE_MAX_UNITS === 'number' ? BATTLE_ROYALE_MAX_UNITS : 20;
+      const meleeCount = typeof _PILOT_SWORD_MOVES === 'object' && _PILOT_SWORD_MOVES ? Object.keys(_PILOT_SWORD_MOVES).length : 0;
+      const arenaCount = document.querySelectorAll('#battle-stage-tabs button').length || 2;
+      const setEl = (id, v) => { const el = document.getElementById(id); if (el && v) el.textContent = v; };
+      if (unitCount > 0) setEl('guide-unit-count', unitCount.toLocaleString());
+      if (partCount > 0) setEl('guide-part-count', partCount.toLocaleString());
+      setEl('guide-zone-count', String(zoneCount));
+      setEl('guide-arena-count', String(arenaCount));
+      document.querySelectorAll('.guide-max-players').forEach(el => { el.textContent = String(maxP); });
+      if (meleeCount > 0) document.querySelectorAll('.guide-melee-count').forEach(el => { el.textContent = String(meleeCount); });
+    }
+    window.__mechaSyncGuideStats = syncGuideDynamicStats;
+
+    function openGuide() {
+      syncGuideDynamicStats();
+      guideBackdrop?.classList.add('open');
+    }
     function closeGuide() { guideBackdrop?.classList.remove('open'); }
 
     document.getElementById('btn-open-guide')?.addEventListener('click', openGuide);
@@ -22330,35 +22573,20 @@ function _initBattleVFXPool() {
     envMapIntensity: 1.55,
     flatShading: true
   });
-  debrisMat.customProgramCacheKey = () => 'mecha_shrapnel_pbr_v3';
+  debrisMat.customProgramCacheKey = () => 'mecha_shrapnel_pbr_v4';
   debrisMat.onBeforeCompile = (shader) => {
     shader.vertexShader = shader.vertexShader
-      .replace(
-        '#include <common>',
-        `#include <common>
+      .replace('#include <common>', `#include <common>
           attribute float aDebrisLife;
-          varying float vDebrisLife;
-          varying vec3 vShrapLocal;
-          varying vec3 vShrapNrm;
-          varying vec3 vShrapViewDir;`
-      )
-      .replace(
-        '#include <begin_vertex>',
-        `#include <begin_vertex>
-          vDebrisLife = aDebrisLife;
-          vShrapLocal = position;
-          vShrapNrm = normal;
+          varying float vDebrisLife; varying vec3 vShrapLocal; varying vec3 vShrapNrm; varying vec3 vShrapViewNrm; varying vec3 vShrapViewDir;`)
+      .replace('#include <begin_vertex>', `#include <begin_vertex>
+          vDebrisLife = aDebrisLife; vShrapLocal = position; vShrapNrm = normal;
+          vShrapViewNrm = normalize(normalMatrix * mat3(instanceMatrix) * normal);
           vec4 mvShrap = modelViewMatrix * instanceMatrix * vec4(position, 1.0);
-          vShrapViewDir = normalize(-mvShrap.xyz);`
-      );
+          vShrapViewDir = normalize(-mvShrap.xyz);`);
     shader.fragmentShader = shader.fragmentShader
-      .replace(
-        '#include <common>',
-        `#include <common>
-          varying float vDebrisLife;
-          varying vec3 vShrapLocal;
-          varying vec3 vShrapNrm;
-          varying vec3 vShrapViewDir;
+      .replace('#include <common>', `#include <common>
+          varying float vDebrisLife; varying vec3 vShrapLocal; varying vec3 vShrapNrm; varying vec3 vShrapViewNrm; varying vec3 vShrapViewDir;
           float _shHash3(vec3 p) { p = fract(p * 0.1031); p += dot(p, p.yzx + 33.33); return fract((p.x + p.y) * p.z); }
           float _shNoise(vec3 p) {
             vec3 i = floor(p), f = fract(p); f = f * f * (3.0 - 2.0 * f);
@@ -22367,11 +22595,9 @@ function _initBattleVFXPool() {
               mix(mix(_shHash3(i + vec3(0,0,1)), _shHash3(i + vec3(1,0,1)), f.x), mix(_shHash3(i + vec3(0,1,1)), _shHash3(i + vec3(1,1,1)), f.x), f.y),
               f.z
             );
-          }`
-      )
-      .replace(
-        '#include <color_fragment>',
-        `#include <color_fragment>
+          }`);
+    shader.fragmentShader = shader.fragmentShader
+      .replace('#include <color_fragment>', `#include <color_fragment>
           float n1 = _shNoise(vShrapLocal * 2.9);
           float n2 = _shNoise(vShrapLocal * 7.2 + vec3(4.1));
           float shearCoord = vShrapLocal.x * 0.65 + vShrapLocal.y * 0.28 + (n1 - 0.5) * 0.80;
@@ -22396,7 +22622,7 @@ function _initBattleVFXPool() {
         `#include <emissivemap_fragment>
           float tearLine = smoothstep(1.30, 1.85, vShrapLocal.x * 0.72 + vShrapLocal.y * 0.26 + (_shNoise(vShrapLocal * 5.0) - 0.5) * 0.42);
           float cool = pow(max(0.0, 1.0 - vDebrisLife * 1.15), 2.1);
-          float rimSpec = pow(1.0 - max(0.0, dot(normalize(vNormal), normalize(vShrapViewDir))), 2.2);
+          float rimSpec = pow(1.0 - max(0.0, dot(normalize(vShrapViewNrm), normalize(vShrapViewDir))), 2.2);
           totalEmissiveRadiance += vec3(0.24, 0.30, 0.40) * rimSpec * (1.0 - vDebrisLife * 0.5);
           totalEmissiveRadiance += mix(vec3(1.1, 0.22, 0.02), vec3(2.2, 0.72, 0.14), tearLine) * tearLine * cool;`
       );
@@ -31825,30 +32051,43 @@ function _buildISBSwordClip(clipName, style, dur, s, restY, leftHanded = false) 
         loadingOverlay.style.opacity = '1';
       }
       try {
+        const slots = new Array(desiredIds.length);
+        const pendingBuilds = [];
         for (let di = 0; di < desiredIds.length; di++) {
           const id = desiredIds[di];
           seenPerId[id] = (seenPerId[id] || 0) + 1;
           const copyNum = seenPerId[id];
           const tag = totalPerId[id] > 1 ? `#${copyNum}` : '';
-
-          let ctx = (state.lineupUnits || []).find(u => u.id === id && !usedExisting.has(u));
-          if (ctx) {
-            usedExisting.add(ctx);
-            ctx.instanceTag = tag;
+          const existing = (state.lineupUnits || []).find(u => u.id === id && !usedExisting.has(u));
+          if (existing) {
+            usedExisting.add(existing);
+            existing.instanceTag = tag;
+            slots[di] = existing;
           } else if (typeof buildLineupUnit === 'function' && UNIT_REGISTRY[id]) {
             const needFreshClone = copyNum > 1 || Boolean(state.lineupCache?.[id] && usedExisting.has(state.lineupCache[id]));
-            ctx = await buildLineupUnit(UNIT_REGISTRY[id], { freshBattleClone: needFreshClone, instanceTag: tag });
-            if (ctx) {
-              usedExisting.add(ctx);
-              ctx.instanceTag = tag;
-              if (typeof lineupRoot !== 'undefined' && lineupRoot && ctx.holder && ctx.holder.parent !== lineupRoot) {
-                lineupRoot.add(ctx.holder);
-              }
-              battleEngine.extraBattleUnits.push(ctx);
-            }
+            pendingBuilds.push({ di, id, tag, needFreshClone });
           }
-          if (ctx) battlePool.push(ctx);
         }
+        const BATCH_SIZE = 6;
+        for (let b = 0; b < pendingBuilds.length; b += BATCH_SIZE) {
+          const chunk = pendingBuilds.slice(b, b + BATCH_SIZE);
+          const built = await Promise.all(chunk.map(item =>
+            buildLineupUnit(UNIT_REGISTRY[item.id], { freshBattleClone: item.needFreshClone, instanceTag: item.tag })
+              .then(ctx => ({ item, ctx }))
+              .catch(() => ({ item, ctx: null }))
+          ));
+          built.forEach(({ item, ctx }) => {
+            if (!ctx) return;
+            usedExisting.add(ctx);
+            ctx.instanceTag = item.tag;
+            if (typeof lineupRoot !== 'undefined' && lineupRoot && ctx.holder && ctx.holder.parent !== lineupRoot) {
+              lineupRoot.add(ctx.holder);
+            }
+            battleEngine.extraBattleUnits.push(ctx);
+            slots[item.di] = ctx;
+          });
+        }
+        slots.forEach(ctx => { if (ctx) battlePool.push(ctx); });
       } finally {
         if (showProgress && typeof loadingOverlay !== 'undefined' && loadingOverlay) {
           loadingOverlay.style.opacity = '0';
@@ -38959,13 +39198,17 @@ function findDeepLinkedCatalogPart(params) {
   }) || null;
 }
 
-async function applyDeepLinkFromUrl() {
+async function applyDeepLinkFromUrl(opts = {}) {
   const rawSearch = window.location.search || (window.location.hash.includes('?') ? window.location.hash.slice(window.location.hash.indexOf('?')) : window.location.hash.replace(/^#/, ''));
   const params = new URLSearchParams(rawSearch);
   const hasParams = Array.from(params.keys()).length > 0;
   const targetUnitId = resolveDeepLinkUnitId(params.get('unit') || params.get('chassis'));
 
-  await loadUnit(targetUnitId);
+  if (opts.preloadedUnitPromise) {
+    await opts.preloadedUnitPromise;
+  } else {
+    await loadUnit(targetUnitId);
+  }
 
   if (!hasParams) return;
 
@@ -39058,14 +39301,14 @@ async function loadLocalExperimentUnits() {
           `./assets/mecha/data/local_experiment_units.json?t=${Date.now()}`,
         ]
       : [
-          `${MECHA_ASSETS_CDN}/data/procedural_units.json?t=${Date.now()}`,
+          `${MECHA_ASSETS_CDN}/data/procedural_units.json`,
           `https://cdn.jsdelivr.net/gh/myonathanlinkedin/mecha-assets@main/data/procedural_units.json`,
           `./assets/mecha/data/procedural_units.json`,
         ];
     let payload = null;
     for (const url of candidates) {
       try {
-        const res = await fetch(url, { cache: 'no-store' });
+        const res = await fetch(url, { cache: _isLocalMechaHost ? 'no-store' : 'no-cache' });
         if (res.ok) {
           payload = await res.json();
           break;
@@ -39133,18 +39376,25 @@ window.ensureProceduralUnitsLoaded = loadLocalExperimentUnits;
 
 async function bootstrap() {
   const unitsPromise = loadLocalExperimentUnits();
+  const rawSearch = window.location.search || (window.location.hash.includes('?') ? window.location.hash.slice(window.location.hash.indexOf('?')) : window.location.hash.replace(/^#/, ''));
+  const params = new URLSearchParams(rawSearch);
+  const reqRaw = String(params.get('unit') || params.get('chassis') || '').trim().toLowerCase();
+  const canPreloadHero = !reqRaw || Boolean(UNIT_REGISTRY[reqRaw]);
+  const earlyUnitPromise = canPreloadHero ? loadUnit(resolveDeepLinkUnitId(reqRaw)) : null;
+
   try {
-    const res = await fetch(`data/mecha_catalog.json?t=${Date.now()}`, { cache: 'no-store' });
+    const catUrl = _isLocalMechaHost ? `data/mecha_catalog.json?t=${Date.now()}` : 'data/mecha_catalog.json';
+    const res = await fetch(catUrl, { cache: _isLocalMechaHost ? 'no-store' : 'no-cache' });
     if (!res.ok) throw new Error('Local mecha catalog not reachable');
     state.catalog = await res.json();
   } catch {
-    const res = await fetch(`${MECHA_ASSETS_CDN}/data/mecha_catalog.json?t=${Date.now()}`, { cache: 'no-store' });
+    const res = await fetch(`${MECHA_ASSETS_CDN}/data/mecha_catalog.json`, { cache: 'no-cache' });
     state.catalog = await res.json();
   }
   await unitsPromise;
   if (typeof initUnitRosterControls === 'function') initUnitRosterControls();
   renderInventory();
-  await applyDeepLinkFromUrl();
+  await applyDeepLinkFromUrl(earlyUnitPromise ? { preloadedUnitPromise: earlyUnitPromise } : {});
   if (typeof renderer.compileAsync === 'function') {
     renderer.compileAsync(scene, camera).catch(() => { });
   } else {
@@ -39621,16 +39871,32 @@ function animate() {
     }
   }
 
-  // 6. Auto-Fallback Adaptive DPR Monitor (steps down if FPS < 30 over 3s)
-  if (!window._fpsMon) window._fpsMon = { frames: 0, acc: 0 };
+  // 6. Auto-Fallback Adaptive Hardware Monitor (steps down ULTRA->HIGH->MEDIUM->LOW->ECO/FLAT on low FPS)
+  if (!window._fpsMon) window._fpsMon = { frames: 0, acc: 0, lastStepTs: 0 };
   window._fpsMon.frames += 1;
   window._fpsMon.acc += delta;
+  const _evalFpsAutoScale = (avgFps, bypassCooldown = false) => {
+    if (state.gpuManualOverride) return null;
+    const now = performance.now();
+    if (!bypassCooldown && (now - (state.gpuBootTs || 0) < 4000 || now - (window._fpsMon.lastStepTs || 0) < 6000)) return null;
+    const ladder = ['ULTRA', 'HIGH', 'MEDIUM', 'LOW', 'ECO'];
+    const curIdx = ladder.indexOf(state.gpuTier);
+    const thresh = state.gpuTier === 'ULTRA' ? 32 : (state.gpuTier === 'HIGH' ? 28 : (state.gpuTier === 'MEDIUM' ? 24 : 20));
+    if (curIdx >= 0 && curIdx < ladder.length - 1 && avgFps < thresh) {
+      const nextTier = ladder[curIdx + 1];
+      window._fpsMon.lastStepTs = now;
+      applyGpuQualityTier(nextTier, false, `${avgFps.toFixed(0)} FPS`);
+      showAutoGfxNotice(nextTier, `${avgFps.toFixed(0)} FPS detected`);
+      return nextTier;
+    }
+    return null;
+  };
+  window.__mechaEvaluateFpsAutoScale = _evalFpsAutoScale;
   if (window._fpsMon.acc >= 3.0) {
     const avgFps = window._fpsMon.frames / window._fpsMon.acc;
     window._fpsMon.frames = 0;
     window._fpsMon.acc = 0;
-    if (avgFps < 30.0 && state.gpuTier === 'HIGH') applyGpuQualityTier('MED');
-    else if (avgFps < 24.0 && state.gpuTier === 'MED') applyGpuQualityTier('LOW');
+    _evalFpsAutoScale(avgFps);
   }
 
   if (!state.pilotMode || window.pilotEngine?._spectatingAfterKo) controls.update();
@@ -39642,7 +39908,7 @@ function animate() {
   if (typeof restoreBattleCameraShakeAfterRender === 'function') restoreBattleCameraShakeAfterRender();
 }
 
-  bootstrap();
+  bootstrap().then(() => { if (typeof syncGuideDynamicStats === 'function') syncGuideDynamicStats(); });
   animate();
   </script>
 </body>
