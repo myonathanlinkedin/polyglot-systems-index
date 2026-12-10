@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261210_170319_articulation-based_and_hybrid",
+    "source_file": "main",
+    "timestamp": "2026-12-10T17:03:43.831996+00:00",
+    "dir_name": "20261210_170319_articulation-based_and_hybrid"
+  },
+  {
     "topic": "MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",
     "language": "C",
     "folder": "c",
