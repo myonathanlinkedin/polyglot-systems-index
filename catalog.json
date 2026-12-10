@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Algorithms with predictions",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261210_200710_algorithms_with_predictions",
+    "source_file": "main",
+    "timestamp": "2026-12-10T20:07:28.962468+00:00",
+    "dir_name": "20261210_200710_algorithms_with_predictions"
+  },
+  {
     "topic": "Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks",
     "language": "Java",
     "folder": "java",
@@ -317,17 +328,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T14:02:44.926965+00:00",
     "dir_name": "20261208_140226_wards_hierarchical_agglomerati"
-  },
-  {
-    "topic": "Algorithms with predictions",
-    "language": "Kotlin",
-    "folder": "kotlin",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "kotlin-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261208_110215_algorithms_with_predictions",
-    "source_file": "main",
-    "timestamp": "2026-12-08T11:02:40.919232+00:00",
-    "dir_name": "20261208_110215_algorithms_with_predictions"
   },
   {
     "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
