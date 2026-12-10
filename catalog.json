@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261210_010135_dynamic_sstable_sizing_for_lev",
+    "source_file": "main",
+    "timestamp": "2026-12-10T01:01:55.462003+00:00",
+    "dir_name": "20261210_010135_dynamic_sstable_sizing_for_lev"
+  },
+  {
+    "topic": "Beyond GPU memory at in-core speed: streaming PDE solvers from near-node flash",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261209_230258_beyond_gpu_memory_at_in-core_s",
+    "source_file": "main",
+    "timestamp": "2026-12-09T23:03:24.471856+00:00",
+    "dir_name": "20261209_230258_beyond_gpu_memory_at_in-core_s"
+  },
+  {
     "topic": "Design of LSM-tree-based Key-value SSDs with Bounded Tails",
     "language": "C#",
     "folder": "csharp",
@@ -779,17 +801,6 @@
     "source_file": "main",
     "timestamp": "2026-12-03T02:02:52.553755+00:00",
     "dir_name": "20261203_020237_faster_algorithms_for_mining_s"
-  },
-  {
-    "topic": "Dynamic SSTable Sizing for Level-Aware Optimization in LSM-tree",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261203_010123_dynamic_sstable_sizing_for_lev",
-    "source_file": "main",
-    "timestamp": "2026-12-03T01:01:42.404582+00:00",
-    "dir_name": "20261203_010123_dynamic_sstable_sizing_for_lev"
   },
   {
     "topic": "Optimization of production planning using integer linear programming method (case study)",
