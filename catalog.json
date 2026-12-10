@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Revisiting the design of LSM-tree Based OLTP storage engine with persistent memory",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261210_110249_revisiting_the_design_of_lsm-t",
-    "source_file": "main",
-    "timestamp": "2026-12-10T11:03:08.754197+00:00",
-    "dir_name": "20261210_110249_revisiting_the_design_of_lsm-t"
-  },
-  {
     "topic": "A data-driven method for constitutive-model-free multiscale concurrent analysis",
     "language": "C#",
     "folder": "csharp",
