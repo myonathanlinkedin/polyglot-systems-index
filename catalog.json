@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A data-driven method for constitutive-model-free multiscale concurrent analysis",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261210_090151_a_data-driven_method_for_const",
+    "source_file": "main",
+    "timestamp": "2026-12-10T09:02:18.598322+00:00",
+    "dir_name": "20261210_090151_a_data-driven_method_for_const"
+  },
+  {
     "topic": "Ubiquitous B-Tree",
     "language": "C++",
     "folder": "cpp",
