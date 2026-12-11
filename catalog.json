@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Optimal Bounds for Differentially Private All-Pairs Shortest Paths",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261211_200256_optimal_bounds_for_differentia",
+    "source_file": "main",
+    "timestamp": "2026-12-11T20:03:11.672381+00:00",
+    "dir_name": "20261211_200256_optimal_bounds_for_differentia"
+  },
+  {
+    "topic": "Towards Characterizing Farthest Neighbor Graphs",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261211_170257_towards_characterizing_farthes",
+    "source_file": "main",
+    "timestamp": "2026-12-11T17:03:12.256174+00:00",
+    "dir_name": "20261211_170257_towards_characterizing_farthes"
+  },
+  {
+    "topic": "Evaluating Vector Search at Fixed Retrieval Quality",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261211_170135_evaluating_vector_search_at_fi",
+    "source_file": "main",
+    "timestamp": "2026-12-11T17:02:07.773788+00:00",
+    "dir_name": "20261211_170135_evaluating_vector_search_at_fi"
+  },
+  {
     "topic": "A hybrid parallel algorithm for large sparse linear systems",
     "language": "Kotlin",
     "folder": "kotlin",
