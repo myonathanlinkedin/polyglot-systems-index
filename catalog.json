@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261211_210128_eliminating_majority_illusion",
+    "source_file": "main",
+    "timestamp": "2026-12-11T21:01:48.321322+00:00",
+    "dir_name": "20261211_210128_eliminating_majority_illusion"
+  },
+  {
     "topic": "Optimal Bounds for Differentially Private All-Pairs Shortest Paths",
     "language": "Ruby",
     "folder": "ruby",
