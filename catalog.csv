@@ -1,6 +1,6 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,"Graph Regularized Sparse i L /i sub 2,1 /sub Semi‐Nonnegative Matrix Factorization for Data",Python,🌐 Distributed Systems & Consensus,python-advanced-lab,main,2026-12-11T08:02:45.486225+00:00
-002,Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-11T05:02:59.609010+00:00
+001,Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-11T09:02:01.109270+00:00
+002,"Graph Regularized Sparse i L /i sub 2,1 /sub Semi‐Nonnegative Matrix Factorization for Data",Python,🌐 Distributed Systems & Consensus,python-advanced-lab,main,2026-12-11T08:02:45.486225+00:00
 003,Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-11T05:02:12.447455+00:00
 004,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-11T02:03:23.431779+00:00
 005,Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data,C++,🌐 Distributed Systems & Consensus,cpp-systems-core,main,2026-12-11T01:01:55.908659+00:00
