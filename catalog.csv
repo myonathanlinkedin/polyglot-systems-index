@@ -1,18 +1,18 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-11T21:01:48.321322+00:00
-002,Optimal Bounds for Differentially Private All-Pairs Shortest Paths,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-11T20:03:11.672381+00:00
-003,Towards Characterizing Farthest Neighbor Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-11T17:03:12.256174+00:00
-004,Evaluating Vector Search at Fixed Retrieval Quality,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-11T17:02:07.773788+00:00
-005,A hybrid parallel algorithm for large sparse linear systems,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-11T14:02:55.221142+00:00
-006,Cairn-Allocator: A persistent memory allocator for data-centric analytics,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-11T13:02:18.437322+00:00
-007,Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-11T11:02:44.493824+00:00
-008,Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-11T09:02:01.109270+00:00
-009,"Graph Regularized Sparse i L /i sub 2,1 /sub Semi‐Nonnegative Matrix Factorization for Data",Python,🌐 Distributed Systems & Consensus,python-advanced-lab,main,2026-12-11T08:02:45.486225+00:00
-010,Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-11T05:02:12.447455+00:00
-011,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-11T02:03:23.431779+00:00
-012,Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data,C++,🌐 Distributed Systems & Consensus,cpp-systems-core,main,2026-12-11T01:01:55.908659+00:00
-013,PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-10T23:02:33.590639+00:00
-014,A 5/6-Approximation Algorithm for General Weighted MAX-SAT,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-10T21:01:52.569509+00:00
+001,A 5/6-Approximation Algorithm for General Weighted MAX-SAT,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-11T23:02:51.216718+00:00
+002,Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-11T21:01:48.321322+00:00
+003,Optimal Bounds for Differentially Private All-Pairs Shortest Paths,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-11T20:03:11.672381+00:00
+004,Towards Characterizing Farthest Neighbor Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-11T17:03:12.256174+00:00
+005,Evaluating Vector Search at Fixed Retrieval Quality,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-11T17:02:07.773788+00:00
+006,A hybrid parallel algorithm for large sparse linear systems,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-11T14:02:55.221142+00:00
+007,Cairn-Allocator: A persistent memory allocator for data-centric analytics,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-11T13:02:18.437322+00:00
+008,Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-11T11:02:44.493824+00:00
+009,Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-11T09:02:01.109270+00:00
+010,"Graph Regularized Sparse i L /i sub 2,1 /sub Semi‐Nonnegative Matrix Factorization for Data",Python,🌐 Distributed Systems & Consensus,python-advanced-lab,main,2026-12-11T08:02:45.486225+00:00
+011,Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-11T05:02:12.447455+00:00
+012,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-11T02:03:23.431779+00:00
+013,Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data,C++,🌐 Distributed Systems & Consensus,cpp-systems-core,main,2026-12-11T01:01:55.908659+00:00
+014,PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-10T23:02:33.590639+00:00
 015,Algorithms with predictions,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-10T20:07:28.962468+00:00
 016,Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-10T17:03:43.831996+00:00
 017,"MaxSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-10T17:02:03.964030+00:00
