@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261211_020306_faster_algorithms_for_mining_s",
+    "source_file": "main",
+    "timestamp": "2026-12-11T02:03:23.431779+00:00",
+    "dir_name": "20261211_020306_faster_algorithms_for_mining_s"
+  },
+  {
     "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
     "language": "C++",
     "folder": "cpp",
@@ -900,17 +911,6 @@
     "source_file": "main",
     "timestamp": "2026-12-03T05:01:38.609107+00:00",
     "dir_name": "20261203_050112_distributed_fault-tolerant_con"
-  },
-  {
-    "topic": "Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261203_020237_faster_algorithms_for_mining_s",
-    "source_file": "main",
-    "timestamp": "2026-12-03T02:02:52.553755+00:00",
-    "dir_name": "20261203_020237_faster_algorithms_for_mining_s"
   },
   {
     "topic": "Optimization of production planning using integer linear programming method (case study)",
