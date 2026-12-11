@@ -1,5 +1,27 @@
 [
   {
+    "topic": "A hybrid parallel algorithm for large sparse linear systems",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261211_140235_a_hybrid_parallel_algorithm_fo",
+    "source_file": "main",
+    "timestamp": "2026-12-11T14:02:55.221142+00:00",
+    "dir_name": "20261211_140235_a_hybrid_parallel_algorithm_fo"
+  },
+  {
+    "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261211_130200_cairn-allocator__a_persistent",
+    "source_file": "main",
+    "timestamp": "2026-12-11T13:02:18.437322+00:00",
+    "dir_name": "20261211_130200_cairn-allocator__a_persistent"
+  },
+  {
     "topic": "Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core",
     "language": "Zig",
     "folder": "zig",
@@ -658,17 +680,6 @@
     "source_file": "main",
     "timestamp": "2026-12-06T08:02:24.706482+00:00",
     "dir_name": "20261206_080209_the_emerging_field_of_signal_p"
-  },
-  {
-    "topic": "A hybrid parallel algorithm for large sparse linear systems",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261206_050248_a_hybrid_parallel_algorithm_fo",
-    "source_file": "main",
-    "timestamp": "2026-12-06T05:03:04.514087+00:00",
-    "dir_name": "20261206_050248_a_hybrid_parallel_algorithm_fo"
   },
   {
     "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
