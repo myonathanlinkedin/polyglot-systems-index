@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261211_130200_cairn-allocator__a_persistent",
-    "source_file": "main",
-    "timestamp": "2026-12-11T13:02:18.437322+00:00",
-    "dir_name": "20261211_130200_cairn-allocator__a_persistent"
-  },
-  {
     "topic": "Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core",
     "language": "Zig",
     "folder": "zig",
