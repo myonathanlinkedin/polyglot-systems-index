@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261211_110229_gluttony__safely_feeding_the_h",
+    "source_file": "main",
+    "timestamp": "2026-12-11T11:02:44.493824+00:00",
+    "dir_name": "20261211_110229_gluttony__safely_feeding_the_h"
+  },
+  {
     "topic": "Revolta: A Multi-ISA Framework for Verifying Machine Learning Kernels",
     "language": "C++",
     "folder": "cpp",
