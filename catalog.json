@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261211_050141_optimization_of_fault_toleranc",
+    "source_file": "main",
+    "timestamp": "2026-12-11T05:02:12.447455+00:00",
+    "dir_name": "20261211_050141_optimization_of_fault_toleranc"
+  },
+  {
     "topic": "Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs",
     "language": "Python",
     "folder": "python",
@@ -757,17 +768,6 @@
     "source_file": "main",
     "timestamp": "2026-12-05T01:02:09.598531+00:00",
     "dir_name": "20261205_010153_packed-memory_quadtree__a_cach"
-  },
-  {
-    "topic": "Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261204_230239_optimization_of_fault_toleranc",
-    "source_file": "main",
-    "timestamp": "2026-12-04T23:02:59.396307+00:00",
-    "dir_name": "20261204_230239_optimization_of_fault_toleranc"
   },
   {
     "topic": "Deterministic Combinatorial k-Dyck Edit Distance in O(n)+widetilde O (k\u00b3\u207e Time)",
