@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Spectral condition\u2010number estimation of large sparse matrices",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261212_140250_spectral_conditionnumber_estim",
+    "source_file": "main",
+    "timestamp": "2026-12-12T14:03:05.027018+00:00",
+    "dir_name": "20261212_140250_spectral_conditionnumber_estim"
+  },
+  {
+    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261212_130134_compiler-directed_parallelism",
+    "source_file": "main",
+    "timestamp": "2026-12-12T13:01:49.704296+00:00",
+    "dir_name": "20261212_130134_compiler-directed_parallelism"
+  },
+  {
     "topic": "Bloom Filter with MurmurHash3 Hash Functions",
     "language": "Haskell",
     "folder": "haskell",
@@ -616,17 +638,6 @@
     "dir_name": "20261207_170247_a_dynamic_adaptive_framework_f"
   },
   {
-    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261207_170157_compiler-directed_parallelism",
-    "source_file": "main",
-    "timestamp": "2026-12-07T17:02:22.699715+00:00",
-    "dir_name": "20261207_170157_compiler-directed_parallelism"
-  },
-  {
     "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
     "language": "Ruby",
     "folder": "ruby",
@@ -1153,17 +1164,6 @@
     "source_file": "main",
     "timestamp": "2026-12-01T13:01:42.312977+00:00",
     "dir_name": "20261201_130127_decoupling_lock-free_data_stru"
-  },
-  {
-    "topic": "Spectral condition\u2010number estimation of large sparse matrices",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261201_110227_spectral_conditionnumber_estim",
-    "source_file": "main",
-    "timestamp": "2026-12-01T11:02:42.471091+00:00",
-    "dir_name": "20261201_110227_spectral_conditionnumber_estim"
   },
   {
     "topic": "Fast matrix multiplication",
