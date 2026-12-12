@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Bowyer-Watson algorithm for Delaunay triangulation on hyperbolic surfaces",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261212_200235_bowyer-watson_algorithm_for_de",
+    "source_file": "main",
+    "timestamp": "2026-12-12T20:02:52.015826+00:00",
+    "dir_name": "20261212_200235_bowyer-watson_algorithm_for_de"
+  },
+  {
     "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
     "language": "Python",
     "folder": "python",
