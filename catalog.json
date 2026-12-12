@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261212_130134_compiler-directed_parallelism",
+    "source_file": "main",
+    "timestamp": "2026-12-12T13:01:49.704296+00:00",
+    "dir_name": "20261212_130134_compiler-directed_parallelism"
+  },
+  {
+    "topic": "Bloom Filter with MurmurHash3 Hash Functions",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261212_110347_bloom_filter_with_murmurhash3",
+    "source_file": "main",
+    "timestamp": "2026-12-12T11:04:02.055284+00:00",
+    "dir_name": "20261212_110347_bloom_filter_with_murmurhash3"
+  },
+  {
     "topic": "CascadeSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",
     "language": "C",
     "folder": "c",
@@ -603,17 +625,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T17:03:18.945207+00:00",
     "dir_name": "20261207_170247_a_dynamic_adaptive_framework_f"
-  },
-  {
-    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261207_170157_compiler-directed_parallelism",
-    "source_file": "main",
-    "timestamp": "2026-12-07T17:02:22.699715+00:00",
-    "dir_name": "20261207_170157_compiler-directed_parallelism"
   },
   {
     "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
@@ -3001,17 +3012,6 @@
     "source_file": "main",
     "timestamp": "2026-11-06T17:01:37.639320+00:00",
     "dir_name": "20261106_170122_a_chronos-compiler_compiler_in"
-  },
-  {
-    "topic": "Bloom Filter with MurmurHash3 Hash Functions",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261106_150224_bloom_filter_with_murmurhash3",
-    "source_file": "main",
-    "timestamp": "2026-11-06T15:02:41.629337+00:00",
-    "dir_name": "20261106_150224_bloom_filter_with_murmurhash3"
   },
   {
     "topic": "Practical guide on out of tree mitigations on Chronos-Structure",
