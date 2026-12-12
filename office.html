@@ -808,9 +808,9 @@
       <span class="brand-pulse-dot" title="24/7 Agentic Autonomous Pipeline Active"></span>
       <span class="brand-title">MATEUS YONATHAN // LAB</span>
       <span class="ticker-sep mobile-hide-telemetry">•</span>
-      <span class="mobile-hide-telemetry">Mods: <strong id="stat-modules">614</strong></span>
+      <span class="mobile-hide-telemetry">Mods: <strong id="stat-modules">705</strong></span>
       <span class="ticker-sep mobile-hide-telemetry">•</span>
-      <span class="mobile-hide-telemetry">Papers: <strong id="stat-papers">277</strong></span>
+      <span class="mobile-hide-telemetry">Papers: <strong id="stat-papers">325</strong></span>
       <span class="ticker-sep">•</span>
       <span id="stat-visitor-pill" title="Real-Time Active Visitors (Auto-Decrements on Inactivity / Tab Close)">👁️ Visitors: <strong id="stat-visitors">1</strong></span>
       <span class="ticker-sep">•</span>
@@ -892,14 +892,14 @@
         <button type="button" class="drawer-close" id="btn-close-office-help" title="Close Guide">✕</button>
       </div>
       <div style="font-size:0.82rem;line-height:1.65;color:#cbd5e1;display:grid;gap:9px;margin-top:8px;">
-        <p><strong>What Is This?</strong> Welcome to the interactive 3D exhibition space of the <strong>24/7 Agentic Autonomous Lab</strong>. This virtual studio showcases our 24/7 open-source software engineering and academic research publications (<span id="office-guide-modules">685</span> public modules &amp; <span id="office-guide-papers">315</span> Research Papers) in real time.</p>
-        <p><strong>7 Divisions You Can Visit:</strong><br/>
-        • <strong>💻 Systems Architecture:</strong> Showcases newly released algorithms and data structures across 14 programming languages.<br/>
+        <p><strong>What Is This?</strong> Welcome to the interactive 3D exhibition space of the <strong>24/7 Agentic Autonomous Lab</strong>. This virtual studio showcases our 24/7 open-source software engineering and academic research publications (<span id="office-guide-modules">705</span> public modules &amp; <span id="office-guide-papers">325</span> Research Papers) in real time.</p>
+        <p><strong><span id="office-guide-divisions">7</span> Divisions You Can Visit:</strong><br/>
+        • <strong>💻 Systems Architecture:</strong> Showcases newly released algorithms and data structures across <span class="office-guide-langs">14</span> programming languages.<br/>
         • <strong>📄 Research Paper Wing:</strong> Displays published Research Papers and Mini-Papers with executive summaries and Scholar Preprints.<br/>
         • <strong>📊 Quality &amp; Complexity Lab:</strong> Reviews algorithmic efficiency, asymptotic complexity, and software reliability.<br/>
-        • <strong>🌐 Public Portfolio Hub:</strong> Connects directly to all 14 public open-source GitHub language repositories.<br/>
+        • <strong>🌐 Public Portfolio Hub:</strong> Connects directly to all <span id="office-guide-spokes">14</span> public open-source GitHub language repositories.<br/>
         • <strong>☕ Executive Lounge &amp; Kitchen Bar:</strong> Social hub where researchers sit down for coffee, snacks, and daily research discussions.<br/>
-        • <strong>🤖 3D Tactical Mecha &amp; Mecha Robotics Wing (Right Wing):</strong> Houses the giant 3.6m VX-01 Vanguard Tactical Mecha prototype on an illuminated catapult gantry alongside our 2 dedicated Mecha CAD &amp; AMBAC Kinematics engineers. Click the Giant Tactical Frame to open the Mecha Hangar modal and launch <code>mecha.html</code>!</p>
+        • <strong>🤖 3D Tactical Mecha &amp; Mecha Robotics Wing (Right Wing):</strong> Houses the giant 3.6m VX-01 Vanguard Tactical Mecha prototype on an illuminated catapult gantry alongside our <span id="office-guide-mecha-workers">2</span> dedicated Mecha CAD &amp; AMBAC Kinematics engineers. Click the Giant Tactical Frame to open the Mecha Hangar modal and launch <code>mecha.html</code>!</p>
         <p><strong>How to Explore (Visitor Controls):</strong><br/>
         • <strong>Free Camera Move / Pan (Left, Right, Up, Down):</strong> Click <code>✋ Pan: OFF</code> in the bottom dock to turn <strong>Left-Drag / 1-Finger Drag</strong> into free camera panning, use the on-screen <code>⬅ ⬆ ⬇ ➡</code> buttons, press <code>WASD</code> / <code>Arrow Keys</code>, or hold <strong>Right-Click Drag</strong> / <strong>Shift + Left-Drag</strong> (2-finger drag on touchscreens) anytime!<br/>
         • <strong>Click Any Character or Desk:</strong> Opens the portfolio summary card on the right with direct links to open the Scholar Preprint, 3D Tactical Mecha Hangar, or GitHub code.<br/>
@@ -7678,6 +7678,35 @@ const cinemaRecorder = (function createOfficeCinemaRecorder() {
       window.__officeGfxCtrl = api;
       return api;
     }
+    function syncOfficeStatsAndGuide(data) {
+      if (!data) return;
+      const s = data.summary || {};
+      const workers = Array.isArray(data.workers) ? data.workers : [];
+      const mods = Number(s.total_modules || 0);
+      const papers = Number(s.total_papers || 0);
+      const langs = Number(s.total_languages || (data.language_counts ? Object.keys(data.language_counts).length : 0) || 0);
+      const spokes = Number(s.total_spokes || langs || 0);
+      const divisions = Number(s.active_workers || workers.length || 0);
+      const mechaWorkers = workers.filter((w) => String(w.id || '').includes('mecha')).length;
+      const fmt = (n) => Number(n || 0).toLocaleString('en-US');
+      const setTxt = (id, v) => {
+        const el = document.getElementById(id);
+        if (el && v > 0) el.textContent = fmt(v);
+      };
+      setTxt('stat-modules', mods);
+      setTxt('stat-papers', papers);
+      setTxt('office-guide-modules', mods);
+      setTxt('office-guide-papers', papers);
+      setTxt('office-guide-divisions', divisions);
+      setTxt('office-guide-spokes', spokes);
+      setTxt('office-guide-mecha-workers', mechaWorkers);
+      if (langs > 0) {
+        document.querySelectorAll('.office-guide-langs').forEach((el) => {
+          el.textContent = fmt(langs);
+        });
+      }
+    }
+
     // =========================================================================
     // PHASE 7.1, 7.2, 7.4: Topbar, Left Panel, Camera Dock & Live Activity Ticker
     // =========================================================================
@@ -8066,7 +8095,10 @@ const cinemaRecorder = (function createOfficeCinemaRecorder() {
           });
         }
         if (btnHelp && helpModal) {
-          btnHelp.addEventListener('click', () => helpModal.classList.add('open'));
+          btnHelp.addEventListener('click', () => {
+            syncOfficeStatsAndGuide(this.payload);
+            helpModal.classList.add('open');
+          });
         }
         if (btnCloseHelp && helpModal) {
           btnCloseHelp.addEventListener('click', () => helpModal.classList.remove('open'));
@@ -8267,15 +8299,8 @@ const cinemaRecorder = (function createOfficeCinemaRecorder() {
       const payload = _sanitizeBrandValue(await resp.json());
 
       const summary = payload.summary || {};
-      const modEl = document.getElementById('stat-modules');
-      const papEl = document.getElementById('stat-papers');
       const shiftEl = document.getElementById('stat-shift');
-      if (modEl && summary.total_modules) modEl.textContent = String(summary.total_modules);
-      if (papEl && summary.total_papers) papEl.textContent = String(summary.total_papers);
-      const gm = document.getElementById('office-guide-modules');
-      const gp = document.getElementById('office-guide-papers');
-      if (gm && summary.total_modules) gm.textContent = String(summary.total_modules);
-      if (gp && summary.total_papers) gp.textContent = String(summary.total_papers);
+      syncOfficeStatsAndGuide(payload);
 
       const updateShiftDisplay = () => {
         const wibH = (new Date().getUTCHours() + 7) % 24;
@@ -8760,8 +8785,7 @@ const cinemaRecorder = (function createOfficeCinemaRecorder() {
             if (sceneEngine.billboardAnimator) {
               sceneEngine.billboardAnimator.updateTelemetry(s, latestGithubCommit);
             }
-            if (modEl && s.total_modules) modEl.textContent = String(s.total_modules);
-            if (papEl && s.total_papers) papEl.textContent = String(s.total_papers);
+            syncOfficeStatsAndGuide(next);
             hudCtrl.payload = next;
             hudCtrl.feedEvents = Array.isArray(next.feed_events) ? next.feed_events : [];
             (next.workers || []).forEach((w) => {
@@ -8968,8 +8992,7 @@ const cinemaRecorder = (function createOfficeCinemaRecorder() {
           const nextKey = `${fs.total_modules || 0}_${fs.total_papers || 0}_${fs.latest_module_wib || ''}`;
           if (nextKey !== lastSyncKey) {
             lastSyncKey = nextKey;
-            if (modEl && fs.total_modules) modEl.textContent = String(fs.total_modules);
-            if (papEl && fs.total_papers) papEl.textContent = String(fs.total_papers);
+            syncOfficeStatsAndGuide(fresh);
             hudCtrl.payload = fresh;
             hudCtrl.feedEvents = Array.isArray(fresh.feed_events) ? fresh.feed_events : [];
             (fresh.workers || []).forEach((w) => {

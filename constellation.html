@@ -1591,9 +1591,9 @@
       </div>
     </div>
     <div class="telemetry-pills">
-      <span class="telemetry-pill" title="Verified Deduplicated Polyglot Modules">Modules: <strong id="stat-modules">614</strong></span>
-      <span class="telemetry-pill secondary" title="Core Algorithmic Paradigms">Paradigms: <strong id="stat-paradigms">407</strong></span>
-      <span class="telemetry-pill" title="Published PDF-Verified Research Papers">Papers: <strong id="stat-papers">277</strong></span>
+      <span class="telemetry-pill" title="Verified Deduplicated Polyglot Modules">Modules: <strong id="stat-modules">705</strong></span>
+      <span class="telemetry-pill secondary" title="Core Algorithmic Paradigms">Paradigms: <strong id="stat-paradigms">498</strong></span>
+      <span class="telemetry-pill" title="Published PDF-Verified Research Papers">Papers: <strong id="stat-papers">325</strong></span>
       <span class="telemetry-pill secondary" title="Dedicated Language Spoke Ecosystems">Languages: <strong id="stat-langs">14</strong></span>
       <span class="telemetry-pill" title="Rendering Frame Rate">FPS: <strong id="stat-fps">60</strong></span>
     </div>
@@ -1735,11 +1735,11 @@
         <button type="button" class="drawer-close" id="btn-close-help" title="Close Guide">✕</button>
       </div>
       <div style="font-size:0.82rem;line-height:1.65;color:#cbd5e1;display:grid;gap:9px;margin-top:8px;">
-        <p><strong>What Is This?</strong> Welcome to the <strong>3D Cosmic Knowledge Universe</strong>. This interactive galaxy maps our entire public portfolio—<strong>614 open-source software modules</strong> across 14 programming languages and <strong>277 published Research Papers</strong>—as interconnected stars in space.</p>
+        <p><strong>What Is This?</strong> Welcome to the <strong>3D Cosmic Knowledge Universe</strong>. This interactive galaxy maps our entire public portfolio—<strong><span id="help-guide-modules">705</span> open-source software modules</strong> across <span class="help-guide-langs">14</span> programming languages and <strong><span id="help-guide-papers">325</span> published Research Papers</strong>—as interconnected stars in space.</p>
         <p><strong>What Do the Stars &amp; Galaxies Mean?</strong><br/>
         • <strong>🌟 Radiant 4-Ray Supernovas:</strong> Published Research Papers &amp; Mini-Papers with executive summaries and full PDFs.<br/>
-        • <strong>🔵 Glowing Star Spheres:</strong> Open-source code modules across 14 language ecosystems (Python, Rust, C++, Go, Zig, TypeScript, etc.).<br/>
-        • <strong>🪐 5 Galaxy Clusters &amp; Constellation Lines:</strong> Group related works by scientific domain and connect papers to their companion software modules.</p>
+        • <strong>🔵 Glowing Star Spheres:</strong> Open-source code modules across <span class="help-guide-langs">14</span> language ecosystems (Python, Rust, C++, Go, Zig, TypeScript, etc.).<br/>
+        • <strong>🪐 <span id="help-guide-galaxies">5</span> Galaxy Clusters &amp; Constellation Lines:</strong> Group related works by scientific domain and connect papers to their companion software modules.</p>
         <p><strong>How to Explore (Visitor Controls):</strong><br/>
         • <strong>Click Any Star:</strong> Opens the portfolio summary card on the right with direct buttons to read the PDF or view the GitHub repository.<br/>
         • <strong>Search &amp; Filter:</strong> Use the left panel or press <code>Ctrl+K</code> to search any topic and fly directly to that star.<br/>
@@ -3610,9 +3610,42 @@ class ConstellationHudController {
 
     this.renderGalaxySelector();
     this.renderLanguageChips();
+    this.syncTelemetryAndGuideStats();
     this.bindDisplayToggles();
     this.bindCameraDock();
     this.bindTopbarButtons();
+  }
+
+  syncTelemetryAndGuideStats() {
+    const topo = this.store?.topology;
+    if (!topo) return;
+    const s = topo.summary || {};
+    const nodes = this.store.nodes || [];
+    const mods = Number(s.total_modules ?? nodes.filter(n => n.type === 'module').length ?? 0);
+    const papers = Number(s.total_papers ?? nodes.filter(n => n.type === 'paper').length ?? 0);
+    const paradigms = Number(s.unique_paradigms ?? 0);
+    const langs = Number(s.total_languages ?? (topo.languages ? topo.languages.length : 0) ?? 0);
+    const galaxies = Number(s.total_galaxies ?? (topo.galaxies ? topo.galaxies.length : 0) ?? 0);
+    const fmt = (n) => Number(n || 0).toLocaleString('en-US');
+    const setTxt = (id, val) => {
+      const el = document.getElementById(id);
+      if (el) el.textContent = fmt(val);
+    };
+    setTxt('stat-modules', mods);
+    if (paradigms > 0) setTxt('stat-paradigms', paradigms);
+    setTxt('stat-papers', papers);
+    if (langs > 0) setTxt('stat-langs', langs);
+    setTxt('help-guide-modules', mods);
+    setTxt('help-guide-papers', papers);
+    if (galaxies > 0) setTxt('help-guide-galaxies', galaxies);
+    if (langs > 0) {
+      document.querySelectorAll('.help-guide-langs').forEach((el) => {
+        el.textContent = fmt(langs);
+      });
+    }
+    if (mods > 0 && papers > 0) {
+      document.title = `Mateus Yonathan | 3D Celestial Knowledge Graph \u2014 ${fmt(mods)} Modules & ${fmt(papers)} Research Papers`;
+    }
   }
 
   renderGalaxySelector() {
@@ -3917,7 +3950,10 @@ class ConstellationHudController {
     const closeHelpBtn = document.getElementById('btn-close-help');
     const helpModal = document.getElementById('help-modal');
     if (helpBtn && helpModal) {
-      helpBtn.addEventListener('click', () => helpModal.classList.add('open'));
+      helpBtn.addEventListener('click', () => {
+        this.syncTelemetryAndGuideStats();
+        helpModal.classList.add('open');
+      });
     }
     if (closeHelpBtn && helpModal) {
       closeHelpBtn.addEventListener('click', () => helpModal.classList.remove('open'));
@@ -5442,10 +5478,33 @@ async function bootstrapConstellation() {
 
   let rafId = 0;
   let isDisposed = false;
+  let lastLiveSyncMs = performance.now();
+
+  async function refreshConstellationSummary() {
+    if (document.hidden || isDisposed) return;
+    try {
+      const r = await fetch('data/constellation.json?t=' + Date.now(), { cache: 'no-store' });
+      if (!r.ok) return;
+      const fresh = await r.json();
+      if (fresh && fresh.summary && store.topology) {
+        store.topology.summary = fresh.summary;
+        if (Array.isArray(fresh.languages)) store.topology.languages = fresh.languages;
+        if (Array.isArray(fresh.galaxies)) store.topology.galaxies = fresh.galaxies;
+        hudPanel.renderGalaxySelector();
+        hudPanel.renderLanguageChips();
+        hudPanel.syncTelemetryAndGuideStats();
+      }
+      lastLiveSyncMs = performance.now();
+    } catch (_err) {
+      /* offline or background tab network skip */
+    }
+  }
+  const summaryPollTimer = setInterval(refreshConstellationSummary, 300000);
 
   function disposeConstellation() {
     if (isDisposed) return;
     isDisposed = true;
+    clearInterval(summaryPollTimer);
     if (cinemaRecorder?.isRecording) cinemaRecorder.stop();
     celestialMusic.stop();
     if (rafId) {
@@ -5491,6 +5550,7 @@ async function bootstrapConstellation() {
       frameCount = 0;
       if (rafId) cancelAnimationFrame(rafId);
       rafId = requestAnimationFrame(animate);
+      if (performance.now() - lastLiveSyncMs > 60000) refreshConstellationSummary();
     }
   });
 
@@ -5509,6 +5569,8 @@ async function bootstrapConstellation() {
     sceneMgr,
     store,
     gfxCtrl,
+    hudPanel,
+    refreshSummary: refreshConstellationSummary,
   };
 
   function animate(now) {
