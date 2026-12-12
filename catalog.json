@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Compiler-level DMA-aware multi-objective dynamic SPM allocation",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261212_020221_compiler-level_dma-aware_multi",
+    "source_file": "main",
+    "timestamp": "2026-12-12T02:02:43.037776+00:00",
+    "dir_name": "20261212_020221_compiler-level_dma-aware_multi"
+  },
+  {
     "topic": "Advances and Open Problems in Federated Learning",
     "language": "Ruby",
     "folder": "ruby",
