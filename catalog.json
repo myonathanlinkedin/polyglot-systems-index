@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Advances and Open Problems in Federated Learning",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261212_010134_advances_and_open_problems_in",
+    "source_file": "main",
+    "timestamp": "2026-12-12T01:01:50.009483+00:00",
+    "dir_name": "20261212_010134_advances_and_open_problems_in"
+  },
+  {
     "topic": "A 5/6-Approximation Algorithm for General Weighted MAX-SAT",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -603,17 +614,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T08:02:42.570421+00:00",
     "dir_name": "20261207_080226_grouped_multilayer_practical_b"
-  },
-  {
-    "topic": "Advances and Open Problems in Federated Learning",
-    "language": "Kotlin",
-    "folder": "kotlin",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "kotlin-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261207_050210_advances_and_open_problems_in",
-    "source_file": "main",
-    "timestamp": "2026-12-07T05:02:33.840678+00:00",
-    "dir_name": "20261207_050210_advances_and_open_problems_in"
   },
   {
     "topic": "An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D",
