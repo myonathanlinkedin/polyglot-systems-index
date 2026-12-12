@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Bloom Filter with MurmurHash3 Hash Functions",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261212_110347_bloom_filter_with_murmurhash3",
-    "source_file": "main",
-    "timestamp": "2026-12-12T11:04:02.055284+00:00",
-    "dir_name": "20261212_110347_bloom_filter_with_murmurhash3"
-  },
-  {
     "topic": "CascadeSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",
     "language": "C",
     "folder": "c",
@@ -3012,6 +3001,17 @@
     "source_file": "main",
     "timestamp": "2026-11-06T17:01:37.639320+00:00",
     "dir_name": "20261106_170122_a_chronos-compiler_compiler_in"
+  },
+  {
+    "topic": "Bloom Filter with MurmurHash3 Hash Functions",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261106_150224_bloom_filter_with_murmurhash3",
+    "source_file": "main",
+    "timestamp": "2026-11-06T15:02:41.629337+00:00",
+    "dir_name": "20261106_150224_bloom_filter_with_murmurhash3"
   },
   {
     "topic": "Practical guide on out of tree mitigations on Chronos-Structure",
