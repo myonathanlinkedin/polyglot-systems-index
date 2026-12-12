@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261212_170236_optimization_of_sparse_matrix-",
+    "source_file": "main",
+    "timestamp": "2026-12-12T17:02:54.426134+00:00",
+    "dir_name": "20261212_170236_optimization_of_sparse_matrix-"
+  },
+  {
     "topic": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
     "language": "Go",
     "folder": "go",
@@ -53,17 +64,6 @@
     "source_file": "main",
     "timestamp": "2026-12-12T09:01:40.588281+00:00",
     "dir_name": "20261212_090127_cascadesim_is_not_one_function"
-  },
-  {
-    "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
-    "language": "Rust",
-    "folder": "rust",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "rust-algorithms",
-    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261212_080244_optimization_of_sparse_matrix-",
-    "source_file": "main",
-    "timestamp": "2026-12-12T08:03:03.477816+00:00",
-    "dir_name": "20261212_080244_optimization_of_sparse_matrix-"
   },
   {
     "topic": "Streaming Algorithms from Precision Sampling",

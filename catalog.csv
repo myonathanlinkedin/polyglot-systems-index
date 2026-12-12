@@ -1,10 +1,10 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-12T17:02:00.377310+00:00
-002,Spectral condition‐number estimation of large sparse matrices,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T14:03:05.027018+00:00
-003,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T13:01:49.704296+00:00
-004,Bloom Filter with MurmurHash3 Hash Functions,Haskell,🌐 Distributed Systems & Consensus,haskell-functional-core,main,2026-12-12T11:04:02.055284+00:00
-005,"CascadeSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-12T09:01:40.588281+00:00
-006,Optimization of sparse matrix-vector multiplication on emerging multicore platforms,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-12T08:03:03.477816+00:00
+001,Optimization of sparse matrix-vector multiplication on emerging multicore platforms,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-12T17:02:54.426134+00:00
+002,Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-12T17:02:00.377310+00:00
+003,Spectral condition‐number estimation of large sparse matrices,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T14:03:05.027018+00:00
+004,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T13:01:49.704296+00:00
+005,Bloom Filter with MurmurHash3 Hash Functions,Haskell,🌐 Distributed Systems & Consensus,haskell-functional-core,main,2026-12-12T11:04:02.055284+00:00
+006,"CascadeSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-12T09:01:40.588281+00:00
 007,Streaming Algorithms from Precision Sampling,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T05:02:49.917536+00:00
 008,Towards Characterizing Farthest Neighbor Graphs,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-12T05:01:57.313190+00:00
 009,Compiler-level DMA-aware multi-objective dynamic SPM allocation,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-12T02:02:43.037776+00:00
