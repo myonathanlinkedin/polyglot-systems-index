@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261212_130134_compiler-directed_parallelism",
-    "source_file": "main",
-    "timestamp": "2026-12-12T13:01:49.704296+00:00",
-    "dir_name": "20261212_130134_compiler-directed_parallelism"
-  },
-  {
     "topic": "Bloom Filter with MurmurHash3 Hash Functions",
     "language": "Haskell",
     "folder": "haskell",
@@ -625,6 +614,17 @@
     "source_file": "main",
     "timestamp": "2026-12-07T17:03:18.945207+00:00",
     "dir_name": "20261207_170247_a_dynamic_adaptive_framework_f"
+  },
+  {
+    "topic": "Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization",
+    "language": "Go",
+    "folder": "go",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "go-concurrency-lab",
+    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261207_170157_compiler-directed_parallelism",
+    "source_file": "main",
+    "timestamp": "2026-12-07T17:02:22.699715+00:00",
+    "dir_name": "20261207_170157_compiler-directed_parallelism"
   },
   {
     "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
