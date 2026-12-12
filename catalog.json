@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
+    "language": "Go",
+    "folder": "go",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "go-concurrency-lab",
+    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261212_170137_self-stabilizing_ranking_and_l",
+    "source_file": "main",
+    "timestamp": "2026-12-12T17:02:00.377310+00:00",
+    "dir_name": "20261212_170137_self-stabilizing_ranking_and_l"
+  },
+  {
     "topic": "Spectral condition\u2010number estimation of large sparse matrices",
     "language": "TypeScript",
     "folder": "typescript",
