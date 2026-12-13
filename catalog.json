@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A tutorial on spectral clustering",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261213_080236_a_tutorial_on_spectral_cluster",
+    "source_file": "main",
+    "timestamp": "2026-12-13T08:02:58.254689+00:00",
+    "dir_name": "20261213_080236_a_tutorial_on_spectral_cluster"
+  },
+  {
     "topic": "Evaluating Vector Search at Fixed Retrieval Quality",
     "language": "Rust",
     "folder": "rust",
