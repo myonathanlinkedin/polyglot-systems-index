@@ -1,27 +1,5 @@
 [
   {
-    "topic": "Advances and Open Problems in Federated Learning",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261213_170227_advances_and_open_problems_in",
-    "source_file": "main",
-    "timestamp": "2026-12-13T17:02:41.339235+00:00",
-    "dir_name": "20261213_170227_advances_and_open_problems_in"
-  },
-  {
-    "topic": "Lock-free Data Structures for Data Stream Processing",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261213_170142_lock-free_data_structures_for",
-    "source_file": "main",
-    "timestamp": "2026-12-13T17:01:58.448206+00:00",
-    "dir_name": "20261213_170142_lock-free_data_structures_for"
-  },
-  {
     "topic": "Rely-guarantee bound analysis of parameterized concurrent shared-memory programs",
     "language": "PHP",
     "folder": "php",
@@ -251,6 +229,17 @@
     "source_file": "main",
     "timestamp": "2026-12-12T02:02:43.037776+00:00",
     "dir_name": "20261212_020221_compiler-level_dma-aware_multi"
+  },
+  {
+    "topic": "Advances and Open Problems in Federated Learning",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261212_010134_advances_and_open_problems_in",
+    "source_file": "main",
+    "timestamp": "2026-12-12T01:01:50.009483+00:00",
+    "dir_name": "20261212_010134_advances_and_open_problems_in"
   },
   {
     "topic": "A 5/6-Approximation Algorithm for General Weighted MAX-SAT",
