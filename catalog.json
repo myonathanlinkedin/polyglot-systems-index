@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Lock-free Data Structures for Data Stream Processing",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261213_170142_lock-free_data_structures_for",
+    "source_file": "main",
+    "timestamp": "2026-12-13T17:01:58.448206+00:00",
+    "dir_name": "20261213_170142_lock-free_data_structures_for"
+  },
+  {
     "topic": "Rely-guarantee bound analysis of parameterized concurrent shared-memory programs",
     "language": "PHP",
     "folder": "php",
