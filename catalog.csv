@@ -1,24 +1,24 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Evaluating Vector Search at Fixed Retrieval Quality,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-13T05:03:01.604320+00:00
-002,Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope,Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-13T05:02:25.367898+00:00
-003,"BanyanSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-13T02:03:01.403026+00:00
-004,Revisiting the design of LSM-tree Based OLTP storage engine with persistent memory,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-13T01:02:19.272300+00:00
-005,Filter‐Sketch: A two‐layer sketch for entropy estimation in the data plane,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-12T23:02:45.702080+00:00
-006,Tractability of the Strong and Weak Graph Distance Under Novel Parameterizations,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-12T21:01:48.031507+00:00
-007,Bowyer-Watson algorithm for Delaunay triangulation on hyperbolic surfaces,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-12T20:02:52.015826+00:00
-008,Optimization of sparse matrix-vector multiplication on emerging multicore platforms,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-12T17:02:54.426134+00:00
-009,Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-12T17:02:00.377310+00:00
-010,Spectral condition‐number estimation of large sparse matrices,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T14:03:05.027018+00:00
-011,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T13:01:49.704296+00:00
-012,Bloom Filter with MurmurHash3 Hash Functions,Haskell,🌐 Distributed Systems & Consensus,haskell-functional-core,main,2026-12-12T11:04:02.055284+00:00
-013,"CascadeSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-12T09:01:40.588281+00:00
-014,Streaming Algorithms from Precision Sampling,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T05:02:49.917536+00:00
-015,Towards Characterizing Farthest Neighbor Graphs,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-12T05:01:57.313190+00:00
-016,Compiler-level DMA-aware multi-objective dynamic SPM allocation,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-12T02:02:43.037776+00:00
-017,Advances and Open Problems in Federated Learning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-12T01:01:50.009483+00:00
-018,A 5/6-Approximation Algorithm for General Weighted MAX-SAT,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-11T23:02:51.216718+00:00
-019,Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-11T21:01:48.321322+00:00
-020,Optimal Bounds for Differentially Private All-Pairs Shortest Paths,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-11T20:03:11.672381+00:00
+001,Unifying Mixed-Precision KV Cache Policies for LLM Serving with Allotrope,Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-13T05:02:25.367898+00:00
+002,"BanyanSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-13T02:03:01.403026+00:00
+003,Revisiting the design of LSM-tree Based OLTP storage engine with persistent memory,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-13T01:02:19.272300+00:00
+004,Filter‐Sketch: A two‐layer sketch for entropy estimation in the data plane,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-12T23:02:45.702080+00:00
+005,Tractability of the Strong and Weak Graph Distance Under Novel Parameterizations,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-12T21:01:48.031507+00:00
+006,Bowyer-Watson algorithm for Delaunay triangulation on hyperbolic surfaces,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-12T20:02:52.015826+00:00
+007,Optimization of sparse matrix-vector multiplication on emerging multicore platforms,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-12T17:02:54.426134+00:00
+008,Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-12T17:02:00.377310+00:00
+009,Spectral condition‐number estimation of large sparse matrices,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T14:03:05.027018+00:00
+010,Compiler-Directed Parallelism Scaling Framework for Performance Constrained Energy Optimization,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T13:01:49.704296+00:00
+011,Bloom Filter with MurmurHash3 Hash Functions,Haskell,🌐 Distributed Systems & Consensus,haskell-functional-core,main,2026-12-12T11:04:02.055284+00:00
+012,"CascadeSim Is Not One Function: LIRK-Bench, a Benchmark of CPU Late-Interaction Kernels",C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-12T09:01:40.588281+00:00
+013,Streaming Algorithms from Precision Sampling,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-12T05:02:49.917536+00:00
+014,Towards Characterizing Farthest Neighbor Graphs,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-12T05:01:57.313190+00:00
+015,Compiler-level DMA-aware multi-objective dynamic SPM allocation,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-12T02:02:43.037776+00:00
+016,Advances and Open Problems in Federated Learning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-12T01:01:50.009483+00:00
+017,A 5/6-Approximation Algorithm for General Weighted MAX-SAT,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-11T23:02:51.216718+00:00
+018,Eliminating Majority Illusion via Vertex Deletion: Algorithms & Complexity,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-11T21:01:48.321322+00:00
+019,Optimal Bounds for Differentially Private All-Pairs Shortest Paths,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-11T20:03:11.672381+00:00
+020,Evaluating Vector Search at Fixed Retrieval Quality,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-11T17:02:07.773788+00:00
 021,A hybrid parallel algorithm for large sparse linear systems,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-11T14:02:55.221142+00:00
 022,Cairn-Allocator: A persistent memory allocator for data-centric analytics,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-11T13:02:18.437322+00:00
 023,Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-11T11:02:44.493824+00:00
