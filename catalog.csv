@@ -1,6 +1,6 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,On the Maximum F F ‐Free Induced Subgraphs in Kt K ₜ ‐Free Graphs,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-13T23:03:04.339874+00:00
-002,StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-13T21:02:11.426422+00:00
+001,StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-13T21:02:11.426422+00:00
+002,On the Maximum F F ‐Free Induced Subgraphs in Kt K ₜ ‐Free Graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-13T20:03:19.871010+00:00
 003,Advances and Open Problems in Federated Learning,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-13T17:02:41.339235+00:00
 004,Lock-free Data Structures for Data Stream Processing,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-13T17:01:58.448206+00:00
 005,Rely-guarantee bound analysis of parameterized concurrent shared-memory programs,PHP,⚡ Low-Latency & Memory Systems,php-backend-core,main,2026-12-13T14:02:50.951376+00:00

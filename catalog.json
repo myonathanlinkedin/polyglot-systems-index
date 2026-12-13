@@ -1,16 +1,5 @@
 [
   {
-    "topic": "On the Maximum F F \u2010Free Induced Subgraphs in Kt K \u209c \u2010Free Graphs",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261213_230245_on_the_maximum_f_f_free_induce",
-    "source_file": "main",
-    "timestamp": "2026-12-13T23:03:04.339874+00:00",
-    "dir_name": "20261213_230245_on_the_maximum_f_f_free_induce"
-  },
-  {
     "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
     "language": "Go",
     "folder": "go",
@@ -20,6 +9,17 @@
     "source_file": "main",
     "timestamp": "2026-12-13T21:02:11.426422+00:00",
     "dir_name": "20261213_210145_stratumengine__evolution_of_de"
+  },
+  {
+    "topic": "On the Maximum F F \u2010Free Induced Subgraphs in Kt K \u209c \u2010Free Graphs",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261213_200300_on_the_maximum_f_f_free_induce",
+    "source_file": "main",
+    "timestamp": "2026-12-13T20:03:19.871010+00:00",
+    "dir_name": "20261213_200300_on_the_maximum_f_f_free_induce"
   },
   {
     "topic": "Advances and Open Problems in Federated Learning",
