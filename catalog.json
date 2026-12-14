@@ -1,5 +1,16 @@
 [
   {
+    "topic": "On the Evolutionary of Bloom Filter False Positives",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261214_170252_on_the_evolutionary_of_bloom_f",
+    "source_file": "main",
+    "timestamp": "2026-12-14T17:03:18.641159+00:00",
+    "dir_name": "20261214_170252_on_the_evolutionary_of_bloom_f"
+  },
+  {
     "topic": "A Polynomial Randomized-Deterministic Space Separation for Streaming Graph Isomorphism",
     "language": "Haskell",
     "folder": "haskell",
