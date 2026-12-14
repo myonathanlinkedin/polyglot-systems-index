@@ -1,5 +1,27 @@
 [
   {
+    "topic": "In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261214_230238_in-dram_cache_management_for_l",
+    "source_file": "main",
+    "timestamp": "2026-12-14T23:02:59.594194+00:00",
+    "dir_name": "20261214_230238_in-dram_cache_management_for_l"
+  },
+  {
+    "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261214_210129_mash__fast_genome_and_metageno",
+    "source_file": "main",
+    "timestamp": "2026-12-14T21:01:58.256306+00:00",
+    "dir_name": "20261214_210129_mash__fast_genome_and_metageno"
+  },
+  {
     "topic": "Haplotype-resolved de novo assembly using phased assembly graphs with hifiasm",
     "language": "C++",
     "folder": "cpp",
@@ -812,17 +834,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T14:02:44.926965+00:00",
     "dir_name": "20261208_140226_wards_hierarchical_agglomerati"
-  },
-  {
-    "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261208_080252_mash__fast_genome_and_metageno",
-    "source_file": "main",
-    "timestamp": "2026-12-08T08:03:07.616466+00:00",
-    "dir_name": "20261208_080252_mash__fast_genome_and_metageno"
   },
   {
     "topic": "3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provable Byzantine Fault",
