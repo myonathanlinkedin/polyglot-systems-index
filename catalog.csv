@@ -1,9 +1,9 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Sampling-based algorithms for optimal motion planning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-14T13:02:12.549160+00:00
-002,Monolithic Graph Optimization and Co-Design for FPGA Vision Inference,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-14T11:03:04.202264+00:00
-003,Machine Learning in Compiler Optimization,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-14T09:02:48.071351+00:00
-004,Design of LSM-tree-based Key-value SSDs with Bounded Tails,Kotlin,🌐 Distributed Systems & Consensus,kotlin-systems-core,main,2026-12-14T05:03:06.022986+00:00
-005,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-14T05:01:45.429784+00:00
+001,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-14T14:03:53.758905+00:00
+002,Sampling-based algorithms for optimal motion planning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-14T13:02:12.549160+00:00
+003,Monolithic Graph Optimization and Co-Design for FPGA Vision Inference,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-14T11:03:04.202264+00:00
+004,Machine Learning in Compiler Optimization,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-14T09:02:48.071351+00:00
+005,Design of LSM-tree-based Key-value SSDs with Bounded Tails,Kotlin,🌐 Distributed Systems & Consensus,kotlin-systems-core,main,2026-12-14T05:03:06.022986+00:00
 006,Optimization of production planning using integer linear programming method (case study),Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-14T02:03:11.928760+00:00
 007,Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies,Ruby,⚡ Low-Latency & Memory Systems,ruby-algorithms-lab,main,2026-12-14T01:01:53.903340+00:00
 008,On the Maximum F F ‐Free Induced Subgraphs in Kt K ₜ ‐Free Graphs,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-13T23:03:04.339874+00:00
