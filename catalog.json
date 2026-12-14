@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Machine Learning in Compiler Optimization",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261214_080258_machine_learning_in_compiler_o",
+    "source_file": "main",
+    "timestamp": "2026-12-14T08:03:18.195415+00:00",
+    "dir_name": "20261214_080258_machine_learning_in_compiler_o"
+  },
+  {
     "topic": "Design of LSM-tree-based Key-value SSDs with Bounded Tails",
     "language": "Kotlin",
     "folder": "kotlin",
