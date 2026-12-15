@@ -1,16 +1,5 @@
 [
   {
-    "topic": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261215_110237_an_algorithm_for_least-squares",
-    "source_file": "main",
-    "timestamp": "2026-12-15T11:02:59.698450+00:00",
-    "dir_name": "20261215_110237_an_algorithm_for_least-squares"
-  },
-  {
     "topic": "DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains",
     "language": "Go",
     "folder": "go",
@@ -647,6 +636,17 @@
     "source_file": "main",
     "timestamp": "2026-12-10T14:04:58.695120+00:00",
     "dir_name": "20261210_140434_healpix__a_framework_for_highr"
+  },
+  {
+    "topic": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261210_130139_an_algorithm_for_least-squares",
+    "source_file": "main",
+    "timestamp": "2026-12-10T13:01:54.657014+00:00",
+    "dir_name": "20261210_130139_an_algorithm_for_least-squares"
   },
   {
     "topic": "A data-driven method for constitutive-model-free multiscale concurrent analysis",
