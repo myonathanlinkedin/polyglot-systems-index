@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261215_210143_parallel_privacy-preserving_sh",
+    "source_file": "main",
+    "timestamp": "2026-12-15T21:01:59.555767+00:00",
+    "dir_name": "20261215_210143_parallel_privacy-preserving_sh"
+  },
+  {
     "topic": "GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",
     "language": "Zig",
     "folder": "zig",
@@ -317,17 +328,6 @@
     "source_file": "main",
     "timestamp": "2026-12-13T13:01:47.918019+00:00",
     "dir_name": "20261213_130134_effective_compaction_for_kerne"
-  },
-  {
-    "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
-    "language": "Swift",
-    "folder": "swift",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "swift-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261213_110234_parallel_privacy-preserving_sh",
-    "source_file": "main",
-    "timestamp": "2026-12-13T11:02:47.327807+00:00",
-    "dir_name": "20261213_110234_parallel_privacy-preserving_sh"
   },
   {
     "topic": "Universal Families of Curves and Shortest Path Embeddings on Surfaces",
