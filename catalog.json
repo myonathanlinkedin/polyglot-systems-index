@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Passenger Queue Simulation Analysis and Optimization at The Check-in Counter of Yogyakarta",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261215_050203_passenger_queue_simulation_ana",
+    "source_file": "main",
+    "timestamp": "2026-12-15T05:02:27.299634+00:00",
+    "dir_name": "20261215_050203_passenger_queue_simulation_ana"
+  },
+  {
     "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
     "language": "C++",
     "folder": "cpp",
