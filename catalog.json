@@ -1,16 +1,5 @@
 [
   {
-    "topic": "GLAM: Graph Language for Algebraic Manipulation",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261215_050236_glam__graph_language_for_algeb",
-    "source_file": "main",
-    "timestamp": "2026-12-15T05:03:03.320521+00:00",
-    "dir_name": "20261215_050236_glam__graph_language_for_algeb"
-  },
-  {
     "topic": "Passenger Queue Simulation Analysis and Optimization at The Check-in Counter of Yogyakarta",
     "language": "C#",
     "folder": "csharp",
