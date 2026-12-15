@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261215_020321_optimization_of_sparse_matrix-",
+    "source_file": "main",
+    "timestamp": "2026-12-15T02:03:39.938583+00:00",
+    "dir_name": "20261215_020321_optimization_of_sparse_matrix-"
+  },
+  {
+    "topic": "NeuroSketch: Bloom Filter-Based Sketch for Accurate Network Measurement via Neural Networks",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261215_010129_neurosketch__bloom_filter-base",
+    "source_file": "main",
+    "timestamp": "2026-12-15T01:01:45.518249+00:00",
+    "dir_name": "20261215_010129_neurosketch__bloom_filter-base"
+  },
+  {
     "topic": "In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -306,17 +328,6 @@
     "source_file": "main",
     "timestamp": "2026-12-12T20:02:52.015826+00:00",
     "dir_name": "20261212_200235_bowyer-watson_algorithm_for_de"
-  },
-  {
-    "topic": "Optimization of sparse matrix-vector multiplication on emerging multicore platforms",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261212_170236_optimization_of_sparse_matrix-",
-    "source_file": "main",
-    "timestamp": "2026-12-12T17:02:54.426134+00:00",
-    "dir_name": "20261212_170236_optimization_of_sparse_matrix-"
   },
   {
     "topic": "Self-Stabilizing Ranking and Leader Election with Distributed Dual Bases",
