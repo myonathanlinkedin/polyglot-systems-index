@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Avoiding Flow Size Overestimation in Count-Min Sketch With Bloom Filter Constructions",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261215_130232_avoiding_flow_size_overestimat",
-    "source_file": "main",
-    "timestamp": "2026-12-15T13:02:53.031465+00:00",
-    "dir_name": "20261215_130232_avoiding_flow_size_overestimat"
-  },
-  {
     "topic": "An Algorithm for Least-Squares Estimation of Nonlinear Parameters",
     "language": "Go",
     "folder": "go",
