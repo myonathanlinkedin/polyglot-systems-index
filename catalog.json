@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Resolution Lower Bounds versus the Weak Pigeonhole Principle",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261216_230338_resolution_lower_bounds_versus",
+    "source_file": "main",
+    "timestamp": "2026-12-16T23:04:02.127029+00:00",
+    "dir_name": "20261216_230338_resolution_lower_bounds_versus"
+  },
+  {
+    "topic": "Boundary-independent shortest path integration algorithm for planar pressure reconstruction",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261216_210205_boundary-independent_shortest",
+    "source_file": "main",
+    "timestamp": "2026-12-16T21:02:21.394493+00:00",
+    "dir_name": "20261216_210205_boundary-independent_shortest"
+  },
+  {
     "topic": "Efficiently computing static single assignment form and the control dependence graph",
     "language": "PHP",
     "folder": "php",
