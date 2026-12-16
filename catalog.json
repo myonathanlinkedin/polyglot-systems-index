@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261216_080303_probing_the_symmetries_of_stro",
+    "source_file": "main",
+    "timestamp": "2026-12-16T08:03:19.400344+00:00",
+    "dir_name": "20261216_080303_probing_the_symmetries_of_stro"
+  },
+  {
+    "topic": "A survey on the evolution of stream processing systems",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261216_050248_a_survey_on_the_evolution_of_s",
+    "source_file": "main",
+    "timestamp": "2026-12-16T05:03:04.500483+00:00",
+    "dir_name": "20261216_050248_a_survey_on_the_evolution_of_s"
+  },
+  {
+    "topic": "Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261216_050138_automated_tuning_of_gpu_kernel",
+    "source_file": "main",
+    "timestamp": "2026-12-16T05:01:53.881351+00:00",
+    "dir_name": "20261216_050138_automated_tuning_of_gpu_kernel"
+  },
+  {
     "topic": "Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based",
     "language": "Go",
     "folder": "go",
