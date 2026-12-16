@@ -1,5 +1,16 @@
 [
   {
+    "topic": "SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261216_130148_seql__an_expressive_query_lang",
+    "source_file": "main",
+    "timestamp": "2026-12-16T13:02:12.984287+00:00",
+    "dir_name": "20261216_130148_seql__an_expressive_query_lang"
+  },
+  {
     "topic": "Probabilistic perturbation bounds of matrix decompositions",
     "language": "Python",
     "folder": "python",
