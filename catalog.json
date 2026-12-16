@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Probabilistic perturbation bounds of matrix decompositions",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261216_110246_probabilistic_perturbation_bou",
+    "source_file": "main",
+    "timestamp": "2026-12-16T11:03:03.723452+00:00",
+    "dir_name": "20261216_110246_probabilistic_perturbation_bou"
+  },
+  {
     "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
     "language": "C++",
     "folder": "cpp",
