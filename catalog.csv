@@ -1,19 +1,19 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Improving Global SIMD Packing for Static Kernels with Irregular Memory Accesses,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-16T17:03:36.443919+00:00
-002,Decoupling lock-free data structures from memory reclamation for static analysis,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-16T17:02:35.200315+00:00
-003,Preconditioning Techniques for Generalized Sylvester Matrix Equations,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-16T14:03:24.602869+00:00
-004,SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-16T13:02:12.984287+00:00
-005,Probabilistic perturbation bounds of matrix decompositions,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-16T11:03:03.723452+00:00
-006,Cairn-Allocator: A persistent memory allocator for data-centric analytics,C++,⚡ Low-Latency & Memory Systems,cpp-systems-core,main,2026-12-16T09:01:57.940978+00:00
-007,Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-16T08:03:19.400344+00:00
-008,A survey on the evolution of stream processing systems,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-16T05:03:04.500483+00:00
-009,Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-16T05:01:53.881351+00:00
-010,Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-16T02:03:02.953635+00:00
-011,Ubiquitous B-Tree,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-16T01:01:38.706201+00:00
-012,ZonesDB: Building Write-Optimized and Space-Adaptive Key-Value Store on Zoned Storage,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-15T23:03:02.438383+00:00
-013,Parallel Privacy-Preserving Shortest Path Algorithms,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-15T21:01:59.555767+00:00
-014,"GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-15T20:02:49.564080+00:00
-015,Efficiently computing static single assignment form and the control dependence graph,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-15T17:02:01.257284+00:00
+001,Efficiently computing static single assignment form and the control dependence graph,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-16T20:03:12.457921+00:00
+002,Improving Global SIMD Packing for Static Kernels with Irregular Memory Accesses,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-16T17:03:36.443919+00:00
+003,Decoupling lock-free data structures from memory reclamation for static analysis,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-16T17:02:35.200315+00:00
+004,Preconditioning Techniques for Generalized Sylvester Matrix Equations,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-16T14:03:24.602869+00:00
+005,SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-16T13:02:12.984287+00:00
+006,Probabilistic perturbation bounds of matrix decompositions,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-16T11:03:03.723452+00:00
+007,Cairn-Allocator: A persistent memory allocator for data-centric analytics,C++,⚡ Low-Latency & Memory Systems,cpp-systems-core,main,2026-12-16T09:01:57.940978+00:00
+008,Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-16T08:03:19.400344+00:00
+009,A survey on the evolution of stream processing systems,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-16T05:03:04.500483+00:00
+010,Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-16T05:01:53.881351+00:00
+011,Performance Optimization Technology of Fault Tolerance Mechanism in Distributed System Based,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-16T02:03:02.953635+00:00
+012,Ubiquitous B-Tree,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-16T01:01:38.706201+00:00
+013,ZonesDB: Building Write-Optimized and Space-Adaptive Key-Value Store on Zoned Storage,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-15T23:03:02.438383+00:00
+014,Parallel Privacy-Preserving Shortest Path Algorithms,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-15T21:01:59.555767+00:00
+015,"GROMACS 4: Algorithms for Highly Efficient, Load-Balanced, and Scalable Molecular Simulation",Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-15T20:02:49.564080+00:00
 016,Avoiding Flow Size Overestimation in Count-Min Sketch With Bloom Filter Constructions,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-15T13:02:53.031465+00:00
 017,An Algorithm for Least-Squares Estimation of Nonlinear Parameters,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-15T11:02:59.698450+00:00
 018,DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-15T09:02:02.694342+00:00

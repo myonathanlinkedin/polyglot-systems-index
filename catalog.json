@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Efficiently computing static single assignment form and the control dependence graph",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261216_200255_efficiently_computing_static_s",
+    "source_file": "main",
+    "timestamp": "2026-12-16T20:03:12.457921+00:00",
+    "dir_name": "20261216_200255_efficiently_computing_static_s"
+  },
+  {
     "topic": "Improving Global SIMD Packing for Static Kernels with Irregular Memory Accesses",
     "language": "C",
     "folder": "c",
@@ -152,17 +163,6 @@
     "source_file": "main",
     "timestamp": "2026-12-15T20:02:49.564080+00:00",
     "dir_name": "20261215_200231_gromacs_4__algorithms_for_high"
-  },
-  {
-    "topic": "Efficiently computing static single assignment form and the control dependence graph",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261215_170143_efficiently_computing_static_s",
-    "source_file": "main",
-    "timestamp": "2026-12-15T17:02:01.257284+00:00",
-    "dir_name": "20261215_170143_efficiently_computing_static_s"
   },
   {
     "topic": "Avoiding Flow Size Overestimation in Count-Min Sketch With Bloom Filter Constructions",
