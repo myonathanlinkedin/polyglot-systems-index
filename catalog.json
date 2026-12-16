@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A survey on the evolution of stream processing systems",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261216_050248_a_survey_on_the_evolution_of_s",
+    "source_file": "main",
+    "timestamp": "2026-12-16T05:03:04.500483+00:00",
+    "dir_name": "20261216_050248_a_survey_on_the_evolution_of_s"
+  },
+  {
     "topic": "Automated tuning of GPU kernel parameters via RunTime Compilation for the ALICE Online",
     "language": "Zig",
     "folder": "zig",
