@@ -1,5 +1,16 @@
 [
   {
+    "topic": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261217_170135_cosearch__cooperative_estimati",
+    "source_file": "main",
+    "timestamp": "2026-12-17T17:02:15.280730+00:00",
+    "dir_name": "20261217_170135_cosearch__cooperative_estimati"
+  },
+  {
     "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
     "language": "Rust",
     "folder": "rust",
@@ -20,17 +31,6 @@
     "source_file": "main",
     "timestamp": "2026-12-17T13:01:51.545026+00:00",
     "dir_name": "20261217_130134_the_solution_of_shortest_path"
-  },
-  {
-    "topic": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261217_090256_cosearch__cooperative_estimati",
-    "source_file": "main",
-    "timestamp": "2026-12-17T09:03:13.007028+00:00",
-    "dir_name": "20261217_090256_cosearch__cooperative_estimati"
   },
   {
     "topic": "A fast Fourier transform based direct solver for the Helmholtz problem",
