@@ -1,6 +1,6 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,The solution of shortest path and critical path in directed graph,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-17T13:01:51.545026+00:00
-002,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-17T11:03:12.090801+00:00
+001,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-17T14:03:28.331142+00:00
+002,The solution of shortest path and critical path in directed graph,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-17T13:01:51.545026+00:00
 003,CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search,C++,⚡ Low-Latency & Memory Systems,cpp-systems-core,main,2026-12-17T09:03:13.007028+00:00
 004,A fast Fourier transform based direct solver for the Helmholtz problem,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-17T08:02:48.769814+00:00
 005,On the Evolutionary of Bloom Filter False Positives,Kotlin,🌐 Distributed Systems & Consensus,kotlin-systems-core,main,2026-12-17T05:03:12.202150+00:00
