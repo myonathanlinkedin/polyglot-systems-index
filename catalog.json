@@ -1,5 +1,27 @@
 [
   {
+    "topic": "The solution of shortest path and critical path in directed graph",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261217_130134_the_solution_of_shortest_path",
+    "source_file": "main",
+    "timestamp": "2026-12-17T13:01:51.545026+00:00",
+    "dir_name": "20261217_130134_the_solution_of_shortest_path"
+  },
+  {
+    "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261217_110255_finding_structure_with_randomn",
+    "source_file": "main",
+    "timestamp": "2026-12-17T11:03:12.090801+00:00",
+    "dir_name": "20261217_110255_finding_structure_with_randomn"
+  },
+  {
     "topic": "CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search",
     "language": "C++",
     "folder": "cpp",
@@ -383,17 +405,6 @@
     "source_file": "main",
     "timestamp": "2026-12-14T17:02:07.213994+00:00",
     "dir_name": "20261214_170135_a_polynomial_randomized-determ"
-  },
-  {
-    "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
-    "language": "Rust",
-    "folder": "rust",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "rust-algorithms",
-    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261214_140328_finding_structure_with_randomn",
-    "source_file": "main",
-    "timestamp": "2026-12-14T14:03:53.758905+00:00",
-    "dir_name": "20261214_140328_finding_structure_with_randomn"
   },
   {
     "topic": "Sampling-based algorithms for optimal motion planning",
@@ -1142,17 +1153,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T14:02:48.175516+00:00",
     "dir_name": "20261207_140232_diffusion_probabilistic_model"
-  },
-  {
-    "topic": "The solution of shortest path and critical path in directed graph",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261207_110245_the_solution_of_shortest_path",
-    "source_file": "main",
-    "timestamp": "2026-12-07T11:03:04.867931+00:00",
-    "dir_name": "20261207_110245_the_solution_of_shortest_path"
   },
   {
     "topic": "Boosting Compiler Testing via Compiler Optimization Exploration",
