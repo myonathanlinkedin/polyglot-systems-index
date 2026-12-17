@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261217_010131_exploring_neuromorphic_computi",
+    "source_file": "main",
+    "timestamp": "2026-12-17T01:01:49.954356+00:00",
+    "dir_name": "20261217_010131_exploring_neuromorphic_computi"
+  },
+  {
+    "topic": "Resolution Lower Bounds versus the Weak Pigeonhole Principle",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261216_230338_resolution_lower_bounds_versus",
+    "source_file": "main",
+    "timestamp": "2026-12-16T23:04:02.127029+00:00",
+    "dir_name": "20261216_230338_resolution_lower_bounds_versus"
+  },
+  {
     "topic": "Boundary-independent shortest path integration algorithm for planar pressure reconstruction",
     "language": "Zig",
     "folder": "zig",
@@ -1428,17 +1450,6 @@
     "source_file": "main",
     "timestamp": "2026-12-03T17:01:51.387829+00:00",
     "dir_name": "20261203_170131_exponential_lower_bounds_on_se"
-  },
-  {
-    "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
-    "language": "Python",
-    "folder": "python",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261203_090123_exploring_neuromorphic_computi",
-    "source_file": "main",
-    "timestamp": "2026-12-03T09:01:37.958400+00:00",
-    "dir_name": "20261203_090123_exploring_neuromorphic_computi"
   },
   {
     "topic": "Distributed Fault-Tolerant Consensus Protocol for Fuzzy Multi-Agent Systems",
