@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A Roofline Analysis of Communication in Distributed LLM Inference",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261218_080309_a_roofline_analysis_of_communi",
+    "source_file": "main",
+    "timestamp": "2026-12-18T08:03:30.267583+00:00",
+    "dir_name": "20261218_080309_a_roofline_analysis_of_communi"
+  },
+  {
     "topic": "Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs",
     "language": "TypeScript",
     "folder": "typescript",
