@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Optimization of production planning using integer linear programming method (case study)",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261218_010135_optimization_of_production_pla",
+    "source_file": "main",
+    "timestamp": "2026-12-18T01:01:50.546966+00:00",
+    "dir_name": "20261218_010135_optimization_of_production_pla"
+  },
+  {
+    "topic": "Tight Low-Diameter Decompositions and Tree Embeddings in Partially Dynamic Graphs",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261217_230238_tight_low-diameter_decompositi",
+    "source_file": "main",
+    "timestamp": "2026-12-17T23:02:56.674475+00:00",
+    "dir_name": "20261217_230238_tight_low-diameter_decompositi"
+  },
+  {
     "topic": "Armageddon: Cache Attacks On Mobile Devices",
     "language": "TypeScript",
     "folder": "typescript",
@@ -482,17 +504,6 @@
     "source_file": "main",
     "timestamp": "2026-12-14T05:03:06.022986+00:00",
     "dir_name": "20261214_050247_design_of_lsm-tree-based_key-v"
-  },
-  {
-    "topic": "Optimization of production planning using integer linear programming method (case study)",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261214_020253_optimization_of_production_pla",
-    "source_file": "main",
-    "timestamp": "2026-12-14T02:03:11.928760+00:00",
-    "dir_name": "20261214_020253_optimization_of_production_pla"
   },
   {
     "topic": "Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies",
