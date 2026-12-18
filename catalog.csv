@@ -1,5 +1,5 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,SysWeaver: Mining User-space Utilities for Kernel Fuzzing,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-18T23:02:56.638931+00:00
+001,SysWeaver: Mining User-space Utilities for Kernel Fuzzing,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-18T21:01:44.177096+00:00
 002,Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data,Swift,🌐 Distributed Systems & Consensus,swift-systems-lab,main,2026-12-18T20:03:39.294486+00:00
 003,Machine Learning in Compiler Optimization,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-18T17:02:49.925531+00:00
 004,NeuroSketch: Bloom Filter-Based Sketch for Accurate Network Measurement via Neural Networks,C++,🌐 Distributed Systems & Consensus,cpp-systems-core,main,2026-12-18T17:01:54.072595+00:00
