@@ -1,5 +1,16 @@
 [
   {
+    "topic": "NUMA-Aware Ticket Spinlock with Exponential Backoff",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261218_140253_numa-aware_ticket_spinlock_wit",
+    "source_file": "main",
+    "timestamp": "2026-12-18T14:03:09.901960+00:00",
+    "dir_name": "20261218_140253_numa-aware_ticket_spinlock_wit"
+  },
+  {
     "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
     "language": "Go",
     "folder": "go",
