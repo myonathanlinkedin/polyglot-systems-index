@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261218_200320_hierarchical_quadrant_spatial",
+    "source_file": "main",
+    "timestamp": "2026-12-18T20:03:39.294486+00:00",
+    "dir_name": "20261218_200320_hierarchical_quadrant_spatial"
+  },
+  {
+    "topic": "Machine Learning in Compiler Optimization",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261218_170232_machine_learning_in_compiler_o",
+    "source_file": "main",
+    "timestamp": "2026-12-18T17:02:49.925531+00:00",
+    "dir_name": "20261218_170232_machine_learning_in_compiler_o"
+  },
+  {
+    "topic": "NeuroSketch: Bloom Filter-Based Sketch for Accurate Network Measurement via Neural Networks",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261218_170134_neurosketch__bloom_filter-base",
+    "source_file": "main",
+    "timestamp": "2026-12-18T17:01:54.072595+00:00",
+    "dir_name": "20261218_170134_neurosketch__bloom_filter-base"
+  },
+  {
     "topic": "NUMA-Aware Ticket Spinlock with Exponential Backoff",
     "language": "TypeScript",
     "folder": "typescript",
@@ -484,17 +517,6 @@
     "dir_name": "20261215_020321_optimization_of_sparse_matrix-"
   },
   {
-    "topic": "NeuroSketch: Bloom Filter-Based Sketch for Accurate Network Measurement via Neural Networks",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261215_010129_neurosketch__bloom_filter-base",
-    "source_file": "main",
-    "timestamp": "2026-12-15T01:01:45.518249+00:00",
-    "dir_name": "20261215_010129_neurosketch__bloom_filter-base"
-  },
-  {
     "topic": "In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -548,17 +570,6 @@
     "source_file": "main",
     "timestamp": "2026-12-14T11:03:04.202264+00:00",
     "dir_name": "20261214_110234_monolithic_graph_optimization"
-  },
-  {
-    "topic": "Machine Learning in Compiler Optimization",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261214_090231_machine_learning_in_compiler_o",
-    "source_file": "main",
-    "timestamp": "2026-12-14T09:02:48.071351+00:00",
-    "dir_name": "20261214_090231_machine_learning_in_compiler_o"
   },
   {
     "topic": "Design of LSM-tree-based Key-value SSDs with Bounded Tails",
@@ -911,17 +922,6 @@
     "source_file": "main",
     "timestamp": "2026-12-11T05:02:12.447455+00:00",
     "dir_name": "20261211_050141_optimization_of_fault_toleranc"
-  },
-  {
-    "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261211_010138_hierarchical_quadrant_spatial",
-    "source_file": "main",
-    "timestamp": "2026-12-11T01:01:55.908659+00:00",
-    "dir_name": "20261211_010138_hierarchical_quadrant_spatial"
   },
   {
     "topic": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
