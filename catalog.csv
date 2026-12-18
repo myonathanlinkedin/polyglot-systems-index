@@ -1,13 +1,13 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,"A review on genetic algorithm: past, present, and future",TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-18T11:02:44.540267+00:00
-002,A Compiler for Position-independent KV Cache Reuse,Kotlin,⚡ Low-Latency & Memory Systems,kotlin-systems-core,main,2026-12-18T09:01:55.006598+00:00
-003,A Roofline Analysis of Communication in Distributed LLM Inference,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-18T08:03:30.267583+00:00
-004,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-18T05:02:33.836470+00:00
-005,GCMA: Guaranteed Contiguous Memory Allocator,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-18T05:02:04.971389+00:00
-006,Better reporting of interventions: template for intervention description and replication,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-18T02:02:43.466392+00:00
-007,Optimization of production planning using integer linear programming method (case study),Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-18T01:01:50.546966+00:00
-008,Tight Low-Diameter Decompositions and Tree Embeddings in Partially Dynamic Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-17T23:02:56.674475+00:00
-009,Armageddon: Cache Attacks On Mobile Devices,TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-17T21:01:53.216577+00:00
+001,A Compiler for Position-independent KV Cache Reuse,Kotlin,⚡ Low-Latency & Memory Systems,kotlin-systems-core,main,2026-12-18T09:01:55.006598+00:00
+002,A Roofline Analysis of Communication in Distributed LLM Inference,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-18T08:03:30.267583+00:00
+003,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-18T05:02:33.836470+00:00
+004,GCMA: Guaranteed Contiguous Memory Allocator,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-18T05:02:04.971389+00:00
+005,Better reporting of interventions: template for intervention description and replication,Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-18T02:02:43.466392+00:00
+006,Optimization of production planning using integer linear programming method (case study),Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-18T01:01:50.546966+00:00
+007,Tight Low-Diameter Decompositions and Tree Embeddings in Partially Dynamic Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-17T23:02:56.674475+00:00
+008,Armageddon: Cache Attacks On Mobile Devices,TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-17T21:01:53.216577+00:00
+009,"A review on genetic algorithm: past, present, and future",Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-17T20:03:19.546179+00:00
 010,Improved Bounds on the Track Number of Planar and Beyond-Planar Graphs,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-17T17:03:00.871811+00:00
 011,CoSearch: Cooperative Estimation across Memory and SSD for Graph-Based Vector Search,Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-17T17:02:15.280730+00:00
 012,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-17T14:03:28.331142+00:00
