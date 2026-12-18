@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Better reporting of interventions: template for intervention description and replication",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261218_020224_better_reporting_of_interventi",
+    "source_file": "main",
+    "timestamp": "2026-12-18T02:02:43.466392+00:00",
+    "dir_name": "20261218_020224_better_reporting_of_interventi"
+  },
+  {
     "topic": "Optimization of production planning using integer linear programming method (case study)",
     "language": "Haskell",
     "folder": "haskell",
@@ -1076,17 +1087,6 @@
     "source_file": "main",
     "timestamp": "2026-12-09T02:03:10.628963+00:00",
     "dir_name": "20261209_020255_lock-free_transactional_transf"
-  },
-  {
-    "topic": "Better reporting of interventions: template for intervention description and replication",
-    "language": "TypeScript",
-    "folder": "typescript",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "typescript-design-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261208_230237_better_reporting_of_interventi",
-    "source_file": "main",
-    "timestamp": "2026-12-08T23:02:57.818635+00:00",
-    "dir_name": "20261208_230237_better_reporting_of_interventi"
   },
   {
     "topic": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
