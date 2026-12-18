@@ -1,5 +1,16 @@
 [
   {
+    "topic": "GCMA: Guaranteed Contiguous Memory Allocator",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261218_050146_gcma__guaranteed_contiguous_me",
+    "source_file": "main",
+    "timestamp": "2026-12-18T05:02:04.971389+00:00",
+    "dir_name": "20261218_050146_gcma__guaranteed_contiguous_me"
+  },
+  {
     "topic": "Better reporting of interventions: template for intervention description and replication",
     "language": "Java",
     "folder": "java",
