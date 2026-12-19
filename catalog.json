@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261219_140243_federated_database_systems_for",
+    "source_file": "main",
+    "timestamp": "2026-12-19T14:03:09.918774+00:00",
+    "dir_name": "20261219_140243_federated_database_systems_for"
+  },
+  {
     "topic": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
     "language": "Haskell",
     "folder": "haskell",
@@ -548,17 +559,6 @@
     "source_file": "main",
     "timestamp": "2026-12-15T09:02:02.694342+00:00",
     "dir_name": "20261215_090138_drbft__delegated_randomization"
-  },
-  {
-    "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261215_080250_federated_database_systems_for",
-    "source_file": "main",
-    "timestamp": "2026-12-15T08:03:07.829780+00:00",
-    "dir_name": "20261215_080250_federated_database_systems_for"
   },
   {
     "topic": "GLAM: Graph Language for Algebraic Manipulation",
