@@ -1,5 +1,16 @@
 [
   {
+    "topic": "CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261219_170130_cuverflo__an_agentic_harness_f",
+    "source_file": "main",
+    "timestamp": "2026-12-19T17:01:48.888874+00:00",
+    "dir_name": "20261219_170130_cuverflo__an_agentic_harness_f"
+  },
+  {
     "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
     "language": "C#",
     "folder": "csharp",
