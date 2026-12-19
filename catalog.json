@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Effective Compaction for Kernel Memory Allocator Using Workload Distribution",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261219_050134_effective_compaction_for_kerne",
+    "source_file": "main",
+    "timestamp": "2026-12-19T05:01:50.186201+00:00",
+    "dir_name": "20261219_050134_effective_compaction_for_kerne"
+  },
+  {
     "topic": "A review on genetic algorithm: past, present, and future",
     "language": "Python",
     "folder": "python",
@@ -669,17 +680,6 @@
     "source_file": "main",
     "timestamp": "2026-12-13T14:02:50.951376+00:00",
     "dir_name": "20261213_140235_rely-guarantee_bound_analysis"
-  },
-  {
-    "topic": "Effective Compaction for Kernel Memory Allocator Using Workload Distribution",
-    "language": "C",
-    "folder": "c",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261213_130134_effective_compaction_for_kerne",
-    "source_file": "main",
-    "timestamp": "2026-12-13T13:01:47.918019+00:00",
-    "dir_name": "20261213_130134_effective_compaction_for_kerne"
   },
   {
     "topic": "Universal Families of Curves and Shortest Path Embeddings on Surfaces",
