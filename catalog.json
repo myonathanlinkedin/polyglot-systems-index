@@ -1,5 +1,27 @@
 [
   {
+    "topic": "A fast Fourier transform based direct solver for the Helmholtz problem",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261219_110320_a_fast_fourier_transform_based",
+    "source_file": "main",
+    "timestamp": "2026-12-19T11:03:39.137132+00:00",
+    "dir_name": "20261219_110320_a_fast_fourier_transform_based"
+  },
+  {
+    "topic": "A hybrid parallel algorithm for large sparse linear systems",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261219_090128_a_hybrid_parallel_algorithm_fo",
+    "source_file": "main",
+    "timestamp": "2026-12-19T09:01:47.481486+00:00",
+    "dir_name": "20261219_090128_a_hybrid_parallel_algorithm_fo"
+  },
+  {
     "topic": "FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -251,17 +273,6 @@
     "source_file": "main",
     "timestamp": "2026-12-17T13:01:51.545026+00:00",
     "dir_name": "20261217_130134_the_solution_of_shortest_path"
-  },
-  {
-    "topic": "A fast Fourier transform based direct solver for the Helmholtz problem",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261217_080231_a_fast_fourier_transform_based",
-    "source_file": "main",
-    "timestamp": "2026-12-17T08:02:48.769814+00:00",
-    "dir_name": "20261217_080231_a_fast_fourier_transform_based"
   },
   {
     "topic": "On the Evolutionary of Bloom Filter False Positives",
@@ -911,17 +922,6 @@
     "source_file": "main",
     "timestamp": "2026-12-11T20:03:11.672381+00:00",
     "dir_name": "20261211_200256_optimal_bounds_for_differentia"
-  },
-  {
-    "topic": "A hybrid parallel algorithm for large sparse linear systems",
-    "language": "Kotlin",
-    "folder": "kotlin",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "kotlin-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261211_140235_a_hybrid_parallel_algorithm_fo",
-    "source_file": "main",
-    "timestamp": "2026-12-11T14:02:55.221142+00:00",
-    "dir_name": "20261211_140235_a_hybrid_parallel_algorithm_fo"
   },
   {
     "topic": "Gluttony: Safely Feeding the Hubris Embedded Kernel a Second Core",
