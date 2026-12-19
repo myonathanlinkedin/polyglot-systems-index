@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Pointer life cycle types for lock-free data structures with memory reclamation",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261219_050236_pointer_life_cycle_types_for_l",
-    "source_file": "main",
-    "timestamp": "2026-12-19T05:02:48.366957+00:00",
-    "dir_name": "20261219_050236_pointer_life_cycle_types_for_l"
-  },
-  {
     "topic": "Effective Compaction for Kernel Memory Allocator Using Workload Distribution",
     "language": "Zig",
     "folder": "zig",
