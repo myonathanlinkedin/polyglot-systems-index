@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261220_200312_optimization_of_fault_toleranc",
+    "source_file": "main",
+    "timestamp": "2026-12-20T20:03:30.559558+00:00",
+    "dir_name": "20261220_200312_optimization_of_fault_toleranc"
+  },
+  {
     "topic": "Forgetful Forests: Data Structures for Machine Learning on Streaming Data under Concept Drift",
     "language": "Python",
     "folder": "python",
@@ -1087,17 +1098,6 @@
     "source_file": "main",
     "timestamp": "2026-12-11T08:02:45.486225+00:00",
     "dir_name": "20261211_080229_graph_regularized_sparse_i_l"
-  },
-  {
-    "topic": "Optimization of Fault Tolerance in Distributed Systems via Consensus Protocol",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261211_050141_optimization_of_fault_toleranc",
-    "source_file": "main",
-    "timestamp": "2026-12-11T05:02:12.447455+00:00",
-    "dir_name": "20261211_050141_optimization_of_fault_toleranc"
   },
   {
     "topic": "PDG: A Power-Decoupled Graph Index for High-Dimensional Reverse k-Nearest Neighbor Search",
