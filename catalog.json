@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Contention-Aware On-Device LLM Inference with Quality-Predicted KV Cache Compression",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261220_090128_contention-aware_on-device_llm",
+    "source_file": "main",
+    "timestamp": "2026-12-20T09:01:41.340048+00:00",
+    "dir_name": "20261220_090128_contention-aware_on-device_llm"
+  },
+  {
     "topic": "Algorithms with predictions",
     "language": "Java",
     "folder": "java",
