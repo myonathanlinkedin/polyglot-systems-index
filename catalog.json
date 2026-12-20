@@ -1,5 +1,16 @@
 [
   {
+    "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261220_050230_stratumengine__evolution_of_de",
+    "source_file": "main",
+    "timestamp": "2026-12-20T05:02:51.722824+00:00",
+    "dir_name": "20261220_050230_stratumengine__evolution_of_de"
+  },
+  {
     "topic": "FeynRules 2.0 \u2014 A complete toolbox for tree-level phenomenology",
     "language": "TypeScript",
     "folder": "typescript",
@@ -735,17 +746,6 @@
     "source_file": "main",
     "timestamp": "2026-12-13T23:03:04.339874+00:00",
     "dir_name": "20261213_230245_on_the_maximum_f_f_free_induce"
-  },
-  {
-    "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261213_210145_stratumengine__evolution_of_de",
-    "source_file": "main",
-    "timestamp": "2026-12-13T21:02:11.426422+00:00",
-    "dir_name": "20261213_210145_stratumengine__evolution_of_de"
   },
   {
     "topic": "Advances and Open Problems in Federated Learning",
