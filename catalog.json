@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Forgetful Forests: Data Structures for Machine Learning on Streaming Data under Concept Drift",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261220_170237_forgetful_forests__data_struct",
-    "source_file": "main",
-    "timestamp": "2026-12-20T17:02:50.136470+00:00",
-    "dir_name": "20261220_170237_forgetful_forests__data_struct"
-  },
-  {
     "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
     "language": "C++",
     "folder": "cpp",
