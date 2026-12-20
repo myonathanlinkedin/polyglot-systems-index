@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Better reporting of interventions: template for intervention description and replication",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261220_230255_better_reporting_of_interventi",
+    "source_file": "main",
+    "timestamp": "2026-12-20T23:03:22.725934+00:00",
+    "dir_name": "20261220_230255_better_reporting_of_interventi"
+  },
+  {
     "topic": "Efficiently computing static single assignment form and the control dependence graph",
     "language": "TypeScript",
     "folder": "typescript",
@@ -383,17 +394,6 @@
     "source_file": "main",
     "timestamp": "2026-12-18T05:02:04.971389+00:00",
     "dir_name": "20261218_050146_gcma__guaranteed_contiguous_me"
-  },
-  {
-    "topic": "Better reporting of interventions: template for intervention description and replication",
-    "language": "Java",
-    "folder": "java",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "java-enterprise-patterns",
-    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261218_020224_better_reporting_of_interventi",
-    "source_file": "main",
-    "timestamp": "2026-12-18T02:02:43.466392+00:00",
-    "dir_name": "20261218_020224_better_reporting_of_interventi"
   },
   {
     "topic": "Optimization of production planning using integer linear programming method (case study)",
