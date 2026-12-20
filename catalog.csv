@@ -1,20 +1,20 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,"A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-20T02:02:51.217638+00:00
-002,3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provable Byzantine Fault,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-20T01:02:03.873297+00:00
-003,Approximation Algorithms for Graph Burning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-19T23:02:34.034128+00:00
-004,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-19T21:01:53.529418+00:00
-005,Optimization of sparse matrix-vector multiplication on emerging multicore platforms,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-19T20:03:06.960442+00:00
-006,Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving,Java,⚡ Low-Latency & Memory Systems,java-enterprise-patterns,main,2026-12-19T17:02:43.734231+00:00
-007,CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-19T17:01:48.888874+00:00
-008,"Federated database systems for managing distributed, heterogeneous, and autonomous databases",C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-19T14:03:09.918774+00:00
-009,DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-19T13:01:52.382032+00:00
-010,A fast Fourier transform based direct solver for the Helmholtz problem,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-19T11:03:39.137132+00:00
-011,A hybrid parallel algorithm for large sparse linear systems,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-19T09:01:47.481486+00:00
-012,FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-19T08:03:15.410310+00:00
-013,Pointer life cycle types for lock-free data structures with memory reclamation,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-19T05:02:48.366957+00:00
-014,Effective Compaction for Kernel Memory Allocator Using Workload Distribution,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-19T05:01:50.186201+00:00
-015,"A review on genetic algorithm: past, present, and future",Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-19T02:03:13.541156+00:00
-016,FeynRules 2.0 — A complete toolbox for tree-level phenomenology,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-19T01:02:04.360355+00:00
+001,FeynRules 2.0 — A complete toolbox for tree-level phenomenology,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-20T05:01:55.173490+00:00
+002,"A Survey on Knowledge Graphs: Representation, Acquisition, and Applications",Java,🧠 Computational AI & Math Engines,java-enterprise-patterns,main,2026-12-20T02:02:51.217638+00:00
+003,3RVAV: A Three-Round Voting and Proof-of-Stake Consensus Protocol with Provable Byzantine Fault,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-20T01:02:03.873297+00:00
+004,Approximation Algorithms for Graph Burning,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-19T23:02:34.034128+00:00
+005,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-19T21:01:53.529418+00:00
+006,Optimization of sparse matrix-vector multiplication on emerging multicore platforms,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-19T20:03:06.960442+00:00
+007,Prefix-Cache Thrashing: Stability Limits and Admission Control in LLM Agent Serving,Java,⚡ Low-Latency & Memory Systems,java-enterprise-patterns,main,2026-12-19T17:02:43.734231+00:00
+008,CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-19T17:01:48.888874+00:00
+009,"Federated database systems for managing distributed, heterogeneous, and autonomous databases",C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-19T14:03:09.918774+00:00
+010,DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-19T13:01:52.382032+00:00
+011,A fast Fourier transform based direct solver for the Helmholtz problem,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-19T11:03:39.137132+00:00
+012,A hybrid parallel algorithm for large sparse linear systems,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-19T09:01:47.481486+00:00
+013,FlowShard: Breaking Serialization Bottlenecks in GPU Graph-Based Search,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-19T08:03:15.410310+00:00
+014,Pointer life cycle types for lock-free data structures with memory reclamation,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-19T05:02:48.366957+00:00
+015,Effective Compaction for Kernel Memory Allocator Using Workload Distribution,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-19T05:01:50.186201+00:00
+016,"A review on genetic algorithm: past, present, and future",Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-19T02:03:13.541156+00:00
 017,SysWeaver: Mining User-space Utilities for Kernel Fuzzing,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-18T23:02:56.638931+00:00
 018,Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data,Swift,🌐 Distributed Systems & Consensus,swift-systems-lab,main,2026-12-18T20:03:39.294486+00:00
 019,Machine Learning in Compiler Optimization,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-18T17:02:49.925531+00:00
