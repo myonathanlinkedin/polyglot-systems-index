@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261220_170127_hierarchical_quadrant_spatial",
+    "source_file": "main",
+    "timestamp": "2026-12-20T17:01:43.419610+00:00",
+    "dir_name": "20261220_170127_hierarchical_quadrant_spatial"
+  },
+  {
     "topic": "A Four-Thirds Upper Bound for Pancake Sorting",
     "language": "Ruby",
     "folder": "ruby",
@@ -251,17 +262,6 @@
     "source_file": "main",
     "timestamp": "2026-12-18T23:02:56.638931+00:00",
     "dir_name": "20261218_230238_sysweaver__mining_user-space_u"
-  },
-  {
-    "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
-    "language": "Swift",
-    "folder": "swift",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "swift-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261218_200320_hierarchical_quadrant_spatial",
-    "source_file": "main",
-    "timestamp": "2026-12-18T20:03:39.294486+00:00",
-    "dir_name": "20261218_200320_hierarchical_quadrant_spatial"
   },
   {
     "topic": "Machine Learning in Compiler Optimization",
