@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Algorithms with predictions",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261220_080306_algorithms_with_predictions",
+    "source_file": "main",
+    "timestamp": "2026-12-20T08:03:26.415947+00:00",
+    "dir_name": "20261220_080306_algorithms_with_predictions"
+  },
+  {
     "topic": "StratumEngine: Evolution of Development Priorities in a Key-value Store Serving Large-scale",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -1043,17 +1054,6 @@
     "source_file": "main",
     "timestamp": "2026-12-10T23:02:33.590639+00:00",
     "dir_name": "20261210_230215_pdg__a_power-decoupled_graph_i"
-  },
-  {
-    "topic": "Algorithms with predictions",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261210_200710_algorithms_with_predictions",
-    "source_file": "main",
-    "timestamp": "2026-12-10T20:07:28.962468+00:00",
-    "dir_name": "20261210_200710_algorithms_with_predictions"
   },
   {
     "topic": "Articulation-Based and Hybrid Algorithms for Enumerating Minimal s-t Cuts in Undirected Networks",
