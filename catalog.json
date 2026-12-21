@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Teaching Concurrent Algorithms with Lincheck and IntelliJ IDEA",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261221_110306_teaching_concurrent_algorithms",
+    "source_file": "main",
+    "timestamp": "2026-12-21T11:03:21.537564+00:00",
+    "dir_name": "20261221_110306_teaching_concurrent_algorithms"
+  },
+  {
     "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
     "language": "TypeScript",
     "folder": "typescript",
