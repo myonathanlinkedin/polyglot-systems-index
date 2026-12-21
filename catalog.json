@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Ward\u2019s Hierarchical Agglomerative Clustering Method",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261221_050129_wards_hierarchical_agglomerati",
+    "source_file": "main",
+    "timestamp": "2026-12-21T05:01:48.645293+00:00",
+    "dir_name": "20261221_050129_wards_hierarchical_agglomerati"
+  },
+  {
     "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
     "language": "Python",
     "folder": "python",
@@ -1329,17 +1340,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T17:04:07.668042+00:00",
     "dir_name": "20261208_170350_adaptive_radix_tree__art__pref"
-  },
-  {
-    "topic": "Ward\u2019s Hierarchical Agglomerative Clustering Method",
-    "language": "Swift",
-    "folder": "swift",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "swift-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261208_140226_wards_hierarchical_agglomerati",
-    "source_file": "main",
-    "timestamp": "2026-12-08T14:02:44.926965+00:00",
-    "dir_name": "20261208_140226_wards_hierarchical_agglomerati"
   },
   {
     "topic": "Efficient Cache Attacks on AES, and Countermeasures",
