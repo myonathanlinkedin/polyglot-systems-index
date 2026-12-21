@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A review on genetic algorithm: past, present, and future",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261221_010129_a_review_on_genetic_algorithm",
+    "source_file": "main",
+    "timestamp": "2026-12-21T01:01:44.360269+00:00",
+    "dir_name": "20261221_010129_a_review_on_genetic_algorithm"
+  },
+  {
     "topic": "Better reporting of interventions: template for intervention description and replication",
     "language": "C#",
     "folder": "csharp",
@@ -284,17 +295,6 @@
     "source_file": "main",
     "timestamp": "2026-12-19T05:01:50.186201+00:00",
     "dir_name": "20261219_050134_effective_compaction_for_kerne"
-  },
-  {
-    "topic": "A review on genetic algorithm: past, present, and future",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261219_020255_a_review_on_genetic_algorithm",
-    "source_file": "main",
-    "timestamp": "2026-12-19T02:03:13.541156+00:00",
-    "dir_name": "20261219_020255_a_review_on_genetic_algorithm"
   },
   {
     "topic": "SysWeaver: Mining User-space Utilities for Kernel Fuzzing",
