@@ -1,5 +1,16 @@
 [
   {
+    "topic": "GCMA: Guaranteed Contiguous Memory Allocator",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261222_080254_gcma__guaranteed_contiguous_me",
+    "source_file": "main",
+    "timestamp": "2026-12-22T08:03:12.369596+00:00",
+    "dir_name": "20261222_080254_gcma__guaranteed_contiguous_me"
+  },
+  {
     "topic": "An LSM-Tree Index for Spatial Data",
     "language": "Swift",
     "folder": "swift",
@@ -493,17 +504,6 @@
     "source_file": "main",
     "timestamp": "2026-12-18T08:03:30.267583+00:00",
     "dir_name": "20261218_080309_a_roofline_analysis_of_communi"
-  },
-  {
-    "topic": "GCMA: Guaranteed Contiguous Memory Allocator",
-    "language": "C",
-    "folder": "c",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261218_050146_gcma__guaranteed_contiguous_me",
-    "source_file": "main",
-    "timestamp": "2026-12-18T05:02:04.971389+00:00",
-    "dir_name": "20261218_050146_gcma__guaranteed_contiguous_me"
   },
   {
     "topic": "Optimization of production planning using integer linear programming method (case study)",
