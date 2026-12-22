@@ -1,20 +1,20 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Decoupling lock-free data structures from memory reclamation for static analysis,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-22T11:03:29.256862+00:00
-002,Sampling-based algorithms for optimal motion planning,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T09:02:00.553911+00:00
-003,GCMA: Guaranteed Contiguous Memory Allocator,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-22T08:03:12.369596+00:00
-004,An LSM-Tree Index for Spatial Data,Swift,🌐 Distributed Systems & Consensus,swift-systems-lab,main,2026-12-22T05:03:29.388443+00:00
-005,Approximation Algorithm for Shortest Path in Large Social Networks,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T05:02:24.749759+00:00
-006,Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-22T02:03:37.133266+00:00
-007,Better reporting of interventions: template for intervention description and replication,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-22T01:01:55.089729+00:00
-008,Boosting Compiler Testing via Compiler Optimization Exploration,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-21T23:04:07.373166+00:00
-009,CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-21T21:01:52.943374+00:00
-010,"A review on genetic algorithm: past, present, and future",Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-21T20:03:10.619360+00:00
-011,An FPTAS for Dynamic Multiobjective Shortest Path Problems,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-21T17:02:39.612447+00:00
-012,LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query,C++,🌐 Distributed Systems & Consensus,cpp-systems-core,main,2026-12-21T14:03:28.669878+00:00
-013,A Compiler for Position-independent KV Cache Reuse,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-21T13:02:14.716804+00:00
-014,Teaching Concurrent Algorithms with Lincheck and IntelliJ IDEA,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-21T11:03:21.537564+00:00
-015,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-21T09:01:55.745499+00:00
-016,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-21T08:03:00.529550+00:00
+001,Sampling-based algorithms for optimal motion planning,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T09:02:00.553911+00:00
+002,GCMA: Guaranteed Contiguous Memory Allocator,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-22T08:03:12.369596+00:00
+003,An LSM-Tree Index for Spatial Data,Swift,🌐 Distributed Systems & Consensus,swift-systems-lab,main,2026-12-22T05:03:29.388443+00:00
+004,Approximation Algorithm for Shortest Path in Large Social Networks,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T05:02:24.749759+00:00
+005,Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-22T02:03:37.133266+00:00
+006,Better reporting of interventions: template for intervention description and replication,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-22T01:01:55.089729+00:00
+007,Boosting Compiler Testing via Compiler Optimization Exploration,Swift,🧠 Computational AI & Math Engines,swift-systems-lab,main,2026-12-21T23:04:07.373166+00:00
+008,CuVerFlo: An Agentic Harness for Generating Formally Verified Rust CUDA Kernels,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-21T21:01:52.943374+00:00
+009,"A review on genetic algorithm: past, present, and future",Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-21T20:03:10.619360+00:00
+010,An FPTAS for Dynamic Multiobjective Shortest Path Problems,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-21T17:02:39.612447+00:00
+011,LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query,C++,🌐 Distributed Systems & Consensus,cpp-systems-core,main,2026-12-21T14:03:28.669878+00:00
+012,A Compiler for Position-independent KV Cache Reuse,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-21T13:02:14.716804+00:00
+013,Teaching Concurrent Algorithms with Lincheck and IntelliJ IDEA,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-21T11:03:21.537564+00:00
+014,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-21T09:01:55.745499+00:00
+015,Faster Algorithms for Mining Shortest-Path Distances from Massive Time-Evolving Graphs,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-21T08:03:00.529550+00:00
+016,Decoupling lock-free data structures from memory reclamation for static analysis,Zig,⚡ Low-Latency & Memory Systems,zig-systems-lab,main,2026-12-21T05:03:13.816012+00:00
 017,Ward’s Hierarchical Agglomerative Clustering Method,Rust,⚡ Low-Latency & Memory Systems,rust-algorithms,main,2026-12-21T05:01:48.645293+00:00
 018,Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware,Python,⚡ Low-Latency & Memory Systems,python-advanced-lab,main,2026-12-21T02:49:34.816248+00:00
 019,Efficiently computing static single assignment form and the control dependence graph,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-20T21:01:56.701833+00:00
