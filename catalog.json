@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261222_200256_a_class_of_in-place_linear_tra",
+    "source_file": "main",
+    "timestamp": "2026-12-22T20:03:13.190805+00:00",
+    "dir_name": "20261222_200256_a_class_of_in-place_linear_tra"
+  },
+  {
     "topic": "In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs",
     "language": "PHP",
     "folder": "php",
@@ -1362,17 +1373,6 @@
     "source_file": "main",
     "timestamp": "2026-12-09T09:01:49.685585+00:00",
     "dir_name": "20261209_090128_jiujitsu__removing_gadgets_wit"
-  },
-  {
-    "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261209_080251_a_class_of_in-place_linear_tra",
-    "source_file": "main",
-    "timestamp": "2026-12-09T08:03:08.301926+00:00",
-    "dir_name": "20261209_080251_a_class_of_in-place_linear_tra"
   },
   {
     "topic": "TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single",
