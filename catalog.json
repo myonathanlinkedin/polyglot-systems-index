@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261222_230239_multi-stage_approximate_top-k",
+    "source_file": "main",
+    "timestamp": "2026-12-22T23:02:53.644931+00:00",
+    "dir_name": "20261222_230239_multi-stage_approximate_top-k"
+  },
+  {
     "topic": "Towards tight approximation bounds for graph diameter and eccentricities",
     "language": "PHP",
     "folder": "php",
