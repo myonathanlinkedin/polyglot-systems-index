@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Towards tight approximation bounds for graph diameter and eccentricities",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261222_210131_towards_tight_approximation_bo",
+    "source_file": "main",
+    "timestamp": "2026-12-22T21:01:46.022280+00:00",
+    "dir_name": "20261222_210131_towards_tight_approximation_bo"
+  },
+  {
     "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
     "language": "TypeScript",
     "folder": "typescript",
