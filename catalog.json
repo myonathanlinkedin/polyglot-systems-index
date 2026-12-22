@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261222_020314_randomized_preconditioned_hard",
+    "source_file": "main",
+    "timestamp": "2026-12-22T02:03:37.133266+00:00",
+    "dir_name": "20261222_020314_randomized_preconditioned_hard"
+  },
+  {
     "topic": "Better reporting of interventions: template for intervention description and replication",
     "language": "Kotlin",
     "folder": "kotlin",
@@ -1714,17 +1725,6 @@
     "source_file": "main",
     "timestamp": "2026-12-03T23:03:04.344686+00:00",
     "dir_name": "20261203_230246_approximating_the_geometric_gr"
-  },
-  {
-    "topic": "Randomized Preconditioned Hard Thresholding Pursuit for Sparse Approximation",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261203_210117_randomized_preconditioned_hard",
-    "source_file": "main",
-    "timestamp": "2026-12-03T21:01:50.608923+00:00",
-    "dir_name": "20261203_210117_randomized_preconditioned_hard"
   },
   {
     "topic": "The Longest Induced Path Problem: Approximation Hardness, Primal Heuristics, and MIP",
