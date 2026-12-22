@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Sampling-based algorithms for optimal motion planning",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261222_090131_sampling-based_algorithms_for",
+    "source_file": "main",
+    "timestamp": "2026-12-22T09:02:00.553911+00:00",
+    "dir_name": "20261222_090131_sampling-based_algorithms_for"
+  },
+  {
     "topic": "GCMA: Guaranteed Contiguous Memory Allocator",
     "language": "Zig",
     "folder": "zig",
@@ -856,17 +867,6 @@
     "source_file": "main",
     "timestamp": "2026-12-14T17:02:07.213994+00:00",
     "dir_name": "20261214_170135_a_polynomial_randomized-determ"
-  },
-  {
-    "topic": "Sampling-based algorithms for optimal motion planning",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261214_130156_sampling-based_algorithms_for",
-    "source_file": "main",
-    "timestamp": "2026-12-14T13:02:12.549160+00:00",
-    "dir_name": "20261214_130156_sampling-based_algorithms_for"
   },
   {
     "topic": "Monolithic Graph Optimization and Co-Design for FPGA Vision Inference",
