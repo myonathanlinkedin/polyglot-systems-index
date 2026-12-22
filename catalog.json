@@ -1,5 +1,16 @@
 [
   {
+    "topic": "The ethics of algorithms: Mapping the debate",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261222_140246_the_ethics_of_algorithms__mapp",
+    "source_file": "main",
+    "timestamp": "2026-12-22T14:03:20.701349+00:00",
+    "dir_name": "20261222_140246_the_ethics_of_algorithms__mapp"
+  },
+  {
     "topic": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
     "language": "Python",
     "folder": "python",
@@ -1362,17 +1373,6 @@
     "source_file": "main",
     "timestamp": "2026-12-09T08:03:08.301926+00:00",
     "dir_name": "20261209_080251_a_class_of_in-place_linear_tra"
-  },
-  {
-    "topic": "The ethics of algorithms: Mapping the debate",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261209_050239_the_ethics_of_algorithms__mapp",
-    "source_file": "main",
-    "timestamp": "2026-12-09T05:02:55.476879+00:00",
-    "dir_name": "20261209_050239_the_ethics_of_algorithms__mapp"
   },
   {
     "topic": "TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single",
