@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261223_080242_multi-stage_approximate_top-k",
+    "source_file": "main",
+    "timestamp": "2026-12-23T08:03:02.255878+00:00",
+    "dir_name": "20261223_080242_multi-stage_approximate_top-k"
+  },
+  {
+    "topic": "Joint Reputation Based Grouping and Hierarchical Byzantine Fault Tolerance Consensus Protocol",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261223_050226_joint_reputation_based_groupin",
+    "source_file": "main",
+    "timestamp": "2026-12-23T05:02:44.007631+00:00",
+    "dir_name": "20261223_050226_joint_reputation_based_groupin"
+  },
+  {
     "topic": "Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm",
     "language": "Haskell",
     "folder": "haskell",
@@ -31,17 +53,6 @@
     "source_file": "main",
     "timestamp": "2026-12-23T01:01:50.701308+00:00",
     "dir_name": "20261223_010133_knowledge_graphs"
-  },
-  {
-    "topic": "Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261222_230239_multi-stage_approximate_top-k",
-    "source_file": "main",
-    "timestamp": "2026-12-22T23:02:53.644931+00:00",
-    "dir_name": "20261222_230239_multi-stage_approximate_top-k"
   },
   {
     "topic": "Towards tight approximation bounds for graph diameter and eccentricities",
