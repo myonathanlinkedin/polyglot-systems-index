@@ -1,5 +1,5 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,Ruby,🌐 Distributed Systems & Consensus,ruby-algorithms-lab,main,2026-12-23T17:03:29.774432+00:00
+001,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-23T20:02:49.856352+00:00
 002,Federated Multi-Relational Data Synthesis with Differential Privacy,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T17:01:48.652871+00:00
 003,Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-23T14:02:57.731237+00:00
 004,"Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-23T13:02:22.651874+00:00
