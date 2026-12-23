@@ -1,14 +1,14 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-23T08:03:02.255878+00:00
-002,Joint Reputation Based Grouping and Hierarchical Byzantine Fault Tolerance Consensus Protocol,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-23T05:02:44.007631+00:00
-003,Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-23T05:02:00.060110+00:00
-004,The emerging field of signal processing on graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T02:02:33.415831+00:00
-005,Knowledge Graphs,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-23T01:01:50.701308+00:00
-006,Towards tight approximation bounds for graph diameter and eccentricities,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-22T21:01:46.022280+00:00
-007,A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property,TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-22T20:03:13.190805+00:00
-008,In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs,PHP,⚡ Low-Latency & Memory Systems,php-backend-core,main,2026-12-22T17:03:59.411810+00:00
-009,Parallel Privacy-Preserving Shortest Path Algorithms,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T17:02:27.595938+00:00
-010,The ethics of algorithms: Mapping the debate,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-22T14:03:20.701349+00:00
+001,The ethics of algorithms: Mapping the debate,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-23T09:02:18.549507+00:00
+002,Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-23T08:03:02.255878+00:00
+003,Joint Reputation Based Grouping and Hierarchical Byzantine Fault Tolerance Consensus Protocol,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-23T05:02:44.007631+00:00
+004,Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-23T05:02:00.060110+00:00
+005,The emerging field of signal processing on graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T02:02:33.415831+00:00
+006,Knowledge Graphs,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-23T01:01:50.701308+00:00
+007,Towards tight approximation bounds for graph diameter and eccentricities,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-22T21:01:46.022280+00:00
+008,A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property,TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-22T20:03:13.190805+00:00
+009,In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs,PHP,⚡ Low-Latency & Memory Systems,php-backend-core,main,2026-12-22T17:03:59.411810+00:00
+010,Parallel Privacy-Preserving Shortest Path Algorithms,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T17:02:27.595938+00:00
 011,AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-22T13:01:59.620642+00:00
 012,Decoupling lock-free data structures from memory reclamation for static analysis,C,⚡ Low-Latency & Memory Systems,c-lowlevel-systems,main,2026-12-22T11:03:29.256862+00:00
 013,Sampling-based algorithms for optimal motion planning,C#,🧠 Computational AI & Math Engines,csharp-enterprise-lab,main,2026-12-22T09:02:00.553911+00:00
