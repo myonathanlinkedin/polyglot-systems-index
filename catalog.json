@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261223_130146_long-term_memory_as_a_database",
+    "source_file": "main",
+    "timestamp": "2026-12-23T13:02:22.651874+00:00",
+    "dir_name": "20261223_130146_long-term_memory_as_a_database"
+  },
+  {
     "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
     "language": "Python",
     "folder": "python",
