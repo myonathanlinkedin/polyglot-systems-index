@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261223_050142_grouped_multilayer_practical_b",
+    "source_file": "main",
+    "timestamp": "2026-12-23T05:02:00.060110+00:00",
+    "dir_name": "20261223_050142_grouped_multilayer_practical_b"
+  },
+  {
     "topic": "The emerging field of signal processing on graphs",
     "language": "Ruby",
     "folder": "ruby",
@@ -1505,17 +1516,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T14:02:48.175516+00:00",
     "dir_name": "20261207_140232_diffusion_probabilistic_model"
-  },
-  {
-    "topic": "Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm",
-    "language": "PHP",
-    "folder": "php",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "php-backend-core",
-    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261207_080226_grouped_multilayer_practical_b",
-    "source_file": "main",
-    "timestamp": "2026-12-07T08:02:42.570421+00:00",
-    "dir_name": "20261207_080226_grouped_multilayer_practical_b"
   },
   {
     "topic": "An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D",
