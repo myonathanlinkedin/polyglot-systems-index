@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261223_210131_gram_matrix_acceleration_of_bo",
+    "source_file": "main",
+    "timestamp": "2026-12-23T21:01:49.514924+00:00",
+    "dir_name": "20261223_210131_gram_matrix_acceleration_of_bo"
+  },
+  {
     "topic": "Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection",
     "language": "PHP",
     "folder": "php",
@@ -20,17 +31,6 @@
     "source_file": "main",
     "timestamp": "2026-12-23T17:01:48.652871+00:00",
     "dir_name": "20261223_170132_federated_multi-relational_dat"
-  },
-  {
-    "topic": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261223_140241_gram_matrix_acceleration_of_bo",
-    "source_file": "main",
-    "timestamp": "2026-12-23T14:02:57.731237+00:00",
-    "dir_name": "20261223_140241_gram_matrix_acceleration_of_bo"
   },
   {
     "topic": "Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",
