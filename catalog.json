@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Linearizability: a correctness condition for concurrent objects",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261224_170309_linearizability__a_correctness",
+    "source_file": "main",
+    "timestamp": "2026-12-24T17:03:25.886745+00:00",
+    "dir_name": "20261224_170309_linearizability__a_correctness"
+  },
+  {
     "topic": "Lock-free Data Structures for Data Stream Processing",
     "language": "C++",
     "folder": "cpp",
@@ -1626,17 +1637,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T01:01:25.245553+00:00",
     "dir_name": "20261207_010111_fast_multiprocessor_memory_all"
-  },
-  {
-    "topic": "Linearizability: a correctness condition for concurrent objects",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261206_230247_linearizability__a_correctness",
-    "source_file": "main",
-    "timestamp": "2026-12-06T23:03:01.608311+00:00",
-    "dir_name": "20261206_230247_linearizability__a_correctness"
   },
   {
     "topic": "svlang-sdk: A Zero-Dependency Multi-Domain Compiler SDK for Modular VLSI Frontend Verification",
