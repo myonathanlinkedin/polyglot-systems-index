@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Cache-Oblivious Buffer Heap and Cache-Efficient Computation of Shortest Paths in Graphs",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261224_230247_cache-oblivious_buffer_heap_an",
+    "source_file": "main",
+    "timestamp": "2026-12-24T23:03:04.353722+00:00",
+    "dir_name": "20261224_230247_cache-oblivious_buffer_heap_an"
+  },
+  {
+    "topic": "On the Evolutionary of Bloom Filter False Positives",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261224_210146_on_the_evolutionary_of_bloom_f",
+    "source_file": "main",
+    "timestamp": "2026-12-24T21:02:01.526092+00:00",
+    "dir_name": "20261224_210146_on_the_evolutionary_of_bloom_f"
+  },
+  {
     "topic": "The ethics of algorithms: Mapping the debate",
     "language": "Ruby",
     "folder": "ruby",
@@ -812,17 +834,6 @@
     "source_file": "main",
     "timestamp": "2026-12-17T13:01:51.545026+00:00",
     "dir_name": "20261217_130134_the_solution_of_shortest_path"
-  },
-  {
-    "topic": "On the Evolutionary of Bloom Filter False Positives",
-    "language": "Kotlin",
-    "folder": "kotlin",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "kotlin-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261217_050250_on_the_evolutionary_of_bloom_f",
-    "source_file": "main",
-    "timestamp": "2026-12-17T05:03:12.202150+00:00",
-    "dir_name": "20261217_050250_on_the_evolutionary_of_bloom_f"
   },
   {
     "topic": "RRR-SMR: Reduce, Reuse, Recycle: Better Methods for Practical Lock-Free Data Structures",
