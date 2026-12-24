@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Subquadratic Vertex Kernels and Lower Bounds for Feedback Vertex Set",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261224_080327_subquadratic_vertex_kernels_an",
+    "source_file": "main",
+    "timestamp": "2026-12-24T08:03:46.807678+00:00",
+    "dir_name": "20261224_080327_subquadratic_vertex_kernels_an"
+  },
+  {
     "topic": "Advances and Open Problems in Federated Learning",
     "language": "Kotlin",
     "folder": "kotlin",
