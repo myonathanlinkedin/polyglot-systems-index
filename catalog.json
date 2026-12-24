@@ -1,5 +1,16 @@
 [
   {
+    "topic": "The emerging field of signal processing on graphs",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261224_010132_the_emerging_field_of_signal_p",
+    "source_file": "main",
+    "timestamp": "2026-12-24T01:01:51.375947+00:00",
+    "dir_name": "20261224_010132_the_emerging_field_of_signal_p"
+  },
+  {
     "topic": "Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain",
     "language": "C++",
     "folder": "cpp",
@@ -97,17 +108,6 @@
     "source_file": "main",
     "timestamp": "2026-12-23T05:02:00.060110+00:00",
     "dir_name": "20261223_050142_grouped_multilayer_practical_b"
-  },
-  {
-    "topic": "The emerging field of signal processing on graphs",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261223_020218_the_emerging_field_of_signal_p",
-    "source_file": "main",
-    "timestamp": "2026-12-23T02:02:33.415831+00:00",
-    "dir_name": "20261223_020218_the_emerging_field_of_signal_p"
   },
   {
     "topic": "Knowledge Graphs",
