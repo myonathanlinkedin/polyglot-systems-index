@@ -1,5 +1,16 @@
 [
   {
+    "topic": "LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20261224_140243_lsm_hb-tree__an_lsm_tree_augme",
+    "source_file": "main",
+    "timestamp": "2026-12-24T14:03:00.529259+00:00",
+    "dir_name": "20261224_140243_lsm_hb-tree__an_lsm_tree_augme"
+  },
+  {
     "topic": "Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension",
     "language": "Ruby",
     "folder": "ruby",
@@ -361,17 +372,6 @@
     "source_file": "main",
     "timestamp": "2026-12-21T17:02:39.612447+00:00",
     "dir_name": "20261221_170213_an_fptas_for_dynamic_multiobje"
-  },
-  {
-    "topic": "LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261221_140308_lsm_hb-tree__an_lsm_tree_augme",
-    "source_file": "main",
-    "timestamp": "2026-12-21T14:03:28.669878+00:00",
-    "dir_name": "20261221_140308_lsm_hb-tree__an_lsm_tree_augme"
   },
   {
     "topic": "A Compiler for Position-independent KV Cache Reuse",
