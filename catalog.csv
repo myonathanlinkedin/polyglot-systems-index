@@ -1,20 +1,20 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Linearizability: a correctness condition for concurrent objects,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-24T17:03:25.886745+00:00
-002,Lock-free Data Structures for Data Stream Processing,C++,⚡ Low-Latency & Memory Systems,cpp-systems-core,main,2026-12-24T17:02:04.632055+00:00
-003,LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query,Swift,🌐 Distributed Systems & Consensus,swift-systems-lab,main,2026-12-24T14:03:00.529259+00:00
-004,Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T13:01:45.410741+00:00
-005,Mash: fast genome and metagenome distance estimation using MinHash,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-24T11:02:43.409984+00:00
-006,NeuroSketch: Bloom Filter-Based Sketch for Accurate Network Measurement via Neural Networks,Python,🌐 Distributed Systems & Consensus,python-advanced-lab,main,2026-12-24T09:01:57.444278+00:00
-007,Subquadratic Vertex Kernels and Lower Bounds for Feedback Vertex Set,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-24T08:03:46.807678+00:00
-008,Advances and Open Problems in Federated Learning,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-24T05:03:42.533869+00:00
-009,Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies,Kotlin,⚡ Low-Latency & Memory Systems,kotlin-systems-core,main,2026-12-24T05:02:10.231792+00:00
-010,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-24T02:02:45.332345+00:00
-011,The emerging field of signal processing on graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T01:01:51.375947+00:00
-012,Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-23T21:01:49.514924+00:00
-013,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-23T20:02:49.856352+00:00
-014,Federated Multi-Relational Data Synthesis with Differential Privacy,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T17:01:48.652871+00:00
-015,"Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-23T13:02:22.651874+00:00
-016,The ethics of algorithms: Mapping the debate,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-23T09:02:18.549507+00:00
+001,The ethics of algorithms: Mapping the debate,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T20:02:46.913010+00:00
+002,Linearizability: a correctness condition for concurrent objects,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-24T17:03:25.886745+00:00
+003,Lock-free Data Structures for Data Stream Processing,C++,⚡ Low-Latency & Memory Systems,cpp-systems-core,main,2026-12-24T17:02:04.632055+00:00
+004,LSM HB-Tree: An LSM Tree Augmented With Hierarchical B-Tree for Efficient Range Query,Swift,🌐 Distributed Systems & Consensus,swift-systems-lab,main,2026-12-24T14:03:00.529259+00:00
+005,Efficient On-Device Vector Retrieval with Matryoshka Adaptive Dimension,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T13:01:45.410741+00:00
+006,Mash: fast genome and metagenome distance estimation using MinHash,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-24T11:02:43.409984+00:00
+007,NeuroSketch: Bloom Filter-Based Sketch for Accurate Network Measurement via Neural Networks,Python,🌐 Distributed Systems & Consensus,python-advanced-lab,main,2026-12-24T09:01:57.444278+00:00
+008,Subquadratic Vertex Kernels and Lower Bounds for Feedback Vertex Set,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-24T08:03:46.807678+00:00
+009,Advances and Open Problems in Federated Learning,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-24T05:03:42.533869+00:00
+010,Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies,Kotlin,⚡ Low-Latency & Memory Systems,kotlin-systems-core,main,2026-12-24T05:02:10.231792+00:00
+011,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-24T02:02:45.332345+00:00
+012,The emerging field of signal processing on graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T01:01:51.375947+00:00
+013,Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-23T21:01:49.514924+00:00
+014,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-23T20:02:49.856352+00:00
+015,Federated Multi-Relational Data Synthesis with Differential Privacy,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T17:01:48.652871+00:00
+016,"Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-23T13:02:22.651874+00:00
 017,Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-23T08:03:02.255878+00:00
 018,Joint Reputation Based Grouping and Hierarchical Byzantine Fault Tolerance Consensus Protocol,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-23T05:02:44.007631+00:00
 019,Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-23T05:02:00.060110+00:00
