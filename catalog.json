@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261224_050144_time_and_memory_trade-offs_in",
+    "source_file": "main",
+    "timestamp": "2026-12-24T05:02:10.231792+00:00",
+    "dir_name": "20261224_050144_time_and_memory_trade-offs_in"
+  },
+  {
     "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
     "language": "Rust",
     "folder": "rust",
@@ -1032,17 +1043,6 @@
     "source_file": "main",
     "timestamp": "2026-12-14T05:03:06.022986+00:00",
     "dir_name": "20261214_050247_design_of_lsm-tree-based_key-v"
-  },
-  {
-    "topic": "Time and Memory Trade-Offs in Shortest-Path Algorithms Across Graph Topologies",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261214_010136_time_and_memory_trade-offs_in",
-    "source_file": "main",
-    "timestamp": "2026-12-14T01:01:53.903340+00:00",
-    "dir_name": "20261214_010136_time_and_memory_trade-offs_in"
   },
   {
     "topic": "On the Maximum F F \u2010Free Induced Subgraphs in Kt K \u209c \u2010Free Graphs",
