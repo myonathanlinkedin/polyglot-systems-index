@@ -1,10 +1,10 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,The emerging field of signal processing on graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T01:01:51.375947+00:00
-002,Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-23T21:01:49.514924+00:00
-003,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-23T20:02:49.856352+00:00
-004,Federated Multi-Relational Data Synthesis with Differential Privacy,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T17:01:48.652871+00:00
-005,"Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-23T13:02:22.651874+00:00
-006,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-23T11:03:00.921980+00:00
+001,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-24T02:02:45.332345+00:00
+002,The emerging field of signal processing on graphs,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-24T01:01:51.375947+00:00
+003,Gram Matrix Acceleration of Boosting-Based Temporal Response Function Estimation in Eelbrain,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-23T21:01:49.514924+00:00
+004,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-23T20:02:49.856352+00:00
+005,Federated Multi-Relational Data Synthesis with Differential Privacy,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-23T17:01:48.652871+00:00
+006,"Long-Term Memory as a Database Workload: Foundations, Systems, and Research Frontiers",Swift,⚡ Low-Latency & Memory Systems,swift-systems-lab,main,2026-12-23T13:02:22.651874+00:00
 007,The ethics of algorithms: Mapping the debate,PHP,🧠 Computational AI & Math Engines,php-backend-core,main,2026-12-23T09:02:18.549507+00:00
 008,Multi-Stage Approximate Top-k Selection with Hardware-Aware Optimizer on Vector Processors,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-23T08:03:02.255878+00:00
 009,Joint Reputation Based Grouping and Hierarchical Byzantine Fault Tolerance Consensus Protocol,Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-23T05:02:44.007631+00:00
