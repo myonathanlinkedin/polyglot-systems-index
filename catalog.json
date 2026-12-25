@@ -1,5 +1,38 @@
 [
   {
+    "topic": "IBFT: An Impartial Byzantine Fault Tolerance Consensus Protocol for Blockchain",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261225_080237_ibft__an_impartial_byzantine_f",
+    "source_file": "main",
+    "timestamp": "2026-12-25T08:03:01.403733+00:00",
+    "dir_name": "20261225_080237_ibft__an_impartial_byzantine_f"
+  },
+  {
+    "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261225_050245_diffusion_probabilistic_model",
+    "source_file": "main",
+    "timestamp": "2026-12-25T05:03:02.328570+00:00",
+    "dir_name": "20261225_050245_diffusion_probabilistic_model"
+  },
+  {
+    "topic": "Typical T\u2010Free Graphs",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261225_050208_typical_tfree_graphs",
+    "source_file": "main",
+    "timestamp": "2026-12-25T05:02:25.614671+00:00",
+    "dir_name": "20261225_050208_typical_tfree_graphs"
+  },
+  {
     "topic": "Nonlinear approximation of functions based on nonnegative least squares solver",
     "language": "Python",
     "folder": "python",
@@ -1626,17 +1659,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T17:03:18.945207+00:00",
     "dir_name": "20261207_170247_a_dynamic_adaptive_framework_f"
-  },
-  {
-    "topic": "Diffusion probabilistic model for Tibetan painted sketch extraction",
-    "language": "Ruby",
-    "folder": "ruby",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "ruby-algorithms-lab",
-    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261207_140232_diffusion_probabilistic_model",
-    "source_file": "main",
-    "timestamp": "2026-12-07T14:02:48.175516+00:00",
-    "dir_name": "20261207_140232_diffusion_probabilistic_model"
   },
   {
     "topic": "An Algorithm to Find the Shortest Path through Obstacles of Arbitrary Shapes and Positions in 2D",
