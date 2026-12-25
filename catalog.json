@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
+    "language": "C",
+    "folder": "c",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261225_170305_a_fast__lock-free_approach_for",
+    "source_file": "main",
+    "timestamp": "2026-12-25T17:03:20.432004+00:00",
+    "dir_name": "20261225_170305_a_fast__lock-free_approach_for"
+  },
+  {
     "topic": "Armageddon: Cache Attacks On Mobile Devices",
     "language": "Ruby",
     "folder": "ruby",
@@ -1505,17 +1516,6 @@
     "source_file": "main",
     "timestamp": "2026-12-10T09:02:18.598322+00:00",
     "dir_name": "20261210_090151_a_data-driven_method_for_const"
-  },
-  {
-    "topic": "A fast, lock-free approach for efficient parallel counting of occurrences of k -mers",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261210_050228_a_fast__lock-free_approach_for",
-    "source_file": "main",
-    "timestamp": "2026-12-10T05:02:41.680709+00:00",
-    "dir_name": "20261210_050228_a_fast__lock-free_approach_for"
   },
   {
     "topic": "scp DS /scp \u2010 scp LSM /scp \u2010Tree: scp SSTable /scp \u2010Decoupled scp LSM /scp \u2010Tree",
