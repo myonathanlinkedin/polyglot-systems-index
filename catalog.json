@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Error Bounds Choose the Representation in Scientific Data Compression",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261225_110552_error_bounds_choose_the_repres",
+    "source_file": "main",
+    "timestamp": "2026-12-25T11:06:08.996166+00:00",
+    "dir_name": "20261225_110552_error_bounds_choose_the_repres"
+  },
+  {
+    "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261225_090203_parallel_privacy-preserving_sh",
+    "source_file": "main",
+    "timestamp": "2026-12-25T09:02:19.436352+00:00",
+    "dir_name": "20261225_090203_parallel_privacy-preserving_sh"
+  },
+  {
     "topic": "IBFT: An Impartial Byzantine Fault Tolerance Consensus Protocol for Blockchain",
     "language": "C#",
     "folder": "csharp",
@@ -328,17 +350,6 @@
     "source_file": "main",
     "timestamp": "2026-12-22T17:03:59.411810+00:00",
     "dir_name": "20261222_170342_in-dram_cache_management_for_l"
-  },
-  {
-    "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261222_170153_parallel_privacy-preserving_sh",
-    "source_file": "main",
-    "timestamp": "2026-12-22T17:02:27.595938+00:00",
-    "dir_name": "20261222_170153_parallel_privacy-preserving_sh"
   },
   {
     "topic": "AGEN-Compiler: An Agent-Assisted Meta-Compiler for Neural Network Accelerators",
