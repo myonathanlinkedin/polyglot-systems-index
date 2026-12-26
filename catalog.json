@@ -1,16 +1,5 @@
 [
   {
-    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261226_050244_jiujitsu__removing_gadgets_wit",
-    "source_file": "main",
-    "timestamp": "2026-12-26T05:03:05.513150+00:00",
-    "dir_name": "20261226_050244_jiujitsu__removing_gadgets_wit"
-  },
-  {
     "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
     "language": "Ruby",
     "folder": "ruby",
@@ -1626,6 +1615,17 @@
     "source_file": "main",
     "timestamp": "2026-12-09T11:02:55.138974+00:00",
     "dir_name": "20261209_110237_xnygzip__gpu-native_spatial_co"
+  },
+  {
+    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261209_090128_jiujitsu__removing_gadgets_wit",
+    "source_file": "main",
+    "timestamp": "2026-12-09T09:01:49.685585+00:00",
+    "dir_name": "20261209_090128_jiujitsu__removing_gadgets_wit"
   },
   {
     "topic": "TT-ET: Complexity of jointly scheduling time-triggered and event-triggered jobs on a single",
