@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Complexity of Real-Time Quantum Impurity Dynamics",
+    "language": "C",
+    "folder": "c",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "c-lowlevel-systems",
+    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261226_090147_complexity_of_real-time_quantu",
+    "source_file": "main",
+    "timestamp": "2026-12-26T09:02:00.489157+00:00",
+    "dir_name": "20261226_090147_complexity_of_real-time_quantu"
+  },
+  {
     "topic": "Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy",
     "language": "Kotlin",
     "folder": "kotlin",
