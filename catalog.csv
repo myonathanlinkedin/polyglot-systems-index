@@ -1,7 +1,7 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,"Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-26T13:01:58.530066+00:00
-002,"Federated database systems for managing distributed, heterogeneous, and autonomous databases",Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-26T11:03:23.678699+00:00
-003,Complexity of Real-Time Quantum Impurity Dynamics,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-26T09:02:00.489157+00:00
+001,Complexity of Real-Time Quantum Impurity Dynamics,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-26T14:02:56.199979+00:00
+002,"Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-26T13:01:58.530066+00:00
+003,"Federated database systems for managing distributed, heterogeneous, and autonomous databases",Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-26T11:03:23.678699+00:00
 004,Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-26T08:03:16.782038+00:00
 005,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-26T05:03:05.513150+00:00
 006,"Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-26T05:02:12.992839+00:00
