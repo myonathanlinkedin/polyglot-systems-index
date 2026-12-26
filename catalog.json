@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy",
+    "language": "Kotlin",
+    "folder": "kotlin",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "kotlin-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/kotlin-systems-core/tree/main/algorithms/20261226_080257_edge-disjoint_stable_matchings",
+    "source_file": "main",
+    "timestamp": "2026-12-26T08:03:16.782038+00:00",
+    "dir_name": "20261226_080257_edge-disjoint_stable_matchings"
+  },
+  {
     "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
     "language": "C++",
     "folder": "cpp",
