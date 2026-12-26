@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Assembly of long, error-prone reads using repeat graphs",
+    "language": "Zig",
+    "folder": "zig",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "zig-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261226_010140_assembly_of_long__error-prone",
+    "source_file": "main",
+    "timestamp": "2026-12-26T01:01:58.966648+00:00",
+    "dir_name": "20261226_010140_assembly_of_long__error-prone"
+  },
+  {
     "topic": "A Queue-Theoretic Framework for High-Throughput Computed Tomography",
     "language": "C#",
     "folder": "csharp",
@@ -1736,17 +1747,6 @@
     "source_file": "main",
     "timestamp": "2026-12-06T20:02:41.795857+00:00",
     "dir_name": "20261206_200213_svlang-sdk__a_zero-dependency"
-  },
-  {
-    "topic": "Assembly of long, error-prone reads using repeat graphs",
-    "language": "C",
-    "folder": "c",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261206_170123_assembly_of_long__error-prone",
-    "source_file": "main",
-    "timestamp": "2026-12-06T17:01:37.628787+00:00",
-    "dir_name": "20261206_170123_assembly_of_long__error-prone"
   },
   {
     "topic": "Not All E-Graph Cycles Are Equal: Identifying Removable Cycles for Extraction",
