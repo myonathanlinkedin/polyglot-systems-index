@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
+    "language": "Ruby",
+    "folder": "ruby",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "ruby-algorithms-lab",
+    "source_link": "https://github.com/myonathanlinkedin/ruby-algorithms-lab/tree/main/algorithms/20261226_050153_internet_of_things__a_survey_o",
+    "source_file": "main",
+    "timestamp": "2026-12-26T05:02:12.992839+00:00",
+    "dir_name": "20261226_050153_internet_of_things__a_survey_o"
+  },
+  {
     "topic": "Machine Learning in Compiler Optimization",
     "language": "Python",
     "folder": "python",
@@ -1714,17 +1725,6 @@
     "source_file": "main",
     "timestamp": "2026-12-07T05:02:06.186739+00:00",
     "dir_name": "20261207_050140_an_algorithm_to_find_the_short"
-  },
-  {
-    "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
-    "language": "Haskell",
-    "folder": "haskell",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "haskell-functional-core",
-    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261207_020207_internet_of_things__a_survey_o",
-    "source_file": "main",
-    "timestamp": "2026-12-07T02:02:21.250252+00:00",
-    "dir_name": "20261207_020207_internet_of_things__a_survey_o"
   },
   {
     "topic": "Fast Multiprocessor Memory Allocation and Garbage Collection",
