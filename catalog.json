@@ -1,5 +1,27 @@
 [
   {
+    "topic": "Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261226_130143_short_prompts__still_trapped",
+    "source_file": "main",
+    "timestamp": "2026-12-26T13:01:58.530066+00:00",
+    "dir_name": "20261226_130143_short_prompts__still_trapped"
+  },
+  {
+    "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261226_110305_federated_database_systems_for",
+    "source_file": "main",
+    "timestamp": "2026-12-26T11:03:23.678699+00:00",
+    "dir_name": "20261226_110305_federated_database_systems_for"
+  },
+  {
     "topic": "Complexity of Real-Time Quantum Impurity Dynamics",
     "language": "C",
     "folder": "c",
@@ -834,17 +856,6 @@
     "source_file": "main",
     "timestamp": "2026-12-19T17:02:43.734231+00:00",
     "dir_name": "20261219_170223_prefix-cache_thrashing__stabil"
-  },
-  {
-    "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261219_140243_federated_database_systems_for",
-    "source_file": "main",
-    "timestamp": "2026-12-19T14:03:09.918774+00:00",
-    "dir_name": "20261219_140243_federated_database_systems_for"
   },
   {
     "topic": "DeciTrain: Scheduling Decentralized LLM Training with Specialized Decision Models",
