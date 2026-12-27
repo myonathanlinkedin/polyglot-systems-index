@@ -1,16 +1,5 @@
 [
   {
-    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
-    "language": "C",
-    "folder": "c",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261227_170305_jiujitsu__removing_gadgets_wit",
-    "source_file": "main",
-    "timestamp": "2026-12-27T17:03:20.144561+00:00",
-    "dir_name": "20261227_170305_jiujitsu__removing_gadgets_wit"
-  },
-  {
     "topic": "The program dependence graph and its use in optimization",
     "language": "Rust",
     "folder": "rust",
@@ -152,6 +141,17 @@
     "source_file": "main",
     "timestamp": "2026-12-26T08:03:16.782038+00:00",
     "dir_name": "20261226_080257_edge-disjoint_stable_matchings"
+  },
+  {
+    "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261226_050244_jiujitsu__removing_gadgets_wit",
+    "source_file": "main",
+    "timestamp": "2026-12-26T05:03:05.513150+00:00",
+    "dir_name": "20261226_050244_jiujitsu__removing_gadgets_wit"
   },
   {
     "topic": "Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",
