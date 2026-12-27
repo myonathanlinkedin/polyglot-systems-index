@@ -1,8 +1,8 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-27T20:03:14.439125+00:00
-002,The program dependence graph and its use in optimization,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-27T14:03:56.371533+00:00
-003,"A review on genetic algorithm: past, present, and future",TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-27T11:03:26.611021+00:00
-004,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,C,🌐 Distributed Systems & Consensus,c-lowlevel-systems,main,2026-12-27T08:03:22.000162+00:00
+001,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,PHP,🌐 Distributed Systems & Consensus,php-backend-core,main,2026-12-27T23:02:54.973230+00:00
+002,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-27T20:03:14.439125+00:00
+003,The program dependence graph and its use in optimization,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-27T14:03:56.371533+00:00
+004,"A review on genetic algorithm: past, present, and future",TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-27T11:03:26.611021+00:00
 005,The Overlooked Potential of Memory Sharing in Serverless Computing,C#,⚡ Low-Latency & Memory Systems,csharp-enterprise-lab,main,2026-12-27T05:03:24.225054+00:00
 006,Xor Filters: Faster and Smaller Than Bloom and Cuckoo Filters,TypeScript,🌐 Distributed Systems & Consensus,typescript-design-patterns,main,2026-12-26T23:02:58.137830+00:00
 007,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T21:01:58.057235+00:00

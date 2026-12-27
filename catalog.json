@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection",
+    "language": "PHP",
+    "folder": "php",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "php-backend-core",
+    "source_link": "https://github.com/myonathanlinkedin/php-backend-core/tree/main/algorithms/20261227_230241_double_locality_sensitive_hash",
+    "source_file": "main",
+    "timestamp": "2026-12-27T23:02:54.973230+00:00",
+    "dir_name": "20261227_230241_double_locality_sensitive_hash"
+  },
+  {
     "topic": "JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation",
     "language": "Zig",
     "folder": "zig",
@@ -31,17 +42,6 @@
     "source_file": "main",
     "timestamp": "2026-12-27T11:03:26.611021+00:00",
     "dir_name": "20261227_110310_a_review_on_genetic_algorithm"
-  },
-  {
-    "topic": "Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection",
-    "language": "C",
-    "folder": "c",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "c-lowlevel-systems",
-    "source_link": "https://github.com/myonathanlinkedin/c-lowlevel-systems/tree/main/algorithms/20261227_080306_double_locality_sensitive_hash",
-    "source_file": "main",
-    "timestamp": "2026-12-27T08:03:22.000162+00:00",
-    "dir_name": "20261227_080306_double_locality_sensitive_hash"
   },
   {
     "topic": "The Overlooked Potential of Memory Sharing in Serverless Computing",
