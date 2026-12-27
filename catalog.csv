@@ -1,18 +1,18 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,The program dependence graph and its use in optimization,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-27T14:03:56.371533+00:00
-002,"A review on genetic algorithm: past, present, and future",TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-27T11:03:26.611021+00:00
-003,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,C,🌐 Distributed Systems & Consensus,c-lowlevel-systems,main,2026-12-27T08:03:22.000162+00:00
-004,The Overlooked Potential of Memory Sharing in Serverless Computing,C#,⚡ Low-Latency & Memory Systems,csharp-enterprise-lab,main,2026-12-27T05:03:24.225054+00:00
-005,Xor Filters: Faster and Smaller Than Bloom and Cuckoo Filters,TypeScript,🌐 Distributed Systems & Consensus,typescript-design-patterns,main,2026-12-26T23:02:58.137830+00:00
-006,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T21:01:58.057235+00:00
-007,"Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T20:03:06.648837+00:00
-008,(Almost) matrix‐free solver for piecewise linear functions in abs‐normal form,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T17:06:03.507295+00:00
-009,Distance 2-Range Realization by Trees,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-26T17:01:58.276525+00:00
-010,Complexity of Real-Time Quantum Impurity Dynamics,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-26T14:02:56.199979+00:00
-011,"Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-26T13:01:58.530066+00:00
-012,"Federated database systems for managing distributed, heterogeneous, and autonomous databases",Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-26T11:03:23.678699+00:00
-013,Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-26T08:03:16.782038+00:00
-014,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-26T05:03:05.513150+00:00
+001,JiuJITsu: Removing Gadgets with Safe Register Allocation for JIT Code Generation,Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-27T20:03:14.439125+00:00
+002,The program dependence graph and its use in optimization,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-27T14:03:56.371533+00:00
+003,"A review on genetic algorithm: past, present, and future",TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-27T11:03:26.611021+00:00
+004,Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection,C,🌐 Distributed Systems & Consensus,c-lowlevel-systems,main,2026-12-27T08:03:22.000162+00:00
+005,The Overlooked Potential of Memory Sharing in Serverless Computing,C#,⚡ Low-Latency & Memory Systems,csharp-enterprise-lab,main,2026-12-27T05:03:24.225054+00:00
+006,Xor Filters: Faster and Smaller Than Bloom and Cuckoo Filters,TypeScript,🌐 Distributed Systems & Consensus,typescript-design-patterns,main,2026-12-26T23:02:58.137830+00:00
+007,Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T21:01:58.057235+00:00
+008,"Information-based Invariance, Equivariance, and Expressivity for Graph Neural Networks",Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T20:03:06.648837+00:00
+009,(Almost) matrix‐free solver for piecewise linear functions in abs‐normal form,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T17:06:03.507295+00:00
+010,Distance 2-Range Realization by Trees,C,🧠 Computational AI & Math Engines,c-lowlevel-systems,main,2026-12-26T17:01:58.276525+00:00
+011,Complexity of Real-Time Quantum Impurity Dynamics,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-26T14:02:56.199979+00:00
+012,"Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",TypeScript,⚡ Low-Latency & Memory Systems,typescript-design-patterns,main,2026-12-26T13:01:58.530066+00:00
+013,"Federated database systems for managing distributed, heterogeneous, and autonomous databases",Java,🌐 Distributed Systems & Consensus,java-enterprise-patterns,main,2026-12-26T11:03:23.678699+00:00
+014,Edge-Disjoint Stable Matchings in the Stable Roommates Problem: A Complexity Dichotomy,Kotlin,🧠 Computational AI & Math Engines,kotlin-systems-core,main,2026-12-26T08:03:16.782038+00:00
 015,"Internet of Things: A Survey on Enabling Technologies, Protocols, and Applications",Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-26T05:02:12.992839+00:00
 016,Machine Learning in Compiler Optimization,Python,🧠 Computational AI & Math Engines,python-advanced-lab,main,2026-12-26T02:03:16.389297+00:00
 017,"Assembly of long, error-prone reads using repeat graphs",Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-26T01:01:58.966648+00:00
