@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Distributed snapshots: determining global states of distributed systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261228_020405_distributed_snapshots__determi",
+    "source_file": "main",
+    "timestamp": "2026-12-28T02:04:29.073816+00:00",
+    "dir_name": "20261228_020405_distributed_snapshots__determi"
+  },
+  {
     "topic": "Double locality sensitive hashing Bloom filter for high-dimensional streaming anomaly detection",
     "language": "PHP",
     "folder": "php",
@@ -1758,17 +1769,6 @@
     "source_file": "main",
     "timestamp": "2026-12-08T21:01:35.455842+00:00",
     "dir_name": "20261208_210120_plasmod__an_agent-native_datab"
-  },
-  {
-    "topic": "Distributed snapshots: determining global states of distributed systems",
-    "language": "C#",
-    "folder": "csharp",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "csharp-enterprise-lab",
-    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261208_200254_distributed_snapshots__determi",
-    "source_file": "main",
-    "timestamp": "2026-12-08T20:03:32.436252+00:00",
-    "dir_name": "20261208_200254_distributed_snapshots__determi"
   },
   {
     "topic": "Adaptive Radix Tree (ART) Prefix-Compressed In-Memory Index",
