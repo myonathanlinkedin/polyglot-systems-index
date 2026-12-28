@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261228_230307_exploring_neuromorphic_computi",
+    "source_file": "main",
+    "timestamp": "2026-12-28T23:03:26.388522+00:00",
+    "dir_name": "20261228_230307_exploring_neuromorphic_computi"
+  },
+  {
     "topic": "Sampling-based algorithms for optimal motion planning",
     "language": "PHP",
     "folder": "php",
@@ -768,17 +779,6 @@
     "source_file": "main",
     "timestamp": "2026-12-21T05:01:48.645293+00:00",
     "dir_name": "20261221_050129_wards_hierarchical_agglomerati"
-  },
-  {
-    "topic": "Exploring Neuromorphic Computing Based on Spiking Neural Networks: Algorithms to Hardware",
-    "language": "Python",
-    "folder": "python",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261221_024920_exploring_neuromorphic_computi",
-    "source_file": "main",
-    "timestamp": "2026-12-21T02:49:34.816248+00:00",
-    "dir_name": "20261221_024920_exploring_neuromorphic_computi"
   },
   {
     "topic": "Efficiently computing static single assignment form and the control dependence graph",
