@@ -1,5 +1,16 @@
 [
   {
+    "topic": "DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261228_170305_drbft__delegated_randomization",
+    "source_file": "main",
+    "timestamp": "2026-12-28T17:03:26.635108+00:00",
+    "dir_name": "20261228_170305_drbft__delegated_randomization"
+  },
+  {
     "topic": "Reinforced practical Byzantine fault tolerance consensus protocol for cyber physical systems",
     "language": "Java",
     "folder": "java",
@@ -1296,17 +1307,6 @@
     "source_file": "main",
     "timestamp": "2026-12-15T11:02:59.698450+00:00",
     "dir_name": "20261215_110237_an_algorithm_for_least-squares"
-  },
-  {
-    "topic": "DRBFT: Delegated randomization Byzantine fault tolerance consensus protocol for blockchains",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261215_090138_drbft__delegated_randomization",
-    "source_file": "main",
-    "timestamp": "2026-12-15T09:02:02.694342+00:00",
-    "dir_name": "20261215_090138_drbft__delegated_randomization"
   },
   {
     "topic": "GLAM: Graph Language for Algebraic Manipulation",
