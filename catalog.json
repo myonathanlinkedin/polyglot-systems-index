@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Reinforced practical Byzantine fault tolerance consensus protocol for cyber physical systems",
+    "language": "Java",
+    "folder": "java",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "java-enterprise-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/java-enterprise-patterns/tree/main/algorithms/20261228_140329_reinforced_practical_byzantine",
+    "source_file": "main",
+    "timestamp": "2026-12-28T14:03:47.476113+00:00",
+    "dir_name": "20261228_140329_reinforced_practical_byzantine"
+  },
+  {
     "topic": "Short Prompts, Still Trapped: A Metastable Prefix-Cache Failure in AetherPaged-LLM",
     "language": "Python",
     "folder": "python",
