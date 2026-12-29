@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Failure Semantics for Disaggregated Shared Memory",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20261229_050304_failure_semantics_for_disaggre",
+    "source_file": "main",
+    "timestamp": "2026-12-29T05:03:38.152141+00:00",
+    "dir_name": "20261229_050304_failure_semantics_for_disaggre"
+  },
+  {
     "topic": "Cairn-Allocator: A persistent memory allocator for data-centric analytics",
     "language": "C",
     "folder": "c",
