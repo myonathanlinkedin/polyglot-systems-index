@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
+    "language": "Python",
+    "folder": "python",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "python-advanced-lab",
+    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261229_140308_finding_structure_with_randomn",
+    "source_file": "main",
+    "timestamp": "2026-12-29T14:03:28.339966+00:00",
+    "dir_name": "20261229_140308_finding_structure_with_randomn"
+  },
+  {
     "topic": "Algorithms with predictions",
     "language": "C#",
     "folder": "csharp",
@@ -97,17 +108,6 @@
     "source_file": "main",
     "timestamp": "2026-12-28T08:03:45.259725+00:00",
     "dir_name": "20261228_080329_a_review_on_genetic_algorithm"
-  },
-  {
-    "topic": "Finding Structure with Randomness: Probabilistic Algorithms for Constructing Approximate Matrix",
-    "language": "C++",
-    "folder": "cpp",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "cpp-systems-core",
-    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261228_050238_finding_structure_with_randomn",
-    "source_file": "main",
-    "timestamp": "2026-12-28T05:02:57.504023+00:00",
-    "dir_name": "20261228_050238_finding_structure_with_randomn"
   },
   {
     "topic": "Distributed snapshots: determining global states of distributed systems",
