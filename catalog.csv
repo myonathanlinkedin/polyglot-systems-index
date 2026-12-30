@@ -1,8 +1,8 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,Choosing Shortest Decimals in Vector Lanes: Fast Conversion of Floating-Point Arrays to Text,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-30T20:03:03.718941+00:00
-002,"Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",Rust,⚡ Low-Latency & Memory Systems,rust-algorithms,main,2026-12-30T17:03:09.549015+00:00
-003,Distributed snapshots: determining global states of distributed systems,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-30T14:03:05.967680+00:00
-004,An LSM Tree Augmented with B sup + /sup Tree on Nonvolatile Memory,Go,🌐 Distributed Systems & Consensus,go-concurrency-lab,main,2026-12-30T08:03:27.695690+00:00
+001,An LSM Tree Augmented with B sup + /sup Tree on Nonvolatile Memory,Haskell,🌐 Distributed Systems & Consensus,haskell-functional-core,main,2026-12-30T23:02:54.900846+00:00
+002,Choosing Shortest Decimals in Vector Lanes: Fast Conversion of Floating-Point Arrays to Text,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-30T20:03:03.718941+00:00
+003,"Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",Rust,⚡ Low-Latency & Memory Systems,rust-algorithms,main,2026-12-30T17:03:09.549015+00:00
+004,Distributed snapshots: determining global states of distributed systems,C#,🌐 Distributed Systems & Consensus,csharp-enterprise-lab,main,2026-12-30T14:03:05.967680+00:00
 005,Mash: fast genome and metagenome distance estimation using MinHash,TypeScript,🧠 Computational AI & Math Engines,typescript-design-patterns,main,2026-12-30T05:03:26.827746+00:00
 006,Advances and Open Problems in Federated Learning,C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-30T02:03:29.370708+00:00
 007,Linearizability: a correctness condition for concurrent objects,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-29T23:03:03.813001+00:00

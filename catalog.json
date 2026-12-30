@@ -1,5 +1,16 @@
 [
   {
+    "topic": "An LSM Tree Augmented with B sup + /sup Tree on Nonvolatile Memory",
+    "language": "Haskell",
+    "folder": "haskell",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "haskell-functional-core",
+    "source_link": "https://github.com/myonathanlinkedin/haskell-functional-core/tree/main/algorithms/20261230_230240_an_lsm_tree_augmented_with_b_s",
+    "source_file": "main",
+    "timestamp": "2026-12-30T23:02:54.900846+00:00",
+    "dir_name": "20261230_230240_an_lsm_tree_augmented_with_b_s"
+  },
+  {
     "topic": "Choosing Shortest Decimals in Vector Lanes: Fast Conversion of Floating-Point Arrays to Text",
     "language": "TypeScript",
     "folder": "typescript",
@@ -31,17 +42,6 @@
     "source_file": "main",
     "timestamp": "2026-12-30T14:03:05.967680+00:00",
     "dir_name": "20261230_140236_distributed_snapshots__determi"
-  },
-  {
-    "topic": "An LSM Tree Augmented with B sup + /sup Tree on Nonvolatile Memory",
-    "language": "Go",
-    "folder": "go",
-    "category": "\ud83c\udf10 Distributed Systems & Consensus",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261230_080305_an_lsm_tree_augmented_with_b_s",
-    "source_file": "main",
-    "timestamp": "2026-12-30T08:03:27.695690+00:00",
-    "dir_name": "20261230_080305_an_lsm_tree_augmented_with_b_s"
   },
   {
     "topic": "Mash: fast genome and metagenome distance estimation using MinHash",
