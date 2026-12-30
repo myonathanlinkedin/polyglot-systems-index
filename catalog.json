@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
+    "language": "Rust",
+    "folder": "rust",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "rust-algorithms",
+    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20261230_170253_same_text__different_cache__ch",
+    "source_file": "main",
+    "timestamp": "2026-12-30T17:03:09.549015+00:00",
+    "dir_name": "20261230_170253_same_text__different_cache__ch"
+  },
+  {
     "topic": "Distributed snapshots: determining global states of distributed systems",
     "language": "C#",
     "folder": "csharp",
