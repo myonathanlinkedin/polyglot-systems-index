@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Choosing Shortest Decimals in Vector Lanes: Fast Conversion of Floating-Point Arrays to Text",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261230_200245_choosing_shortest_decimals_in",
+    "source_file": "main",
+    "timestamp": "2026-12-30T20:03:03.718941+00:00",
+    "dir_name": "20261230_200245_choosing_shortest_decimals_in"
+  },
+  {
     "topic": "Same Text, Different Cache: Characterizing KV Cache Interventions in LLM Agents",
     "language": "Rust",
     "folder": "rust",
