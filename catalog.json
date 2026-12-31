@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A Uniform Polynomial Kernel for Interval Edge Deletion, Completion, and Editing",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20261231_140319_a_uniform_polynomial_kernel_fo",
+    "source_file": "main",
+    "timestamp": "2026-12-31T14:03:40.217985+00:00",
+    "dir_name": "20261231_140319_a_uniform_polynomial_kernel_fo"
+  },
+  {
     "topic": "The program dependence graph and its use in optimization",
     "language": "Ruby",
     "folder": "ruby",
