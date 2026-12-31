@@ -1,5 +1,16 @@
 [
   {
+    "topic": "An Optimal Memory Lower Bound for Learning Parity with Noise",
+    "language": "Go",
+    "folder": "go",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "go-concurrency-lab",
+    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20261231_200233_an_optimal_memory_lower_bound",
+    "source_file": "main",
+    "timestamp": "2026-12-31T20:02:53.985775+00:00",
+    "dir_name": "20261231_200233_an_optimal_memory_lower_bound"
+  },
+  {
     "topic": "The emerging field of signal processing on graphs",
     "language": "Rust",
     "folder": "rust",
