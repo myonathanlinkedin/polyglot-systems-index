@@ -1,7 +1,7 @@
 Index,Topic,Language,Domain Category,Spoke Repository,Source File,Timestamp UTC
-001,An Optimal Memory Lower Bound for Learning Parity with Noise,Go,⚡ Low-Latency & Memory Systems,go-concurrency-lab,main,2026-12-31T20:02:53.985775+00:00
-002,The emerging field of signal processing on graphs,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-31T17:03:18.485304+00:00
-003,"A Uniform Polynomial Kernel for Interval Edge Deletion, Completion, and Editing",C++,🧠 Computational AI & Math Engines,cpp-systems-core,main,2026-12-31T14:03:40.217985+00:00
+001,"A Uniform Polynomial Kernel for Interval Edge Deletion, Completion, and Editing",Zig,🧠 Computational AI & Math Engines,zig-systems-lab,main,2026-12-31T23:02:52.633587+00:00
+002,An Optimal Memory Lower Bound for Learning Parity with Noise,Go,⚡ Low-Latency & Memory Systems,go-concurrency-lab,main,2026-12-31T20:02:53.985775+00:00
+003,The emerging field of signal processing on graphs,Rust,🧠 Computational AI & Math Engines,rust-algorithms,main,2026-12-31T17:03:18.485304+00:00
 004,The program dependence graph and its use in optimization,Ruby,🧠 Computational AI & Math Engines,ruby-algorithms-lab,main,2026-12-31T11:03:19.193224+00:00
 005,The solution of shortest path and critical path in directed graph,Haskell,🧠 Computational AI & Math Engines,haskell-functional-core,main,2026-12-31T08:03:33.646429+00:00
 006,Front Cover: Filter‐Sketch: A two‐layer sketch for entropy estimation in the data plane,Go,🧠 Computational AI & Math Engines,go-concurrency-lab,main,2026-12-31T05:02:59.471665+00:00
