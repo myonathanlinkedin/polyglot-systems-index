@@ -1,5 +1,38 @@
 [
   {
+    "topic": "Forgetful Forests: Data Structures for Machine Learning on Streaming Data under Concept Drift",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20270101_200251_forgetful_forests__data_struct",
+    "source_file": "main",
+    "timestamp": "2027-01-01T20:03:08.164484+00:00",
+    "dir_name": "20270101_200251_forgetful_forests__data_struct"
+  },
+  {
+    "topic": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20270101_170307_a_shared-memory_programming_mo",
+    "source_file": "main",
+    "timestamp": "2027-01-01T17:03:33.664589+00:00",
+    "dir_name": "20270101_170307_a_shared-memory_programming_mo"
+  },
+  {
+    "topic": "Planar realizations of degree sequences at the sparse boundary and beyond",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20270101_170146_planar_realizations_of_degree",
+    "source_file": "main",
+    "timestamp": "2027-01-01T17:02:04.658985+00:00",
+    "dir_name": "20270101_170146_planar_realizations_of_degree"
+  },
+  {
     "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
     "language": "PHP",
     "folder": "php",
@@ -955,17 +988,6 @@
     "source_file": "main",
     "timestamp": "2026-12-20T20:03:30.559558+00:00",
     "dir_name": "20261220_200312_optimization_of_fault_toleranc"
-  },
-  {
-    "topic": "Forgetful Forests: Data Structures for Machine Learning on Streaming Data under Concept Drift",
-    "language": "Python",
-    "folder": "python",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "python-advanced-lab",
-    "source_link": "https://github.com/myonathanlinkedin/python-advanced-lab/tree/main/algorithms/20261220_170237_forgetful_forests__data_struct",
-    "source_file": "main",
-    "timestamp": "2026-12-20T17:02:50.136470+00:00",
-    "dir_name": "20261220_170237_forgetful_forests__data_struct"
   },
   {
     "topic": "Hierarchical Quadrant Spatial LSM Tree for Indexing Blockchain-Based Geospatial Point Data",
