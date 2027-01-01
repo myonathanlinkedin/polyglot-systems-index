@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A Shared-Memory Programming Model for Distributed Quantum Computing",
+    "language": "C#",
+    "folder": "csharp",
+    "category": "\ud83c\udf10 Distributed Systems & Consensus",
+    "spoke_repo": "csharp-enterprise-lab",
+    "source_link": "https://github.com/myonathanlinkedin/csharp-enterprise-lab/tree/main/algorithms/20270101_170307_a_shared-memory_programming_mo",
+    "source_file": "main",
+    "timestamp": "2027-01-01T17:03:33.664589+00:00",
+    "dir_name": "20270101_170307_a_shared-memory_programming_mo"
+  },
+  {
     "topic": "Planar realizations of degree sequences at the sparse boundary and beyond",
     "language": "TypeScript",
     "folder": "typescript",
