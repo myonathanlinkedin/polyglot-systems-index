@@ -1,27 +1,5 @@
 [
   {
-    "topic": "A Survey of Monte Carlo Tree Search Methods",
-    "language": "Swift",
-    "folder": "swift",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "swift-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20270101_050238_a_survey_of_monte_carlo_tree_s",
-    "source_file": "main",
-    "timestamp": "2027-01-01T05:02:56.259843+00:00",
-    "dir_name": "20270101_050238_a_survey_of_monte_carlo_tree_s"
-  },
-  {
-    "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
-    "language": "Go",
-    "folder": "go",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "go-concurrency-lab",
-    "source_link": "https://github.com/myonathanlinkedin/go-concurrency-lab/tree/main/algorithms/20270101_050208_mica__a_holistic_approach_to_f",
-    "source_file": "main",
-    "timestamp": "2027-01-01T05:02:33.704736+00:00",
-    "dir_name": "20270101_050208_mica__a_holistic_approach_to_f"
-  },
-  {
     "topic": "Federated database systems for managing distributed, heterogeneous, and autonomous databases",
     "language": "C#",
     "folder": "csharp",
@@ -1956,6 +1934,17 @@
     "source_file": "main",
     "timestamp": "2026-12-06T11:02:42.068986+00:00",
     "dir_name": "20261206_110224_two-phase_locking__2pl__wait-d"
+  },
+  {
+    "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
+    "language": "TypeScript",
+    "folder": "typescript",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "typescript-design-patterns",
+    "source_link": "https://github.com/myonathanlinkedin/typescript-design-patterns/tree/main/algorithms/20261206_020233_mica__a_holistic_approach_to_f",
+    "source_file": "main",
+    "timestamp": "2026-12-06T02:02:46.374012+00:00",
+    "dir_name": "20261206_020233_mica__a_holistic_approach_to_f"
   },
   {
     "topic": "Hardness of the Bounded-Cost Dynamic Flow Problem in a Fixed Graph",
