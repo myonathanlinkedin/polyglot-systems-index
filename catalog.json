@@ -1,16 +1,5 @@
 [
   {
-    "topic": "Tangra: Adaptive Bidirectional Activation Compression for Attention-FFN Disaggregated MoE",
-    "language": "Rust",
-    "folder": "rust",
-    "category": "\ud83e\udde0 Computational AI & Math Engines",
-    "spoke_repo": "rust-algorithms",
-    "source_link": "https://github.com/myonathanlinkedin/rust-algorithms/tree/main/algorithms/20270101_230249_tangra__adaptive_bidirectional",
-    "source_file": "main",
-    "timestamp": "2027-01-01T23:03:04.095942+00:00",
-    "dir_name": "20270101_230249_tangra__adaptive_bidirectional"
-  },
-  {
     "topic": "A Hybrid Spatial Indexing Structure of Massive Point Cloud Based on Octree and 3D R*-Tree",
     "language": "Python",
     "folder": "python",
