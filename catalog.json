@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Wear-leveling-aware buddy-like memory allocator for persistent memory file systems",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20270101_110151_wear-leveling-aware_buddy-like",
+    "source_file": "main",
+    "timestamp": "2027-01-01T11:02:08.328539+00:00",
+    "dir_name": "20270101_110151_wear-leveling-aware_buddy-like"
+  },
+  {
     "topic": "Efficiently computing static single assignment form and the control dependence graph",
     "language": "PHP",
     "folder": "php",
