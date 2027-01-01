@@ -1,5 +1,16 @@
 [
   {
+    "topic": "A Survey of Monte Carlo Tree Search Methods",
+    "language": "Swift",
+    "folder": "swift",
+    "category": "\ud83e\udde0 Computational AI & Math Engines",
+    "spoke_repo": "swift-systems-lab",
+    "source_link": "https://github.com/myonathanlinkedin/swift-systems-lab/tree/main/algorithms/20270101_050238_a_survey_of_monte_carlo_tree_s",
+    "source_file": "main",
+    "timestamp": "2027-01-01T05:02:56.259843+00:00",
+    "dir_name": "20270101_050238_a_survey_of_monte_carlo_tree_s"
+  },
+  {
     "topic": "MICA: A Holistic Approach to Fast In-Memory Key-Value Storage",
     "language": "Go",
     "folder": "go",
