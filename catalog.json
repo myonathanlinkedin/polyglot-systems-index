@@ -1,5 +1,16 @@
 [
   {
+    "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
+    "language": "C++",
+    "folder": "cpp",
+    "category": "\u26a1 Low-Latency & Memory Systems",
+    "spoke_repo": "cpp-systems-core",
+    "source_link": "https://github.com/myonathanlinkedin/cpp-systems-core/tree/main/algorithms/20270102_170336_lock-free_transactional_transf",
+    "source_file": "main",
+    "timestamp": "2027-01-02T17:03:55.417236+00:00",
+    "dir_name": "20270102_170336_lock-free_transactional_transf"
+  },
+  {
     "topic": "ZeroCDC: One-to-Many Database Replication Without a Change Log",
     "language": "Ruby",
     "folder": "ruby",
@@ -1923,17 +1934,6 @@
     "source_file": "main",
     "timestamp": "2026-12-09T05:01:40.853336+00:00",
     "dir_name": "20261209_050121_tt-et__complexity_of_jointly_s"
-  },
-  {
-    "topic": "Lock-Free Transactional Transformation for Linked Data Structures",
-    "language": "Zig",
-    "folder": "zig",
-    "category": "\u26a1 Low-Latency & Memory Systems",
-    "spoke_repo": "zig-systems-lab",
-    "source_link": "https://github.com/myonathanlinkedin/zig-systems-lab/tree/main/algorithms/20261209_020255_lock-free_transactional_transf",
-    "source_file": "main",
-    "timestamp": "2026-12-09T02:03:10.628963+00:00",
-    "dir_name": "20261209_020255_lock-free_transactional_transf"
   },
   {
     "topic": "Plasmod: An Agent-Native Database for Event-Derived Memory, State, and Evidence",
